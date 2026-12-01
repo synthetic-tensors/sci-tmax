@@ -1,0 +1,44 @@
+{
+  "schema_version": "scitmax.upstream_snapshot.v1",
+  "repository": "https://github.com/hamishivi/tmax.git",
+  "revision": "2c7f55e0e879cb16a21fe8cd6edbd08a976e43d3",
+  "snapshot_method": "git archive HEAD, followed by the listed edits and new scientific source/assets; no git history",
+  "upstream_tracked_files": 36957,
+  "upstream_files_retained": 36957,
+  "byte_identical_upstream_files": 36954,
+  "missing_tracked_files": [],
+  "modified_upstream_files": [
+    {
+      "path": "README.md",
+      "upstream_git_blob": "852788ea54314698a43af52db4ac48a3f256cc48",
+      "fork_git_blob": "83b9da514b8f43f8ab08b80ce8b6ac51470f7550",
+      "fork_sha256": "b1960c2ea0f7de99e77c04203ba9ba91462954405ad4a45ac8af96c85084aab8"
+    },
+    {
+      "path": "pyproject.toml",
+      "upstream_git_blob": "6645a1783a7af9479881cf9daad094101caa08af",
+      "fork_git_blob": "fd7e7eb360f5baeaa26b94aff8fd8cad68508723",
+      "fork_sha256": "1a96a3cc7eaaec280707e926480a9cbd5921ddc8fad5792e1f39507d68e988ba"
+    },
+    {
+      "path": "uv.lock",
+      "upstream_git_blob": "cf386d97e899d67f0b98df93fb229e593dc6845d",
+      "fork_git_blob": "c56656a30a5d392b7de393fbc51c2b3eae360200",
+      "fork_sha256": "4669d49858245c04f62a253f481a8b67e6b9da97f6b767c8fc058a8dc0bd9075"
+    }
+  ],
+  "harbor_revision": "cf4bd0043f4e3a91847edf1b799343caf74cf182",
+  "terminal_bench_science_structure_revision": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "new_component_roots": [
+    "scitmax/",
+    "science/",
+    "scripts/science/",
+    "tests/science/",
+    "docs/science/",
+    ".github/workflows/science.yml",
+    "README.md",
+    "UPSTREAM_SNAPSHOT.json"
+  ],
+  "source_scope": "Full upstream tracked source and evaluation assets retained. New caches, virtual environments and build products are excluded from the release ZIP.",
+  "git_history_included": false
+}

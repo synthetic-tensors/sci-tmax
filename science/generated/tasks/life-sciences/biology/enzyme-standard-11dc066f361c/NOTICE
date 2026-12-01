@@ -1,0 +1,11 @@
+{
+  "source_id": "scitmax-generated-enzyme_activity_campaign",
+  "observation_kind": "simulated",
+  "licence": "CC0-1.0 (generated fixture data only)",
+  "source_url": "urn:scitmax:generated-fixture:enzyme_activity_campaign",
+  "source_release": "1.0.0",
+  "source_checksum": "7b42b902c4b1e8d32809d2a2823df51ce4158a6e047f8c82e4a88c3011165bca",
+  "simulator_version": "enzyme_activity_campaign/1.0.0",
+  "generated": true,
+  "description": "Artificial finite experimental landscape generated for software validation; no physical measurements, clinical efficacy, or real-laboratory calibration is implied."
+}

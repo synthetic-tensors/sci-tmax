@@ -1,0 +1,1298 @@
+[
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_d8d0ea71c0b929d236",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1193:csv-line-1194:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.931152639
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_d8d0ea71c0b929d236",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1193:csv-line-1194:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.467681102
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_d8d0ea71c0b929d236",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1193:csv-line-1194:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.691965103
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_bb2d7dae64fea540ff",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1604:csv-line-1605:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.477237051
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_bb2d7dae64fea540ff",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1604:csv-line-1605:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.208151459
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_bb2d7dae64fea540ff",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1604:csv-line-1605:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.133538908
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_737cac2df8a2a08510",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1278:csv-line-1279:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.667069858
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_737cac2df8a2a08510",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1278:csv-line-1279:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.160628991
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_737cac2df8a2a08510",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1278:csv-line-1279:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.521138084
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_7aa129ca0eb3d24c7e",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol342:csv-line-343:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.796761608
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_7aa129ca0eb3d24c7e",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol342:csv-line-343:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.050944631
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_7aa129ca0eb3d24c7e",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol342:csv-line-343:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.320146286
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_8477df76a6129a0db4",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol52:csv-line-53:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.885344821
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_8477df76a6129a0db4",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol52:csv-line-53:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.047746542
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_8477df76a6129a0db4",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol52:csv-line-53:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.376576957
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_029084175d3b61c980",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1548:csv-line-1549:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_029084175d3b61c980",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1548:csv-line-1549:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.333228789
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_029084175d3b61c980",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1548:csv-line-1549:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.95438725
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_6585031cfd41a84269",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1378:csv-line-1379:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.856003454
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_6585031cfd41a84269",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1378:csv-line-1379:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.548936262
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_6585031cfd41a84269",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1378:csv-line-1379:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.797059695
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_6ae0c2a6e5e2041e98",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1228:csv-line-1229:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.074926097
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_6ae0c2a6e5e2041e98",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1228:csv-line-1229:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.104708268
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_6ae0c2a6e5e2041e98",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1228:csv-line-1229:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.713490543
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_a0d5e49512bc42735b",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol649:csv-line-650:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_a0d5e49512bc42735b",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol649:csv-line-650:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.454603323
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_a0d5e49512bc42735b",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol649:csv-line-650:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.786609473
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_9de25d86ae6308c480",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol829:csv-line-830:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.01371757
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_9de25d86ae6308c480",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol829:csv-line-830:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.44974353
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_9de25d86ae6308c480",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol829:csv-line-830:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.830267801
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_60b496d79f79921b2d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1410:csv-line-1411:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.221153322
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_60b496d79f79921b2d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1410:csv-line-1411:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.198563892
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_60b496d79f79921b2d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1410:csv-line-1411:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.034227261
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_7d8c7819fbc5a850b3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol311:csv-line-312:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_7d8c7819fbc5a850b3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol311:csv-line-312:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.419535877
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_7d8c7819fbc5a850b3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol311:csv-line-312:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.869994
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_8e2b3e49321ff50900",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1360:csv-line-1361:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.426576319
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_8e2b3e49321ff50900",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1360:csv-line-1361:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.162467075
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_8e2b3e49321ff50900",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1360:csv-line-1361:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.814913181
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_629d8948d66b23ecbc",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol452:csv-line-453:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_629d8948d66b23ecbc",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol452:csv-line-453:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.162957515
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_629d8948d66b23ecbc",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol452:csv-line-453:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.33825723
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_768a7f4afad0c0ac4d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1322:csv-line-1323:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_768a7f4afad0c0ac4d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1322:csv-line-1323:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.011924444
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_768a7f4afad0c0ac4d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1322:csv-line-1323:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.368658712
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_1a09117143d918ebf9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol984:csv-line-985:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_1a09117143d918ebf9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol984:csv-line-985:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.152038581
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_1a09117143d918ebf9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol984:csv-line-985:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.466422722
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_93a5bfd9045c25bd86",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1093:csv-line-1094:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.273635458
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_93a5bfd9045c25bd86",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1093:csv-line-1094:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.478418088
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_93a5bfd9045c25bd86",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1093:csv-line-1094:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.267171728
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_51dfdf2cf83d4dadb9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol284:csv-line-285:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.122445256
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_51dfdf2cf83d4dadb9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol284:csv-line-285:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.166822691
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_51dfdf2cf83d4dadb9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol284:csv-line-285:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.677971753
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_5fa97ccadd93b03288",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1165:csv-line-1166:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.486047734
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_5fa97ccadd93b03288",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1165:csv-line-1166:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.199490063
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_5fa97ccadd93b03288",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1165:csv-line-1166:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.675319983
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_49c71c3318aea0a7f0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1138:csv-line-1139:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.693946678
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_49c71c3318aea0a7f0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1138:csv-line-1139:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.64410218
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_49c71c3318aea0a7f0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1138:csv-line-1139:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.63748973
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_0b8812ce0a20104ad3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1518:csv-line-1519:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.646717325
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_0b8812ce0a20104ad3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1518:csv-line-1519:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.189141981
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_0b8812ce0a20104ad3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1518:csv-line-1519:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.526339277
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_91ebfd820740c2dc8c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol832:csv-line-833:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.572145236
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_91ebfd820740c2dc8c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol832:csv-line-833:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.816480119
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_91ebfd820740c2dc8c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol832:csv-line-833:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.221414238
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_f994da90a586071737",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol849:csv-line-850:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_f994da90a586071737",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol849:csv-line-850:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.396415762
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_f994da90a586071737",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol849:csv-line-850:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.588383768
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_78faad1e4325adcec7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol650:csv-line-651:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.827821428
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_78faad1e4325adcec7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol650:csv-line-651:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.093630466
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_78faad1e4325adcec7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol650:csv-line-651:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.63748973
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_4fe8582b8432dc0e26",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol437:csv-line-438:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.735774498
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_4fe8582b8432dc0e26",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol437:csv-line-438:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.473527956
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_4fe8582b8432dc0e26",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol437:csv-line-438:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.880470593
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_67a76b6be3f5600232",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1096:csv-line-1097:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.060055365
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_67a76b6be3f5600232",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1096:csv-line-1097:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.075302165
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_67a76b6be3f5600232",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1096:csv-line-1097:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.566201719
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_6df56f8ed6a36645c7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol985:csv-line-986:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.372948806
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_6df56f8ed6a36645c7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol985:csv-line-986:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.020657691
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_6df56f8ed6a36645c7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol985:csv-line-986:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.341236623
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_f7983e30b8f5b565b2",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1488:csv-line-1489:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.122936373
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_f7983e30b8f5b565b2",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1488:csv-line-1489:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.042563868
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_f7983e30b8f5b565b2",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1488:csv-line-1489:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.68735057
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_9a74e38502315d8e2c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol224:csv-line-225:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_9a74e38502315d8e2c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol224:csv-line-225:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.153630331
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_9a74e38502315d8e2c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol224:csv-line-225:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.671635597
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_41ddf109e2175de76c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1365:csv-line-1366:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.847202364
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_41ddf109e2175de76c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1365:csv-line-1366:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.631818494
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_41ddf109e2175de76c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1365:csv-line-1366:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.264817823
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_e943297e8b0deb4298",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol485:csv-line-486:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.92556991
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_e943297e8b0deb4298",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol485:csv-line-486:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.218027545
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_e943297e8b0deb4298",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol485:csv-line-486:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.754806855
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_05fd738b11ac57618d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol835:csv-line-836:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.992496079
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_05fd738b11ac57618d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol835:csv-line-836:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.61390321
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_05fd738b11ac57618d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol835:csv-line-836:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.461348434
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_54026ef71babad0587",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1523:csv-line-1524:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.00548081
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_54026ef71babad0587",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1523:csv-line-1524:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.59788575
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_54026ef71babad0587",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1523:csv-line-1524:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.544440137
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_c9d278bc12716fc83c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol307:csv-line-308:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.042339205
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_c9d278bc12716fc83c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol307:csv-line-308:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.146303415
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_c9d278bc12716fc83c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol307:csv-line-308:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.600101256
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_4304e6e8d52ec61082",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol870:csv-line-871:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_4304e6e8d52ec61082",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol870:csv-line-871:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.216794513
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_4304e6e8d52ec61082",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol870:csv-line-871:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.617210095
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_4f00b7fdcadc77eeba",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1210:csv-line-1211:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_4f00b7fdcadc77eeba",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1210:csv-line-1211:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.026122693
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_4f00b7fdcadc77eeba",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1210:csv-line-1211:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.690727544
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_81a1a69ee41a6daea0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1090:csv-line-1091:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.474006353
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_81a1a69ee41a6daea0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1090:csv-line-1091:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.33989325
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_81a1a69ee41a6daea0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1090:csv-line-1091:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.683767261
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_490455369ae15e9324",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol815:csv-line-816:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.345863629
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_490455369ae15e9324",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol815:csv-line-816:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.326775766
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_490455369ae15e9324",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol815:csv-line-816:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.685741739
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_fed16ec7a7ac7685a5",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1588:csv-line-1589:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.148787684
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_fed16ec7a7ac7685a5",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1588:csv-line-1589:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.15468889
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_fed16ec7a7ac7685a5",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1588:csv-line-1589:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.48301642
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_d99fc32ad5113b2248",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol9:csv-line-10:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.7565
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_d99fc32ad5113b2248",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol9:csv-line-10:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.72516
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_d99fc32ad5113b2248",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol9:csv-line-10:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.93399
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_f89de8958277a23674",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1331:csv-line-1332:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.337559088
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_f89de8958277a23674",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1331:csv-line-1332:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.763928856
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_f89de8958277a23674",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1331:csv-line-1332:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.382017043
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_c297964ae0faba6561",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol977:csv-line-978:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.188168859
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_c297964ae0faba6561",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol977:csv-line-978:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.204915725
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_c297964ae0faba6561",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol977:csv-line-978:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.149219113
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_20ecc1f64bd09d15f6",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol421:csv-line-422:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_20ecc1f64bd09d15f6",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol421:csv-line-422:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 1.823980535
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_20ecc1f64bd09d15f6",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol421:csv-line-422:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.853819846
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_68af87d8f9f0e97f33",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol67:csv-line-68:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_68af87d8f9f0e97f33",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol67:csv-line-68:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": -0.280852879
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_68af87d8f9f0e97f33",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol67:csv-line-68:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.62324929
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_7b6c464bddb967de3f",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1347:csv-line-1348:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 2.983717827
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_7b6c464bddb967de3f",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1347:csv-line-1348:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.430909257
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_7b6c464bddb967de3f",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol1347:csv-line-1348:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 0.926342447
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_e3b2cdb889b7890da7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol722:csv-line-723:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_e3b2cdb889b7890da7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol722:csv-line-723:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.377835025
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_e3b2cdb889b7890da7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol722:csv-line-723:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.627365857
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_ed3dbd47b4c108cd20",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol762:csv-line-763:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 0.675686709
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_ed3dbd47b4c108cd20",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol762:csv-line-763:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.872226914
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_ed3dbd47b4c108cd20",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol762:csv-line-763:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.615107987
+  },
+  {
+    "assay_id": "hlm_intrinsic_clearance_log",
+    "candidate_id": "c_bee891de8ef184b927",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol680:csv-line-681:LOG HLM_CLint (mL/min/kg)",
+    "unit": "LOG HLM_CLint (mL/min/kg)",
+    "value": 1.937327282
+  },
+  {
+    "assay_id": "mdr1_mdck_efflux_log",
+    "candidate_id": "c_bee891de8ef184b927",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol680:csv-line-681:LOG MDR1-MDCK ER (B-A/A-B)",
+    "unit": "LOG MDR1-MDCK ER (B-A/A-B)",
+    "value": 0.238672784
+  },
+  {
+    "assay_id": "solubility_ph68_log",
+    "candidate_id": "c_bee891de8ef184b927",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "biogen:Mol680:csv-line-681:LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "unit": "LOG SOLUBILITY PH 6.8 (ug/mL)",
+    "value": 1.817895757
+  }
+]

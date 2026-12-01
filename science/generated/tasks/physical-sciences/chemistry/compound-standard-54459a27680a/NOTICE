@@ -1,0 +1,15 @@
+{
+  "attribution": [
+    "Fang et al., Prospective Validation of Machine Learning Algorithms for Absorption, Distribution, Metabolism, and Excretion Prediction: An Industrial Perspective (2023); https://doi.org/10.1021/acs.jcim.3c00160 .",
+    "Original code/data repository: https://github.com/molecularinformatics/Computational-ADME",
+    "Copyright (c) 2020 molecularinformatics; original MIT notice retained in biogen-LICENSE.txt."
+  ],
+  "licence": "MIT (original Computational-ADME repository snapshot; included notice). Polaris separately lists CC-BY-4.0 for its curated artifact, which is not the downloaded source.",
+  "observation_kind": "historical_measurement",
+  "pack_builder_version": "scitmax-public-molecular-starters/1.0.0",
+  "source_checksum": "2cfabc2667740c224487876c33b23124159ef43294e0f9e4d926cb6276c95a3b",
+  "source_id": "biogen-computational-adme-public-3521",
+  "source_release": "byte-pinned snapshot fetched 2026-11-28",
+  "source_rows_are_replicates": false,
+  "source_url": "https://raw.githubusercontent.com/molecularinformatics/Computational-ADME/main/ADME_public_set_3521.csv"
+}

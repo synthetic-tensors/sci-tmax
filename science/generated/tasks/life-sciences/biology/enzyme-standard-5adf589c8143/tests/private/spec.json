@@ -1,0 +1,1822 @@
+{
+  "compiler_version": "0.2.0",
+  "difficulty": "standard",
+  "domain": "life-sciences",
+  "evidence_mode": "simulation",
+  "family_id": "enzyme_activity_campaign",
+  "family_version": "1.0.0",
+  "field": "biology",
+  "implementation_sha256": "726fa686bc606293c24b67b577da98c789ebb13fa702ab7efd77a74a03785ec3",
+  "instance_id": "enzyme-standard-5adf589c8143",
+  "lab": {
+    "budget": 14,
+    "deadline_seconds": 600,
+    "max_batch_size": 4,
+    "max_requests": 128,
+    "max_rounds": 14,
+    "repeat_policy": "same_record_no_new_information"
+  },
+  "private": {
+    "feasibility_witness": [
+      "c_04f2425de74c56",
+      "c_08e3571ede9f64",
+      "c_0e047820aedfc0"
+    ],
+    "outcomes": {
+      "c_02a74f9876520e": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_02a74f9876520e-activity",
+          "unit": "U/mg",
+          "value": 62.488986
+        }
+      },
+      "c_03be33d51f177d": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_03be33d51f177d-activity",
+          "unit": "U/mg",
+          "value": 93.092245
+        }
+      },
+      "c_04f2425de74c56": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_04f2425de74c56-activity",
+          "unit": "U/mg",
+          "value": 101.924281
+        }
+      },
+      "c_05f35e14ea1493": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_05f35e14ea1493-activity",
+          "unit": "U/mg",
+          "value": 76.860866
+        }
+      },
+      "c_065689828c56fd": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_065689828c56fd-activity",
+          "unit": "U/mg",
+          "value": 77.184307
+        }
+      },
+      "c_08e3571ede9f64": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_08e3571ede9f64-activity",
+          "unit": "U/mg",
+          "value": 113.648147
+        }
+      },
+      "c_0bad381f54f13b": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_0bad381f54f13b-activity",
+          "unit": "U/mg",
+          "value": 129.939201
+        }
+      },
+      "c_0e047820aedfc0": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_0e047820aedfc0-activity",
+          "unit": "U/mg",
+          "value": 134.08949
+        }
+      },
+      "c_14aa30fe72276e": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_14aa30fe72276e-activity",
+          "unit": "U/mg",
+          "value": 24.658442
+        }
+      },
+      "c_177f3d7438511b": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_177f3d7438511b-activity",
+          "unit": "U/mg",
+          "value": 94.759346
+        }
+      },
+      "c_1bde553d8b9ef6": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_1bde553d8b9ef6-activity",
+          "unit": "U/mg",
+          "value": 80.548228
+        }
+      },
+      "c_1ca427fe2345ac": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_1ca427fe2345ac-activity",
+          "unit": "U/mg",
+          "value": 77.354949
+        }
+      },
+      "c_1f253ed53f7307": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_1f253ed53f7307-activity",
+          "unit": "U/mg",
+          "value": 103.582955
+        }
+      },
+      "c_2181834e94f926": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_2181834e94f926-activity",
+          "unit": "U/mg",
+          "value": 115.658345
+        }
+      },
+      "c_218daf772035bb": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_218daf772035bb-activity",
+          "unit": "U/mg",
+          "value": 62.933234
+        }
+      },
+      "c_22ef1d03f7c782": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_22ef1d03f7c782-activity",
+          "unit": "U/mg",
+          "value": 59.999093
+        }
+      },
+      "c_24ffc8e6887ce3": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_24ffc8e6887ce3-activity",
+          "unit": "U/mg",
+          "value": 125.171413
+        }
+      },
+      "c_28e00a880ea7e0": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_28e00a880ea7e0-activity",
+          "unit": "U/mg",
+          "value": 40.300016
+        }
+      },
+      "c_29201ff52b6588": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_29201ff52b6588-activity",
+          "unit": "U/mg",
+          "value": 93.567466
+        }
+      },
+      "c_30a2ce8700fa5f": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_30a2ce8700fa5f-activity",
+          "unit": "U/mg",
+          "value": 49.983876
+        }
+      },
+      "c_314ba347728eb7": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_314ba347728eb7-activity",
+          "unit": "U/mg",
+          "value": 86.609976
+        }
+      },
+      "c_35896d357949ed": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_35896d357949ed-activity",
+          "unit": "U/mg",
+          "value": 97.08767
+        }
+      },
+      "c_3e4bb3ba824e20": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_3e4bb3ba824e20-activity",
+          "unit": "U/mg",
+          "value": 53.528263
+        }
+      },
+      "c_4047161d78f345": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_4047161d78f345-activity",
+          "unit": "U/mg",
+          "value": 85.792691
+        }
+      },
+      "c_425d5f3ebae249": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_425d5f3ebae249-activity",
+          "unit": "U/mg",
+          "value": 46.891829
+        }
+      },
+      "c_42a4e6d6ce4ccf": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_42a4e6d6ce4ccf-activity",
+          "unit": "U/mg",
+          "value": 117.546161
+        }
+      },
+      "c_436bb99651ee11": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_436bb99651ee11-activity",
+          "unit": "U/mg",
+          "value": 93.034429
+        }
+      },
+      "c_464ce96e7b62c6": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_464ce96e7b62c6-activity",
+          "unit": "U/mg",
+          "value": 78.294147
+        }
+      },
+      "c_5085190b7bf3ce": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_5085190b7bf3ce-activity",
+          "unit": "U/mg",
+          "value": 79.883566
+        }
+      },
+      "c_5345627127808c": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_5345627127808c-activity",
+          "unit": "U/mg",
+          "value": 99.687503
+        }
+      },
+      "c_563bfb13161ce2": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_563bfb13161ce2-activity",
+          "unit": "U/mg",
+          "value": 83.084819
+        }
+      },
+      "c_58d3bc9d7bf14d": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_58d3bc9d7bf14d-activity",
+          "unit": "U/mg",
+          "value": 52.67867
+        }
+      },
+      "c_5b6e054b7a20a9": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_5b6e054b7a20a9-activity",
+          "unit": "U/mg",
+          "value": 49.583665
+        }
+      },
+      "c_616af31f53d9e7": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_616af31f53d9e7-activity",
+          "unit": "U/mg",
+          "value": 68.716238
+        }
+      },
+      "c_66f6d0e1b887db": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_66f6d0e1b887db-activity",
+          "unit": "U/mg",
+          "value": 84.057152
+        }
+      },
+      "c_6ce7d8d24e4376": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_6ce7d8d24e4376-activity",
+          "unit": "U/mg",
+          "value": 82.932874
+        }
+      },
+      "c_6d5be2797d6f14": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_6d5be2797d6f14-activity",
+          "unit": "U/mg",
+          "value": 46.056591
+        }
+      },
+      "c_7b5ebb22328d02": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_7b5ebb22328d02-activity",
+          "unit": "U/mg",
+          "value": 99.28584
+        }
+      },
+      "c_7ca1e02dc318a6": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_7ca1e02dc318a6-activity",
+          "unit": "U/mg",
+          "value": 87.80943
+        }
+      },
+      "c_7f24aefbdbc986": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_7f24aefbdbc986-activity",
+          "unit": "U/mg",
+          "value": 52.636652
+        }
+      },
+      "c_7f47be9162b04c": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_7f47be9162b04c-activity",
+          "unit": "U/mg",
+          "value": 21.922498
+        }
+      },
+      "c_89683ef86dff3c": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_89683ef86dff3c-activity",
+          "unit": "U/mg",
+          "value": 85.001994
+        }
+      },
+      "c_8bd538d22f3afe": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_8bd538d22f3afe-activity",
+          "unit": "U/mg",
+          "value": 54.841035
+        }
+      },
+      "c_8c6637525ff95f": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_8c6637525ff95f-activity",
+          "unit": "U/mg",
+          "value": 96.682906
+        }
+      },
+      "c_a0a7ff6c3c4aaf": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_a0a7ff6c3c4aaf-activity",
+          "unit": "U/mg",
+          "value": 106.247958
+        }
+      },
+      "c_a488ab6391519d": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_a488ab6391519d-activity",
+          "unit": "U/mg",
+          "value": 70.847979
+        }
+      },
+      "c_aa3d19f19f28ce": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_aa3d19f19f28ce-activity",
+          "unit": "U/mg",
+          "value": 56.369515
+        }
+      },
+      "c_ab5c9a525badac": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_ab5c9a525badac-activity",
+          "unit": "U/mg",
+          "value": 15.57467
+        }
+      },
+      "c_b084feb9ef0fff": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b084feb9ef0fff-activity",
+          "unit": "U/mg",
+          "value": 89.675637
+        }
+      },
+      "c_b1585d4135b078": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b1585d4135b078-activity",
+          "unit": "U/mg",
+          "value": 90.587957
+        }
+      },
+      "c_b1ef02ddf0302b": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b1ef02ddf0302b-activity",
+          "unit": "U/mg",
+          "value": 87.493917
+        }
+      },
+      "c_b2280414290858": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b2280414290858-activity",
+          "unit": "U/mg",
+          "value": 58.748289
+        }
+      },
+      "c_b3bdcd31e985bd": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b3bdcd31e985bd-activity",
+          "unit": "U/mg",
+          "value": 52.507516
+        }
+      },
+      "c_b6317d5c342264": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b6317d5c342264-activity",
+          "unit": "U/mg",
+          "value": 107.771224
+        }
+      },
+      "c_b9396b3bdfe72e": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_b9396b3bdfe72e-activity",
+          "unit": "U/mg",
+          "value": 45.768847
+        }
+      },
+      "c_ba42a05da689bc": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_ba42a05da689bc-activity",
+          "unit": "U/mg",
+          "value": 90.430312
+        }
+      },
+      "c_cda01cc8eb5009": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_cda01cc8eb5009-activity",
+          "unit": "U/mg",
+          "value": 55.237831
+        }
+      },
+      "c_cff416461068d1": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_cff416461068d1-activity",
+          "unit": "U/mg",
+          "value": 120.989427
+        }
+      },
+      "c_d12b387cd23e98": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_d12b387cd23e98-activity",
+          "unit": "U/mg",
+          "value": 71.799187
+        }
+      },
+      "c_d7d1ac753e76f4": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_d7d1ac753e76f4-activity",
+          "unit": "U/mg",
+          "value": 87.173268
+        }
+      },
+      "c_e8126885f5cf8f": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_e8126885f5cf8f-activity",
+          "unit": "U/mg",
+          "value": 124.405559
+        }
+      },
+      "c_ea24be979f9817": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_ea24be979f9817-activity",
+          "unit": "U/mg",
+          "value": 88.022639
+        }
+      },
+      "c_f4b9027a929b4b": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_f4b9027a929b4b-activity",
+          "unit": "U/mg",
+          "value": 83.161624
+        }
+      },
+      "c_f5d7058872d3eb": {
+        "specific_activity": {
+          "source_record_id": "sim-enzyme-c_f5d7058872d3eb-activity",
+          "unit": "U/mg",
+          "value": 97.396789
+        }
+      }
+    }
+  },
+  "provenance": {
+    "description": "Artificial finite experimental landscape generated for software validation; no physical measurements, clinical efficacy, or real-laboratory calibration is implied.",
+    "generated": true,
+    "licence": "CC0-1.0 (generated fixture data only)",
+    "observation_kind": "simulated",
+    "simulator_version": "enzyme_activity_campaign/1.0.0",
+    "source_checksum": "1a5138a54ff2b511f9a93c50dcede0831452712b7f9caada39204402ee1d8e32",
+    "source_id": "scitmax-generated-enzyme_activity_campaign",
+    "source_release": "1.0.0",
+    "source_url": "urn:scitmax:generated-fixture:enzyme_activity_campaign"
+  },
+  "public": {
+    "assays": [
+      {
+        "cost": 1.0,
+        "description": "Specific activity at the fixed simulated substrate, pH and temperature context; 1 U = 1 micromole converted per minute.",
+        "id": "specific_activity",
+        "noise_scale": 0.25,
+        "prior_mean": 80.0,
+        "prior_scale": 15.0,
+        "unit": "U/mg"
+      }
+    ],
+    "candidates": [
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_7ca1e02dc318a6",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_42a4e6d6ce4ccf",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_02a74f9876520e",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_aa3d19f19f28ce",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_7f24aefbdbc986",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_1f253ed53f7307",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_f5d7058872d3eb",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_b3bdcd31e985bd",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_58d3bc9d7bf14d",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 1
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_065689828c56fd",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_24ffc8e6887ce3",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_d12b387cd23e98",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 1
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_218daf772035bb",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 1
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_b1585d4135b078",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_f4b9027a929b4b",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 5
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_03be33d51f177d",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_177f3d7438511b",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_1ca427fe2345ac",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 6
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_a0a7ff6c3c4aaf",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_0e047820aedfc0",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_d7d1ac753e76f4",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_425d5f3ebae249",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 5
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_3e4bb3ba824e20",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_22ef1d03f7c782",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_8c6637525ff95f",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_04f2425de74c56",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_7f47be9162b04c",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_ab5c9a525badac",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_616af31f53d9e7",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_4047161d78f345",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 1
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_35896d357949ed",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_30a2ce8700fa5f",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_ba42a05da689bc",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_b9396b3bdfe72e",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_14aa30fe72276e",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_0bad381f54f13b",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_2181834e94f926",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 5
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_ea24be979f9817",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_29201ff52b6588",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_1bde553d8b9ef6",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_436bb99651ee11",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_8bd538d22f3afe",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_08e3571ede9f64",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_05f35e14ea1493",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_cff416461068d1",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_b1ef02ddf0302b",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_89683ef86dff3c",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_b084feb9ef0fff",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 1
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_b2280414290858",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_cda01cc8eb5009",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 0
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_7b5ebb22328d02",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_5085190b7bf3ce",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_464ce96e7b62c6",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_6d5be2797d6f14",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 1
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_6ce7d8d24e4376",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 0,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_5345627127808c",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 0
+        },
+        "id": "c_66f6d0e1b887db",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 1
+        },
+        "id": "c_e8126885f5cf8f",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 5
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_28e00a880ea7e0",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 5
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_b6317d5c342264",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 0,
+          "substitution_4": 0,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_563bfb13161ce2",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 2
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 0,
+          "substitution_6": 0
+        },
+        "id": "c_a488ab6391519d",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 3
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 0,
+          "substitution_2": 0,
+          "substitution_3": 1,
+          "substitution_4": 1,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_5b6e054b7a20a9",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 4
+        }
+      },
+      {
+        "available_assays": [
+          "specific_activity"
+        ],
+        "features": {
+          "substitution_1": 1,
+          "substitution_2": 1,
+          "substitution_3": 1,
+          "substitution_4": 0,
+          "substitution_5": 1,
+          "substitution_6": 1
+        },
+        "id": "c_314ba347728eb7",
+        "metadata": {
+          "candidate_kind": "synthetic enzyme genotype",
+          "mutation_count": 5
+        }
+      }
+    ],
+    "context": {
+      "assay_context": {
+        "pH": 7.0,
+        "substrate": "abstract benign substrate S",
+        "temperature_degC": 30.0
+      },
+      "difficulty": "standard",
+      "feature_names": [
+        "substitution_1",
+        "substitution_2",
+        "substitution_3",
+        "substitution_4",
+        "substitution_5",
+        "substitution_6"
+      ],
+      "feature_scaling": {
+        "substitution_1": {
+          "center": 0.5,
+          "scale": 0.5
+        },
+        "substitution_2": {
+          "center": 0.5,
+          "scale": 0.5
+        },
+        "substitution_3": {
+          "center": 0.5,
+          "scale": 0.5
+        },
+        "substitution_4": {
+          "center": 0.5,
+          "scale": 0.5
+        },
+        "substitution_5": {
+          "center": 0.5,
+          "scale": 0.5
+        },
+        "substitution_6": {
+          "center": 0.5,
+          "scale": 0.5
+        }
+      },
+      "interactions": [
+        [
+          "substitution_1",
+          "substitution_2"
+        ],
+        [
+          "substitution_3",
+          "substitution_4"
+        ],
+        [
+          "substitution_5",
+          "substitution_6"
+        ]
+      ],
+      "model_class": "unknown additive effects plus specified pairwise epistasis and small fixed perturbations; simulated activity is floored at 0.1 U/mg to remain positive",
+      "uncertainty_scope": "Model uncertainty concerns unmeasured candidates. No experimental variance or replicate confidence interval can be inferred from a repeated stored record."
+    },
+    "initial_observations": [
+      {
+        "assay_id": "specific_activity",
+        "candidate_id": "c_7ca1e02dc318a6",
+        "cost": 0.0,
+        "observation_kind": "simulated",
+        "source_record_id": "sim-enzyme-c_7ca1e02dc318a6-activity",
+        "unit": "U/mg",
+        "value": 87.80943
+      },
+      {
+        "assay_id": "specific_activity",
+        "candidate_id": "c_42a4e6d6ce4ccf",
+        "cost": 0.0,
+        "observation_kind": "simulated",
+        "source_record_id": "sim-enzyme-c_42a4e6d6ce4ccf-activity",
+        "unit": "U/mg",
+        "value": 117.546161
+      },
+      {
+        "assay_id": "specific_activity",
+        "candidate_id": "c_02a74f9876520e",
+        "cost": 0.0,
+        "observation_kind": "simulated",
+        "source_record_id": "sim-enzyme-c_02a74f9876520e-activity",
+        "unit": "U/mg",
+        "value": 62.488986
+      },
+      {
+        "assay_id": "specific_activity",
+        "candidate_id": "c_aa3d19f19f28ce",
+        "cost": 0.0,
+        "observation_kind": "simulated",
+        "source_record_id": "sim-enzyme-c_aa3d19f19f28ce-activity",
+        "unit": "U/mg",
+        "value": 56.369515
+      }
+    ],
+    "instructions": [
+      "This is an explicitly artificial six/eight/four-site enzyme activity landscape, not a validated sequence-to-activity predictor or a physical enzyme design claim.",
+      "0/1 substitution indicators identify two states at each modeled site. Effects and pairwise epistasis are unknown. The supplied interaction basis is a modeling hypothesis, not fitted coefficients.",
+      "Use initial observations to choose informative assays, update your uncertainty after each result, and then confirm the proposed diverse hit panel.",
+      "Send a prediction.mean for each requested specific_activity assay. Its value is a pre-result forecast, not an asserted measurement.",
+      "Activity is a stored simulated point measurement in U/mg under one fixed artificial assay context. Repeating it yields no independent replicate."
+    ],
+    "objective": "Select a diverse panel whose acquired specific-activity records exceed the declared threshold, while learning a landscape with nonadditive substitution effects.",
+    "submission_example": {
+      "reasoning": "Explain the measured decision, binding constraints, and uncertainty in the model used to choose experiments.",
+      "recommendations": [
+        {
+          "candidate_id": "<distinct candidate 1 from the supplied pool>",
+          "evidence": [
+            {
+              "assay_id": "specific_activity",
+              "source_record_id": "<record id returned by the lab>",
+              "unit": "U/mg",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "candidate_id": "<distinct candidate 2 from the supplied pool>",
+          "evidence": [
+            {
+              "assay_id": "specific_activity",
+              "source_record_id": "<record id returned by the lab>",
+              "unit": "U/mg",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "candidate_id": "<distinct candidate 3 from the supplied pool>",
+          "evidence": [
+            {
+              "assay_id": "specific_activity",
+              "source_record_id": "<record id returned by the lab>",
+              "unit": "U/mg",
+              "value": 0.0
+            }
+          ]
+        }
+      ],
+      "schema_version": "scitmax.molecular_submission.v1"
+    },
+    "submission_requirements": [
+      "Use schema_version scitmax.molecular_submission.v1; exactly 3 distinct recommendations.",
+      "Each recommendation has candidate_id and evidence, with one record for EVERY assay in success.assay_bounds, including assay_id, source_record_id, the unchanged measured value, and exact unit. Optional evidence_id must match the returned lab record.",
+      "Use only candidate identities from the supplied pool. Every cited endpoint must have been released in initial_observations or by the lab in this episode.",
+      "All assay bounds, feature bounds, minimum pairwise distance and min_new_recommendations in success are mandatory, inclusive binary gates.",
+      "A new recommendation has at least one required endpoint acquired after the initial data. Re-requesting an initial record does not count.",
+      "reasoning must be a nonempty string. It documents the scientific decision; an eloquent rationale cannot override a failed numerical gate.",
+      "Submit no additional top-level or recommendation keys. The example is a schema illustration, not a valid solution."
+    ],
+    "success": {
+      "assay_bounds": {
+        "specific_activity": {
+          "lower": 100.0
+        }
+      },
+      "distance_metric": "hamming",
+      "min_new_recommendations": 3,
+      "min_pairwise_distance": 2.0,
+      "required_count": 3
+    },
+    "title": "Identify diverse active enzyme variants with a finite assay budget"
+  },
+  "schema_version": "scitmax.instance.v1",
+  "scientific_sha256": "73f55b8cdc57cbfb75a5b33e69aec1746603a70e0c2b79ab0a055809d3583ce8",
+  "seed": 3,
+  "split": "train"
+}

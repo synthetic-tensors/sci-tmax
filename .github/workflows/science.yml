@@ -1,0 +1,86 @@
+name: Scientific Harbor tasks
+
+on:
+  pull_request:
+    paths:
+      - "scitmax/**"
+      - "science/**"
+      - "tests/science/**"
+      - "scripts/science/**"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".github/workflows/science.yml"
+  push:
+    paths:
+      - "scitmax/**"
+      - "science/**"
+      - "tests/science/**"
+      - "scripts/science/**"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".github/workflows/science.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: science-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native-science:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Check out the fork
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install pinned uv
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: "0.13.9"
+          enable-cache: false
+
+      - name: Install Python and the fork with its pinned Harbor revision
+        env:
+          UV_PROJECT_ENVIRONMENT: .venv-science
+        run: |
+          uv python install 3.12.14
+          uv sync --locked --python 3.12.14
+
+      - name: Run scientific unit and HTTP integration tests
+        run: .venv-science/bin/python -m unittest discover -s tests/science -v
+
+      - name: Compile one fresh instance of every family
+        run: >-
+          .venv-science/bin/python -m scitmax generate
+          --family all --count 1 --seed 7 --difficulty standard
+          --output science-ci/generated --name science-ci
+
+      - name: Validate native Harbor tasks and the explicit job catalog
+        run: >-
+          .venv-science/bin/python scripts/science/validate_harbor.py
+          science-ci/generated
+          --job science-ci/generated/catalogs/science-ci.job.yaml
+          --cwd science-ci/generated
+
+      - name: Run actual Docker oracle, nop, and isolation acceptance
+        # No model or API credentials are used. All scientific execution is
+        # through Harbor. Concurrency 1 fits the declared main/lab memory budget.
+        run: >-
+          .venv-science/bin/python scripts/science/container_smoke.py
+          --config science-ci/generated/catalogs/science-ci.job.yaml
+          --root science-ci/generated --output science-ci/container-results
+          --repeats 1 --concurrency 1
+
+      - name: Retain acceptance reports and native logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7, resolved 2026-11-28
+        with:
+          name: science-container-acceptance
+          path: science-ci/container-results/
+          if-no-files-found: ignore
+          retention-days: 14

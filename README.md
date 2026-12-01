@@ -1,217 +1,257 @@
-<p align="center">
-  <img src="assets/tmax-banner.png" alt="TMax" width="640">
-</p>
+# SciTMax: scientific task families for Harbor
 
-<p align="center">
-  <em>Simple terminal-using agents.</em>
-</p>
+This is a working scientific extension of the full TMax source snapshot at
+`2c7f55e0e879cb16a21fe8cd6edbd08a976e43d3`. It compiles five scientific families
+into ordinary Harbor tasks and evaluates each valid attempt with **exactly 0 or 1**.
 
-<p align="center">
-  💻 <a href="https://github.com/hamishivi/tmax">Code</a> ·
-  🤗 <a href="https://huggingface.co/collections/TMaxxx/tmax-v11">Models &amp; Data</a> ·
-  📜 <a href="https://arxiv.org/abs/2606.23321">Paper</a> ·
-  📓 <a href="https://wai-org.com/blog/tmax/">Blog</a>
-</p>
+Harbor owns task execution, containers, agents, jobs, artifact collection and
+separate verification. The new package implements scientific data contracts,
+family construction, a budgeted lab sidecar, reference policies, binary
+verifiers, admission orchestration and a strict learner-data bridge.
 
----
+The original TMax code and evaluation assets are retained. Scientific generation
+uses `scitmax` directly; it does not pass through the older text-truth/Apptainer
+generator or convert another sandbox format into Harbor.
 
-Tmax is our project around training simple, powerful terminal using agents. This codebase covers data generation, training, and evaluation.
-We use this to train our 'tmax' series of models, with strong performance as shown below! Please refer to our [paper](https://arxiv.org/abs/2606.23321) for more details.
+## Implemented families
 
+| CLI alias | Scientific task | Available evidence |
+| --- | --- | --- |
+| `enzyme` | Acquire activity assays, update predictions and confirm diverse activity hits | Explicit synthetic landscapes with epistasis; real FLIP2 IRED screen-score replay |
+| `protein` | Find diverse candidates inside a stability/property interval | Explicit synthetic landscapes; real FLIP2 Hydro replay |
+| `compound` | Allocate unequal-cost assays and confirm complete multi-endpoint panels | Explicit synthetic landscapes; real Biogen ADME replay |
+| `target` | Use controls and budgeted perturbation measurements to confirm fresh cellular-signature hits | Explicit cellular simulator; real Replogle K562 Perturb-seq derived-signature replay |
+| `trial` | Compare designs across declared variance/retention scenarios while meeting error, power and resource bounds | Explicit fixed two-arm normal-model calculations; no invented patient outcomes |
 
-<p align="center">
-  <img src="scripts/plot/output/teaser_terminal_bench.png" alt="TMax v1.1 Terminal-Bench 2.0 performance versus model size" width="960">
-</p>
+The four measured starter packs are included under `science/packs/` with source
+checksums, transformations and attribution. They are training examples with
+illustrative task thresholds, not new claims of benchmark independence or
+prospective biological validation. The target measured starter is deliberately
+a foundation-level acquisition task; an advantage from adaptive acquisition
+has not been established for that starter. Successful reference runs and
+sequential API use alone do not establish an adaptive advantage for the other
+measured starters; that claim requires a comparison with fixed-acquisition and
+random baselines under the same budgets.
 
+The Replogle task requires two confirmed candidates absent from the initial
+labeled set, plus matched-control evidence, using its single recorded expression
+endpoint. The clinical task requires error/power comparisons for two designs
+and independent final scenario checks under an explicit analytical model.
+Neither task treats those measurements or calculations as clinical validation.
 
-Below, we give a quick overview of the codebase and how to use it.
+## Quick start
 
-### News
+Python 3.12 and a working Docker Engine with Compose are needed for Harbor
+execution. Generation, data checks and most component tests can run without
+Docker. The lab and verifier use the Python standard library; the agent image
+also includes pinned NumPy, generic analysis helpers and the terminal tools
+required by Harbor's default Terminus2 agent. Those tools are installed during
+image build so the agent can start with the task network offline.
 
-- [3/11/26] **TMax v1.1 released!** We have updated the codebase to improve stability and our overall recipe. Find the models and data in our [Hugging Face collection](https://huggingface.co/collections/TMaxxx/tmax-v11) and the tasks on [Harbor Hub](https://hub.harborframework.com/datasets/tmax/tmax-13k-v1.1). Please consult [PR #11](https://github.com/hamishivi/tmax/pull/11) for the full set of changes. To reproduce TMax v1.0 training, please use commit [`6d3d606`](https://github.com/hamishivi/tmax/tree/6d3d606c0f9de6ceec9481f9ccc793936818fef0).
-- Initial release of the codebase and models! Please read [our paper](https://arxiv.org/abs/2606.23321) for more details.
-
-
-
-## What's here
-
-The repo is organised around four stages of building a terminal agent:
-
-| Stage | Where | What it does |
-|-------|-------|--------------|
-| **Data generation** | `rl_data/` | A simple, scalable, diverse, difficulty-aware pipeline for synthesising terminal-agent tasks, solving them at pass@k, analysing the corpus, and publishing it to the Hugging Face Hub. Tasks are sampled as an *independent product of structured axes* and packaged as self-contained Apptainer/Docker environments with programmatic verifiers. |
-| **Agent** | `Vanillux2Agent/` | The Harbor agent used for solving and evaluation: a direct LiteLLM agent built on the vanillux prompt harness (mini-SWE-agent-derived prompts, bash tool schema, submit marker, format-error recovery, and output truncation), executing commands through Harbor's active environment. |
-| **Training** | `training/open-instruct/` | A fork of [open-instruct](https://github.com/allenai/open-instruct) with fixes for Qwen 3.5 and terminal-agent training. SFT and DPPO RL launch scripts for the tmax models live under `training/open-instruct/scripts/tmax/`. |
-| **Evaluation** | `scripts/` + `beaker_configs/` | Shell/Slurm launchers and a Beaker pipeline that serves a model with vLLM and runs Harbor datasets (Terminal-Bench, TB-Lite, SWE-bench) against it. |
-
-## Quickstart
-
-Python is run via [`uv`](https://github.com/astral-sh/uv); all commands run from
-the repo root.
-
-```bash
-# Install dependencies
-uv sync
-```
-
-### Generate task data
+From the extracted repository root:
 
 ```bash
-# 1. generate a small task corpus
-NUM_TASKS=10 OUT_DIR=rl_data/output/tasks_smoke \
-    bash rl_data/scripts/generate_tasks/run_generate_tasks.sh
-
-# 2. solve the tasks with an LLM agent at pass@k
-TASKS_DIR=rl_data/output/tasks_smoke \
-    bash rl_data/scripts/generate_solutions/run_generate_solutions.sh
-
-# 3. analyse pass@k + composition/balance stats
-TASKS_DIR=rl_data/output/tasks_smoke \
-    bash rl_data/scripts/analyze/run_analyze.sh
+uv sync --locked
+uv run scitmax families
+uv run scitmax generate --family all --count 3 --seed 100 --output science/my_corpus
+uv run scitmax validate science/my_corpus/catalogs/science.json --native-harbor
+uv run scitmax admit --config science/my_corpus/catalogs/science.job.yaml --repeats 5 --output science/admission
 ```
 
-[`rl_data/README.md`](rl_data/README.md) is the entry point for the data side
-of the project: it walks through the compositional sampler (the orthogonal
-axes that define a task), the four-stage pipeline
-(`generate_tasks → generate_solutions → analyze → upload_to_hf`), the corpus
-kinds (`legacy` / `sft_v2` / `rl_v2`), the SFT warm-start set, and how to
-evaluate on our published Harbor dataset. Start there for anything data-related.
+The first command installs the exact Harbor revision pinned in `pyproject.toml`
+and `uv.lock`. A standard `python -m pip install -e .` installation is also
+supported. `python -m scitmax` is equivalent to the console command.
 
-### Train a model
+The ZIP includes a generated demonstration corpus under `science/generated/`.
+It contains 37 instances: 25 simulations across all five families and 12
+measured replays across the four public source campaigns. All are training
+examples; `science/generated/REPRODUCE.md` records the generation commands.
+Its native task schema and component behavior were checked; Docker admission
+has not run in the authoring workspace because that workspace has no Docker
+daemon. See `docs/science/VALIDATION.md` for the exact verification record.
 
-SFT and DPPO RL are run via the open-instruct fork in `training/open-instruct/`.
-Launch scripts for the tmax models live under `training/open-instruct/scripts/tmax/`
-(`SFT/` and `RL/`):
+### Use the included measured data
 
 ```bash
-# from training/open-instruct/, with BEAKER_CLUSTER configured, e.g. Qwen3.5-4B
-bash scripts/tmax/RL/qwen35_4b.sh <beaker-image>
+uv run scitmax generate --family enzyme --pack science/packs/ired.json --count 10 --seed 200 --output science/ired_corpus
+uv run scitmax generate --family protein --pack science/packs/hydro.json --count 10 --seed 200 --output science/hydro_corpus
+uv run scitmax generate --family compound --pack science/packs/biogen_adme.json --count 10 --seed 200 --output science/adme_corpus
+uv run scitmax generate --family target --pack science/packs/replogle_target.json --count 10 --seed 200 --difficulty foundation --output science/target_corpus
 ```
 
-See [`training/open-instruct/scripts/tmax/README.md`](training/open-instruct/scripts/tmax/README.md)
-for runtime configuration, Sandfleet execution, dataset overrides, and pretokenized SFT input.
+Each seed changes the visible initial evidence or simulated scientific world.
+Measured outcomes never change across seeds. Family construction checks source
+compatibility, coverage and bounded feasibility conditions; Harbor admission
+remains necessary to establish that a task can be completed in its deployed
+environment. Catalog generation rejects scientifically identical instances
+masquerading as new examples.
 
-### Evaluate a model
+For more tasks, increase `--count` and choose a new seed range. Keep the same
+family, dataset and verifier versions when comparing policies. A changed source
+implementation changes the generated instance identity. Use a fresh corpus
+directory for a new implementation version.
 
-Run a Harbor dataset against a locally served model on Beaker, with
-`BEAKER_CLUSTER` configured for your environment:
+### Run an agent
+
+Create a native job file from a catalog:
 
 ```bash
-./beaker_configs/launch_eval.sh TMaxxx/tmax-9b-v1.1 \
-    --revision main \
-    --name tmax-v1.1-9b \
-    --tool-call-parser qwen3_xml \
-    --cluster "$BEAKER_CLUSTER" \
-    --dataset terminal-bench@2.0
+uv run scitmax job --catalog science/my_corpus/catalogs/science.json --output science/agent_job.json --agent terminus-2 --model '<provider/model>' --attempts 4 --concurrency 4
+uv run scitmax run --config science/agent_job.json --root .
 ```
 
-See [`scripts/beaker/README.md`](scripts/beaker/README.md) for the full eval
-pipeline, flags, and troubleshooting.
+Configure model-provider credentials through Harbor's supported environment
+configuration. They are not embedded in task files. The default profile runs
+the agent/model harness outside the offline task network.
 
-#### Evaluate manually
-
-To run an eval yourself on a node with GPUs (no Beaker), serve the model with
-vLLM and point Harbor at it:
+Harbor can also run an individual leaf directly:
 
 ```bash
-# 1. serve the model on localhost:8008 (a separate shell/process)
-uvx vllm==0.19.1 serve TMaxxx/tmax-9b-v1.1 \
-    --served-model-name tmax-v1.1-9b \
-    --enable-auto-tool-choice --tool-call-parser qwen3_xml \
-    --tensor-parallel-size 8 --port 8008
-
-# 2. set the Daytona API key
-export DAYTONA_API_KEY='xxx'
-
-# 3. run a Harbor dataset against the local vLLM endpoint
-uv run harbor run \
-  --dataset terminal-bench@2.0 \
-  --env daytona \
-  --agent-import-path Vanillux2Agent:Vanillux2Agent \
-  --model openai/tmax-v1.1-9b \
-  --agent-kwarg api_base=http://localhost:8008/v1 \
-  --n-concurrent 16 \
-  -k 5 \
-  --job-name tmax-v1.1-9b-terminal-bench-2.0
+harbor run -p <task-directory> -a oracle -e docker
+harbor run -p <task-directory> -a nop -e docker
 ```
 
-Feel free to swap out daytona for your sandboxing backend of choice.
+Harbor's `-k` repeats attempts; it does not generate new scientific instances.
+Local dataset discovery is not recursive through the domain/field hierarchy.
+Use the generated explicit job manifests for mixed-domain corpora.
 
-## Task data on Harbor
+## Task structure and execution
 
-The **13,565 hardened tasks used by TMax v1.1** are public on Harbor Hub as
-**[`tmax/tmax-13k-v1.1`](https://hub.harborframework.com/datasets/tmax/tmax-13k-v1.1)**.
-The `v1.1` and `latest` tags resolve to the same complete release. Its pinned
-task references preserve the instructions, verifiers, supporting test assets,
-and Docker wrappers from the
-[Hugging Face Harbor export](https://huggingface.co/datasets/TMaxxx/tmax-13k-v1.1-harbor).
-The [training data](https://huggingface.co/datasets/TMaxxx/tmax-13k-v1.1) and
-[metadata companion](https://huggingface.co/datasets/TMaxxx/tmax-13k-v1.1-metadata)
-cover the same task IDs.
+Every generated leaf follows `tasks/<domain>/<field>/<instance-slug>/`.
+
+| Path | Role |
+| --- | --- |
+| `instruction.md` | Fully resolved scientific task and output requirements |
+| `task.toml` | Native Harbor resources, artifacts and separate-verifier configuration |
+| `environment/Dockerfile` | Agent image containing only public inputs and clients |
+| `environment/docker-compose.yaml` | Agent and lab on a task-private internal network |
+| `environment/lab/` | Private observation store and authoritative transactional lab |
+| `solution/solve.sh` | Fair reference using only the public contract and lab API |
+| `tests/Dockerfile`, `tests/test.sh` | Dedicated no-network binary verifier |
+| `authoring/instance.json` | Scientific identity, provenance, code/image hashes and review status |
+
+The Docker base image is pinned by digest. Dependencies are installed at image
+build time. Agent and lab containers have separate filesystems; neither a
+Docker socket nor a shared writable private-data volume is mounted.
+
+### Experimental semantics
+
+The lab enforces pre-result forecasts, atomic batch commitment, one unresolved
+round, action availability, idempotency, budgets, round limits and request
+limits. A stored measurement repeated under a new request provides the same
+evidence, not an independent replicate. Missing historical measurements remain
+unavailable.
+
+Each Harbor Trial receives fresh SQLite-backed service state and an episode
+nonce. `finish` commits hashes of the final submission/report and closes
+acquisition. Harbor's trusted collection hook freezes the service even if the
+agent never finishes, then transfers service-origin evidence into the separate
+verifier.
+
+The verifier checks the sealed ledger, scientific-spec hash, task/episode
+identity, output commitments and scientific predicates. It never executes
+submitted analysis code or unpickles submitted models.
+
+### Rewards
+
+The only authoritative reward file is `/logs/verifier/reward.txt`, containing
+`0` or `1`. Continuous scientific metrics are recorded in `metrics.json` and
+individual checks in `ctrf.json`.
+
+A healthy but unsuccessful investigation is a valid zero. Corrupt trusted
+evidence, unavailable supported observations or verifier failures are unscored
+infrastructure errors. The learner bridge checks Harbor's actual
+`TrialResult.reward_valid` and rejects nonbinary output.
+
+## Data and scientific scope
+
+See [DATA.md](docs/science/DATA.md) for exact sources and preprocessing. The
+preparation scripts can reconstruct the measured packs from checksum-pinned
+downloads:
 
 ```bash
-# Evaluate an agent on a 10-task subset using Docker.
-# Set MODEL to your provider/model and configure its API credentials.
-uvx --from harbor==0.25.0 harbor run -d "tmax/tmax-13k-v1.1@v1.1" \
-    --agent terminus-2 --model "$MODEL" --env docker -l 10
+uv sync --locked --extra science-data
+uv run python scripts/science/prepare_molecular_packs.py --help
+uv run python scripts/science/prepare_target_pack.py --help
 ```
 
-Drop `-l` to run the full set, or use `-i`/`-x` to include/exclude tasks by name.
-Per-task rewards and agent/verifier logs land under `jobs/<job-name>/`. See
-[`rl_data/README.md`](rl_data/README.md#evaluating-on-the-published-harbor-dataset)
-for the full set of run options.
+The large raw Perturb-seq matrix is not duplicated in the ZIP; the small derived
+pack and reproducible extraction script are included. The script verifies the
+author-provided source bytes before extracting the declared signature.
 
-The earlier 14,601-task release remains available as
-[`tmax/TMax-15K-Harbor`](https://hub.harborframework.com/datasets/tmax/TMax-15K-Harbor).
-It contains the original tasks before the v1.1 audit, repairs, and exclusions.
+For an additional measured CSV, provide explicit source, unit, feature,
+partition and success metadata:
 
-## Requirements
-
-- **[`uv`](https://github.com/astral-sh/uv)** for dependency management (deps pinned in `pyproject.toml` / `uv.lock`).
-- An **LLM API key** for the configured model (e.g. `GEMINI_API_KEY`); local
-  vLLM / Ollama / OpenAI-compatible endpoints are also supported via env vars.
-- (for data generation) **`apptainer`** on PATH for building and running task containers.
-- (for training) A configured **Docker/Podman**, **Apptainer**, or **Sandfleet** backend. Docker Hub credentials may be needed for authenticated or high-volume image pulls; Apptainer and Sandfleet can use prepared SIF images. See the [training recipes](training/open-instruct/scripts/tmax/README.md) for setup.
-- **`HF_TOKEN`** for the Hugging Face upload stage and for pulling gated models.
-- (to evaluate on the published Harbor datasets) a model API key
-  for your chosen agent plus a container runtime — Docker locally, or
-  `DAYTONA_API_KEY` for the Daytona sandbox on Docker-less hosts.
-
-## TMax Releases
-
-- **V1.1:**
-  - Models and data: [TMax v1.1 collection](https://huggingface.co/collections/TMaxxx/tmax-v11).
-  - Harbor dataset: [`tmax/tmax-13k-v1.1@v1.1`](https://hub.harborframework.com/datasets/tmax/tmax-13k-v1.1) (13,565 tasks).
-  - Evaluation rollouts: [`evaluation_assets/v1.1/`](evaluation_assets/v1.1/) (2B, 4B, 8B, 9B, and 27B on Terminal-Bench 2.0 using Daytona).
-- **V1.0:**
-  - Models and data: [Ai2 TMax collection](https://huggingface.co/collections/allenai/tmax).
-  - Evaluation rollouts: [`evaluation_assets/v1.0/`](evaluation_assets/v1.0/).
-  - Training code: [`6d3d606`](https://github.com/hamishivi/tmax/tree/6d3d606c0f9de6ceec9481f9ccc793936818fef0).
-
-## Licensing
-
-This codebase is licensed under Apache 2.0 as given in [LICENSE](LICENSE).
-
-The TMax v1.1 training data, metadata, and Harbor export use
-[ODC-BY](https://opendatacommons.org/licenses/by/1-0/), following the
-[original TMax dataset](https://huggingface.co/datasets/allenai/TMax-15K).
-Research and educational use should follow
-[Ai2's Responsible Use Guidelines](https://allenai.org/responsible-use).
-Gemini 3.1 Pro outputs included in the data remain subject to
-[Google's Terms of Service](https://policies.google.com/terms).
-
-# Citation
-
-If you use this codebase or models in your research, please cite our paper:
-
-```bibtex
-@misc{ivison2026tmaxsimplerecipeterminal,
-      title={Tmax: A simple recipe for terminal agents}, 
-      author={Hamish Ivison and Junjie Oscar Yin and Rulin Shao and Teng Xiao and Nathan Lambert and Hannaneh Hajishirzi},
-      year={2026},
-      eprint={2606.23321},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2606.23321}, 
-}
+```bash
+uv run scitmax ingest --input /path/to/source.csv --metadata /path/to/source-metadata.json --output science/packs/custom.json
+uv run scitmax pack-info science/packs/custom.json
 ```
+
+Importing a private CSV uses the same local contract. The software does not
+automatically upload packs or tasks. Organizational access controls, retention
+and model routing remain deployment configuration.
+
+The AMY_BACSU amylase campaign is reserved by the compiler's exposure gate when
+building training tasks, because it overlaps an existing Terminal-Bench-Science
+task. The fork does not copy that benchmark's prompts, solutions or fixtures
+into its scientific training tasks. The built-in gate matches declared
+provenance identifiers; it is not a complete sequence- or measurement-level
+overlap detector. Source aliases and duplicated experimental records still
+require an explicit contamination audit before claiming independent evaluation.
+
+## Learning integration
+
+`scitmax.training.HarborRolloutProvider` launches native Harbor Jobs and returns
+validated rollout records. The external learner owns weight updates. The
+bridge preserves valid zero rewards, excludes invalid infrastructure outcomes,
+binds task and policy identity, and constructs completion-only masks from
+Harbor's exact token/log-probability records.
+
+```bash
+uv run scitmax export-rollouts science/my_corpus/jobs --output science/rollouts.jsonl --mode rl --policy-version '<checkpoint-id>' --tokenizer-id '<exact-tokenizer-id>' --chat-template-sha256 '<64-character-sha256>'
+```
+
+RL export fails explicitly when the selected agent/provider did not produce
+the required token IDs or log probabilities. It does not invent them from
+trajectory text. Explicit `--mode sft` supports successful-demonstration export,
+including an ATIF fallback where available. See
+[TRAINING.md](docs/science/TRAINING.md) for record and batching semantics.
+
+No model weights were trained while preparing this ZIP. The original Open
+Instruct training source is retained. `pack_for_open_instruct` connects validated
+Harbor records to its existing sequence packer and accepts learner-computed
+per-episode advantages; the learner still owns the optimization loop. The
+Torch-dependent packing call has not been executed in the authoring workspace.
+
+## Verification and CI
+
+```bash
+uv run python -m unittest discover -s tests/science -v
+uv run python scripts/science/validate_harbor.py science/generated --job science/generated/catalogs/science.job.yaml --cwd science/generated
+uv run python scripts/science/container_smoke.py --help
+```
+
+The native Docker acceptance script fails clearly when Docker is unavailable;
+it has no host-execution fallback. The GitHub Actions workflow
+`.github/workflows/science.yml` runs the component suite, compiles all five
+families, validates native configurations and runs actual Harbor oracle,
+no-op and isolation-probe trials on Docker.
+
+The included [design document](docs/science/design.md) explains the scientific
+architecture and future private/lab extensions. The implemented v1 observation
+backends are measured replay and explicit simulation. Physical instrument
+dispatch, prospective experimental validation, novel-sequence surrogate
+evaluation and independently reviewed research-benchmark release remain later
+work; the code does not label any of them completed.
+
+See [IMPLEMENTATION.md](docs/science/IMPLEMENTATION.md) for the file-level change
+map, family contracts, scaling semantics and exact boundary of this release.
+
+## Licence and attribution
+
+The upstream repository licence is retained. Source datasets keep their own
+terms, notices and original publication attribution under `science/packs/`.
+The generated tasks use the project's own `scitmax/` namespace. Following
+Terminal-Bench-Science's task structure does not make this an official
+Terminal-Bench-Science release.
+

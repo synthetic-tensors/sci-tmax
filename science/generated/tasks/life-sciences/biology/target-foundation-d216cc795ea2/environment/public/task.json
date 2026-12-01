@@ -1,0 +1,3807 @@
+{
+  "assays": [
+    {
+      "cost": 1,
+      "description": "Mean of three explicitly specified published normalized expression dimensions",
+      "id": "phenotype",
+      "unit": "mean_author_gemgroup_Z_score"
+    }
+  ],
+  "availability": [
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_006ad72ff20c4cf0"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_009ef65fae03c88f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_00cd4e73ade4318e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_00d1bfb4885ef036"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_00d2fcb107a67139"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_00d61473a0303dbe"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_010cbae320aef6f3"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_013ae0b4c6f550ef"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_013e18745d60c8f9"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_01a5afb0cd823f0e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_01da133400b048ce"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_01e1afd071d73c7e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0212fdfbc8040677"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_022a42ba330ac60d"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0248b47c94d38e54"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_025a7a98a0bad56a"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_027c3520e1f95e4b"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0281f02c11ce823e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_028572ff76a47248"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_028758864c3e1b27"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_028dee7de171c22c"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_029cbd67355addd3"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_029dbbf862f0085e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_02a94d69f8a0451f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_02d323c7e6b07c6e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_02d988453fd65ea4"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_031a7408512d6879"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_03592cf295fe88bb"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0360492c635ef261"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_050beb2e37aa8868"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_07a6d9e6dadfb23f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_07f88ee9a2071d89"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_098251175cca9a27"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_098d446cd3a60198"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_09e213b64ee95630"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0ec44fcb471879fc"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0ecd44a3ceda1b9d"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_100d164e447715a3"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_101f8f422e1de5d1"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_10b5e8d89e234652"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_10c5eee0fe9bb219"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1230acc9109a0dce"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1579539a130e18dd"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_15b9ac0499870721"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_160d9f877d77a4cf"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_16127cc2da813d32"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_183781b2216b788e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_19a2897f658d25d7"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1a120f93ce15c72e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1a662e17d4d1376b"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1c3a6654c257f2f4"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1cdbd7a9b10810a7"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1d13631b55823309"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1f9447e08af0ff4f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_204b1273d5896839"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2187e2e29d6716f0"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_23f56fea5726cc40"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_245f8b3eebc2fab9"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2471aa333bbfdc4e"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_252fc234bd8e1353"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_25612d61c2a15c3d"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_26adc55092f65ab1"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_26cb10938cd791c2"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2760c94fcc5825e3"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2813e47abf34bb79"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_282238c3bc423dff"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2ae690f1b8b3bb3b"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2b0ab8ca06ac6bcb"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2b158e1e07804d2c"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2b63c882c3aad85a"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2c80f7ff87f9cd67"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_30b0002567dd1ac0"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_30b821dc43e81083"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_31af31008ac58058"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_32850cd61049d267"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_32b7da7d17c8fd7a"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_339227e063e92abd"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_35c148670904fc82"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3625a9c8f9fcd08b"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_36fe88364ebdf4fc"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_373651f10d94b142"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3853bbfe7a308a14"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3974105a9198c319"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3a55caab3c888b85"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3a62ef0ae60e7409"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3c515cf36361c8b2"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3deb44b0d50baf62"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3efbd61d8ff59751"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3fb617fa9eef32f5"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_40654d2e6e6198cc"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4125d6cade97b197"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_42242f8eda0be7b4"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4256188c41c1e9e7"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_46312ddcd10ef307"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_465c3660a5f55587"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_46a37bb23eacfb26"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_47050d10033e37ed"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4946f4501c9708b2"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_499dcc0b3ed7bf75"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_49c1ccb8698f6bc4"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4a8fdb0da1ffc5b1"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4eec3f90adeee123"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4f31831a65e19b1c"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_50b9446299690036"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5128c70d95c4bac4"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5220238d1af482c6"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_53e6added2a4f990"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_577d3cad8ef42e51"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_57e5c60aca437e8a"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5ae00e775396ef50"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5b04f28315c54b26"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5b6b3f899c306d23"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5b8a6a52c32fc1e7"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_5e9ad72209fe9c22"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_626c17f5ff9f6b28"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_648c5d46f844ff73"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_65b00d1d6e7a93a5"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_679eba57a248159c"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_6f2ba476e5ac2a50"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_72357bfbb08ce357"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_73caa2deb05b6a9d"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7511b9408791e79b"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_763bf7f2da5344be"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7795d9a414e4e616"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_77ac0e88341f12d9"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_78a28b8210fd1725"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7a01d3f6442bb0f7"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7a0243805f3a1eb7"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7b3e7861a605fc3f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7f5ccb3757c42647"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_80b89fa52d519441"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_834ad1d58c41f18f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_83514ffe19162a1c"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_84d324dc5e1cdce9"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_84d6b7516d8a2757"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_89f02339e31999cc"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_8b99222f2abeaf46"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_8d2259fa46ee852b"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_8db03bbb25a8fccc"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_8f099b6cb31e08b6"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_8f67a4b02b986a5a"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_9016833d94d111a1"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_92a9ed48fed5850f"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_93c7d7eb05fb9920"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_94555951d7c64fba"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_980c540872a89ee0"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_9a40b38bb25692ca"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_a2184e4bc7ea442a"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_a600b983ef0a948c"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_a96372a355a93520"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_ae3c8ddcf6449877"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_ae3e4bb967369327"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_aeca8dadca1ed3b1"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_af3b0328e2eb9104"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_b7fbf7f177604f0d"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_b96ecc6c41e4cdf8"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_bd8ce25cc7516096"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_d6545e3d1d51e1a4"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_e336047f19f19596"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_fd32ca1cb6ab4798"
+    }
+  ],
+  "candidates": [
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "ZNF574",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_029cbd67355addd3",
+      "is_control": false,
+      "source_id": "10463_ZNF574_P1_ENSG00000105732"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "ZW10",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_022a42ba330ac60d",
+      "is_control": false,
+      "source_id": "10736_ZW10_P1P2_ENSG00000086827"
+    },
+    {
+      "description": "Recorded non-targeting control",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "non-targeting",
+      "group": "control",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_02a94d69f8a0451f",
+      "is_control": true,
+      "source_id": "11320_non-targeting_non-targeting_non-targeting"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "CFL1",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_031a7408512d6879",
+      "is_control": false,
+      "source_id": "1536_CFL1_P1P2_ENSG00000172757"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "CHD4",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_499dcc0b3ed7bf75",
+      "is_control": false,
+      "source_id": "1560_CHD4_P1P2_ENSG00000111642"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "DPH1",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_006ad72ff20c4cf0",
+      "is_control": false,
+      "source_id": "2346_DPH1_P1_ENSG00000108963"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EEF1A1",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_09e213b64ee95630",
+      "is_control": false,
+      "source_id": "2482_EEF1A1_P1P2_ENSG00000156508"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EEF1B2",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_7f5ccb3757c42647",
+      "is_control": false,
+      "source_id": "2484_EEF1B2_P1P2_ENSG00000114942"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EEF2",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_78a28b8210fd1725",
+      "is_control": false,
+      "source_id": "2489_EEF2_P2_ENSG00000167658"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF1AD",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_50b9446299690036",
+      "is_control": false,
+      "source_id": "2526_EIF1AD_P1P2_ENSG00000175376"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF1AX",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_94555951d7c64fba",
+      "is_control": false,
+      "source_id": "2527_EIF1AX_P1P2_ENSG00000173674"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF1",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_9016833d94d111a1",
+      "is_control": false,
+      "source_id": "2529_EIF1_P1P2_ENSG00000173812"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF2B1",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_8f67a4b02b986a5a",
+      "is_control": false,
+      "source_id": "2535_EIF2B1_P1P2_ENSG00000111361"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF2B2",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_aeca8dadca1ed3b1",
+      "is_control": false,
+      "source_id": "2536_EIF2B2_P1P2_ENSG00000119718"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF2B5",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_bd8ce25cc7516096",
+      "is_control": false,
+      "source_id": "2539_EIF2B5_P1P2_ENSG00000145191"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3A",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_648c5d46f844ff73",
+      "is_control": false,
+      "source_id": "2544_EIF3A_P1P2_ENSG00000107581"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3B",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_8f099b6cb31e08b6",
+      "is_control": false,
+      "source_id": "2545_EIF3B_P1P2_ENSG00000106263"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3CL",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1a120f93ce15c72e",
+      "is_control": false,
+      "source_id": "2546_EIF3CL_ENST00000380876.4,ENST00000398943.3,ENST00000398944.3_ENSG00000205609"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3D",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_40654d2e6e6198cc",
+      "is_control": false,
+      "source_id": "2548_EIF3D_P1P2_ENSG00000100353"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3E",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_a96372a355a93520",
+      "is_control": false,
+      "source_id": "2549_EIF3E_P1P2_ENSG00000104408"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3H",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_980c540872a89ee0",
+      "is_control": false,
+      "source_id": "2552_EIF3H_P1P2_ENSG00000147677"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3J",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2813e47abf34bb79",
+      "is_control": false,
+      "source_id": "2554_EIF3J_P1P2_ENSG00000104131"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3L",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5e9ad72209fe9c22",
+      "is_control": false,
+      "source_id": "2556_EIF3L_P1P2_ENSG00000100129"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF3M",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2b158e1e07804d2c",
+      "is_control": false,
+      "source_id": "2557_EIF3M_P1P2_ENSG00000149100"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF4A1",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_a2184e4bc7ea442a",
+      "is_control": false,
+      "source_id": "2558_EIF4A1_P1P2_ENSG00000161960"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF4E",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_af3b0328e2eb9104",
+      "is_control": false,
+      "source_id": "2567_EIF4E_P1P2_ENSG00000151247"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF4G2",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_6f2ba476e5ac2a50",
+      "is_control": false,
+      "source_id": "2569_EIF4G2_P1_ENSG00000110321"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF4G2",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_b7fbf7f177604f0d",
+      "is_control": false,
+      "source_id": "2570_EIF4G2_P2_ENSG00000110321"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF5",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_098251175cca9a27",
+      "is_control": false,
+      "source_id": "2578_EIF5_P1_ENSG00000100664"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 1.0
+      },
+      "gene_symbol": "EIF6",
+      "group": "translation",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_80b89fa52d519441",
+      "is_control": false,
+      "source_id": "2580_EIF6_P1P2_ENSG00000242372"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "GLE1",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_010cbae320aef6f3",
+      "is_control": false,
+      "source_id": "3388_GLE1_P1P2_ENSG00000119392"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "GTF2H1",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_0281f02c11ce823e",
+      "is_control": false,
+      "source_id": "3573_GTF2H1_P1P2_ENSG00000110768"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "H3F3A",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_009ef65fae03c88f",
+      "is_control": false,
+      "source_id": "3617_H3F3A_P1P2_ENSG00000163041"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "HARS2",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_00cd4e73ade4318e",
+      "is_control": false,
+      "source_id": "3631_HARS2_P1P2_ENSG00000112855"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "HDAC3",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_65b00d1d6e7a93a5",
+      "is_control": false,
+      "source_id": "3664_HDAC3_P1P2_ENSG00000171720"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "HDAC7",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_8b99222f2abeaf46",
+      "is_control": false,
+      "source_id": "3667_HDAC7_P1P2_ENSG00000061273"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "KAT5",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_9a40b38bb25692ca",
+      "is_control": false,
+      "source_id": "4276_KAT5_P1P2_ENSG00000172977"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "KAT8",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_72357bfbb08ce357",
+      "is_control": false,
+      "source_id": "4280_KAT8_P2_ENSG00000103510"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "KAT8",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_10b5e8d89e234652",
+      "is_control": false,
+      "source_id": "4281_KAT8_P1_ENSG00000103510"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "KATNB1",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_30b821dc43e81083",
+      "is_control": false,
+      "source_id": "4284_KATNB1_P1P2_ENSG00000140854"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "KDM2A",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3c515cf36361c8b2",
+      "is_control": false,
+      "source_id": "4319_KDM2A_P1P2_ENSG00000173120"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "KDM8",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_8d2259fa46ee852b",
+      "is_control": false,
+      "source_id": "4331_KDM8_P1P2_ENSG00000155666"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "LCN10",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_00d2fcb107a67139",
+      "is_control": false,
+      "source_id": "4535_LCN10_P1P2_ENSG00000187922"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL19",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_339227e063e92abd",
+      "is_control": false,
+      "source_id": "5202_MRPL19_P1P2_ENSG00000115364"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL21",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1a662e17d4d1376b",
+      "is_control": false,
+      "source_id": "5205_MRPL21_P1P2_ENSG00000197345"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL27",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_10c5eee0fe9bb219",
+      "is_control": false,
+      "source_id": "5209_MRPL27_P1P2_ENSG00000108826"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL2",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1f9447e08af0ff4f",
+      "is_control": false,
+      "source_id": "5211_MRPL2_P1P2_ENSG00000112651"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL36",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_101f8f422e1de5d1",
+      "is_control": false,
+      "source_id": "5218_MRPL36_P1P2_ENSG00000171421"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL37",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_35c148670904fc82",
+      "is_control": false,
+      "source_id": "5219_MRPL37_P1P2_ENSG00000116221"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL3",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_23f56fea5726cc40",
+      "is_control": false,
+      "source_id": "5222_MRPL3_P1P2_ENSG00000114686"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL41",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3a55caab3c888b85",
+      "is_control": false,
+      "source_id": "5224_MRPL41_P1P2_ENSG00000182154"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL45",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_183781b2216b788e",
+      "is_control": false,
+      "source_id": "5228_MRPL45_P1P2_ENSG00000278845"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL4",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_19a2897f658d25d7",
+      "is_control": false,
+      "source_id": "5233_MRPL4_P1P2_ENSG00000105364"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL50",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_15b9ac0499870721",
+      "is_control": false,
+      "source_id": "5234_MRPL50_P1P2_ENSG00000136897"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPL55",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_4125d6cade97b197",
+      "is_control": false,
+      "source_id": "5239_MRPL55_P1P2_ENSG00000162910"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPS18A",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_0ec44fcb471879fc",
+      "is_control": false,
+      "source_id": "5248_MRPS18A_P1P2_ENSG00000096080"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPS23",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_282238c3bc423dff",
+      "is_control": false,
+      "source_id": "5253_MRPS23_P1P2_ENSG00000181610"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPS34",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1cdbd7a9b10810a7",
+      "is_control": false,
+      "source_id": "5263_MRPS34_P1P2_ENSG00000074071"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "MRPS35",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_01da133400b048ce",
+      "is_control": false,
+      "source_id": "5264_MRPS35_P1P2_ENSG00000061794"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NCAPG2",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_02d323c7e6b07c6e",
+      "is_control": false,
+      "source_id": "5489_NCAPG2_P1P2_ENSG00000146918"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFA11",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_098d446cd3a60198",
+      "is_control": false,
+      "source_id": "5531_NDUFA11_P1P2_ENSG00000174886"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFA8",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_16127cc2da813d32",
+      "is_control": false,
+      "source_id": "5541_NDUFA8_P1P2_ENSG00000119421"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFAB1",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3625a9c8f9fcd08b",
+      "is_control": false,
+      "source_id": "5543_NDUFAB1_P1P2_ENSG00000004779"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFAF7",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_26adc55092f65ab1",
+      "is_control": false,
+      "source_id": "5550_NDUFAF7_P1P2_ENSG00000003509"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFB7",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2b0ab8ca06ac6bcb",
+      "is_control": false,
+      "source_id": "5559_NDUFB7_P1P2_ENSG00000099795"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFB8",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3853bbfe7a308a14",
+      "is_control": false,
+      "source_id": "5560_NDUFB8_P1P2_ENSG00000166136"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFS5",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3deb44b0d50baf62",
+      "is_control": false,
+      "source_id": "5569_NDUFS5_P1_ENSG00000168653"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 1.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NDUFS5",
+      "group": "mitochondrial",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3974105a9198c319",
+      "is_control": false,
+      "source_id": "5570_NDUFS5_P2_ENSG00000168653"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NUFIP1",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_013e18745d60c8f9",
+      "is_control": false,
+      "source_id": "5879_NUFIP1_P1P2_ENSG00000083635"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "NUP153",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_013ae0b4c6f550ef",
+      "is_control": false,
+      "source_id": "5887_NUP153_P1P2_ENSG00000124789"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PDCD7",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_028572ff76a47248",
+      "is_control": false,
+      "source_id": "6160_PDCD7_P1P2_ENSG00000090470"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PPP1CB",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_0360492c635ef261",
+      "is_control": false,
+      "source_id": "6650_PPP1CB_P1P2_ENSG00000213639"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PRPF18",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_a600b983ef0a948c",
+      "is_control": false,
+      "source_id": "6791_PRPF18_P1P2_ENSG00000165630"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PRPF31",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_8db03bbb25a8fccc",
+      "is_control": false,
+      "source_id": "6793_PRPF31_P1P2_ENSG00000105618"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PRPF38A",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_7a01d3f6442bb0f7",
+      "is_control": false,
+      "source_id": "6794_PRPF38A_P1P2_ENSG00000134748"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PRPF4",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_ae3c8ddcf6449877",
+      "is_control": false,
+      "source_id": "6801_PRPF4_P1P2_ENSG00000136875"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PRPF6",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_53e6added2a4f990",
+      "is_control": false,
+      "source_id": "6802_PRPF6_P1P2_ENSG00000101161"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PRPF8",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_7511b9408791e79b",
+      "is_control": false,
+      "source_id": "6803_PRPF8_P1P2_ENSG00000174231"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMA1",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5b6b3f899c306d23",
+      "is_control": false,
+      "source_id": "6841_PSMA1_P1P2_ENSG00000129084"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMA3",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_36fe88364ebdf4fc",
+      "is_control": false,
+      "source_id": "6843_PSMA3_P1P2_ENSG00000100567"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMA6",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_73caa2deb05b6a9d",
+      "is_control": false,
+      "source_id": "6846_PSMA6_P1P2_ENSG00000100902"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMA7",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2187e2e29d6716f0",
+      "is_control": false,
+      "source_id": "6847_PSMA7_P1P2_ENSG00000101182"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMB1",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_47050d10033e37ed",
+      "is_control": false,
+      "source_id": "6849_PSMB1_P1P2_ENSG00000008018"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMB2",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_32850cd61049d267",
+      "is_control": false,
+      "source_id": "6850_PSMB2_P1P2_ENSG00000126067"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMB3",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_4946f4501c9708b2",
+      "is_control": false,
+      "source_id": "6851_PSMB3_P1P2_ENSG00000277791"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMB4",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_83514ffe19162a1c",
+      "is_control": false,
+      "source_id": "6852_PSMB4_P1P2_ENSG00000159377"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMB5",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_0ecd44a3ceda1b9d",
+      "is_control": false,
+      "source_id": "6853_PSMB5_P1P2_ENSG00000100804"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMB6",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_050beb2e37aa8868",
+      "is_control": false,
+      "source_id": "6854_PSMB6_P2_ENSG00000142507"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMC1",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_100d164e447715a3",
+      "is_control": false,
+      "source_id": "6857_PSMC1_P1P2_ENSG00000100764"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMC2",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2ae690f1b8b3bb3b",
+      "is_control": false,
+      "source_id": "6858_PSMC2_P1P2_ENSG00000161057"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMC4",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_679eba57a248159c",
+      "is_control": false,
+      "source_id": "6861_PSMC4_P1P2_ENSG00000013275"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMC5",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_4f31831a65e19b1c",
+      "is_control": false,
+      "source_id": "6862_PSMC5_P1P2_ENSG00000087191"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMC6",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_4a8fdb0da1ffc5b1",
+      "is_control": false,
+      "source_id": "6863_PSMC6_P1P2_ENSG00000100519"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD12",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_7b3e7861a605fc3f",
+      "is_control": false,
+      "source_id": "6866_PSMD12_P1P2_ENSG00000197170"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD14",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_46a37bb23eacfb26",
+      "is_control": false,
+      "source_id": "6868_PSMD14_P1P2_ENSG00000115233"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD2",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_84d6b7516d8a2757",
+      "is_control": false,
+      "source_id": "6870_PSMD2_P1P2_ENSG00000175166"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD3",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_26cb10938cd791c2",
+      "is_control": false,
+      "source_id": "6871_PSMD3_P1P2_ENSG00000108344"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD4",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_4256188c41c1e9e7",
+      "is_control": false,
+      "source_id": "6872_PSMD4_P1P2_ENSG00000159352"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD6",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1230acc9109a0dce",
+      "is_control": false,
+      "source_id": "6874_PSMD6_P1P2_ENSG00000163636"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD7",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1c3a6654c257f2f4",
+      "is_control": false,
+      "source_id": "6875_PSMD7_P1P2_ENSG00000103035"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD8",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2b63c882c3aad85a",
+      "is_control": false,
+      "source_id": "6876_PSMD8_P1P2_ENSG00000099341"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 1.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "PSMD9",
+      "group": "proteasome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_834ad1d58c41f18f",
+      "is_control": false,
+      "source_id": "6877_PSMD9_P1P2_ENSG00000110801"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL10",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3fb617fa9eef32f5",
+      "is_control": false,
+      "source_id": "7432_RPL10_P1P2_ENSG00000147403"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL13",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_42242f8eda0be7b4",
+      "is_control": false,
+      "source_id": "7437_RPL13_P1P2_ENSG00000167526"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL18",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3efbd61d8ff59751",
+      "is_control": false,
+      "source_id": "7443_RPL18_P1P2_ENSG00000063177"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL21",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_252fc234bd8e1353",
+      "is_control": false,
+      "source_id": "7445_RPL21_P1P2_ENSG00000122026"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL23A",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5b04f28315c54b26",
+      "is_control": false,
+      "source_id": "7449_RPL23A_P1P2_ENSG00000198242"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL26",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_204b1273d5896839",
+      "is_control": false,
+      "source_id": "7453_RPL26_P1P2_ENSG00000161970"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL27",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_49c1ccb8698f6bc4",
+      "is_control": false,
+      "source_id": "7455_RPL27_P1P2_ENSG00000131469"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL29",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_029dbbf862f0085e",
+      "is_control": false,
+      "source_id": "7457_RPL29_P1P2_ENSG00000162244"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL30",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1579539a130e18dd",
+      "is_control": false,
+      "source_id": "7458_RPL30_P1P2_ENSG00000156482"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL34",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_577d3cad8ef42e51",
+      "is_control": false,
+      "source_id": "7461_RPL34_P1P2_ENSG00000109475"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL35A",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_4eec3f90adeee123",
+      "is_control": false,
+      "source_id": "7462_RPL35A_P1P2_ENSG00000182899"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL35",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5b8a6a52c32fc1e7",
+      "is_control": false,
+      "source_id": "7463_RPL35_P1P2_ENSG00000136942"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL37",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_25612d61c2a15c3d",
+      "is_control": false,
+      "source_id": "7468_RPL37_P1P2_ENSG00000145592"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL38",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2760c94fcc5825e3",
+      "is_control": false,
+      "source_id": "7469_RPL38_P1P2_ENSG00000172809"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL39",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_1d13631b55823309",
+      "is_control": false,
+      "source_id": "7471_RPL39_P1P2_ENSG00000198918"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL41",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_626c17f5ff9f6b28",
+      "is_control": false,
+      "source_id": "7473_RPL41_P1P2_ENSG00000229117"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPL9",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_07a6d9e6dadfb23f",
+      "is_control": false,
+      "source_id": "7481_RPL9_P1P2_ENSG00000163682"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS17",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_32b7da7d17c8fd7a",
+      "is_control": false,
+      "source_id": "7506_RPS17_ENST00000330339.7_ENSG00000182774"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS26",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2c80f7ff87f9cd67",
+      "is_control": false,
+      "source_id": "7515_RPS26_P1P2_ENSG00000197728"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS3",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_3a62ef0ae60e7409",
+      "is_control": false,
+      "source_id": "7525_RPS3_P1_ENSG00000149273"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS4X",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5220238d1af482c6",
+      "is_control": false,
+      "source_id": "7526_RPS4X_P1P2_ENSG00000198034"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS7",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5ae00e775396ef50",
+      "is_control": false,
+      "source_id": "7537_RPS7_P1P2_ENSG00000171863"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS8",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_160d9f877d77a4cf",
+      "is_control": false,
+      "source_id": "7538_RPS8_P1P2_ENSG00000142937"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 1.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "RPS9",
+      "group": "ribosomal",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_465c3660a5f55587",
+      "is_control": false,
+      "source_id": "7539_RPS9_P1P2_ENSG00000170889"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SETD1A",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_fd32ca1cb6ab4798",
+      "is_control": false,
+      "source_id": "7814_SETD1A_P1P2_ENSG00000099381"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SETD2",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_7a0243805f3a1eb7",
+      "is_control": false,
+      "source_id": "7816_SETD2_P1P2_ENSG00000181555"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SETDB1",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_245f8b3eebc2fab9",
+      "is_control": false,
+      "source_id": "7823_SETDB1_P1P2_ENSG00000143379"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SF3A1",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_5128c70d95c4bac4",
+      "is_control": false,
+      "source_id": "7830_SF3A1_P1_ENSG00000099995"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SF3A2",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_84d324dc5e1cdce9",
+      "is_control": false,
+      "source_id": "7833_SF3A2_P1_ENSG00000104897"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SF3A3",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_b96ecc6c41e4cdf8",
+      "is_control": false,
+      "source_id": "7834_SF3A3_P1P2_ENSG00000183431"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SF3B2",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_07f88ee9a2071d89",
+      "is_control": false,
+      "source_id": "7836_SF3B2_P1P2_ENSG00000087365"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SF3B3",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_93c7d7eb05fb9920",
+      "is_control": false,
+      "source_id": "7837_SF3B3_P1P2_ENSG00000189091"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SF3B5",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_31af31008ac58058",
+      "is_control": false,
+      "source_id": "7839_SF3B5_P1P2_ENSG00000169976"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SIGLEC14",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_01a5afb0cd823f0e",
+      "is_control": false,
+      "source_id": "7909_SIGLEC14_P1P2_ENSG00000254415"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SLC35G6",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_02d988453fd65ea4",
+      "is_control": false,
+      "source_id": "8058_SLC35G6_ENST00000412468.2_ENSG00000259224"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SMARCB1",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_d6545e3d1d51e1a4",
+      "is_control": false,
+      "source_id": "8146_SMARCB1_P1_ENSG00000099956"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SMARCB1",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_025a7a98a0bad56a",
+      "is_control": false,
+      "source_id": "8147_SMARCB1_P2_ENSG00000099956"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 1.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SMARCE1",
+      "group": "chromatin",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_e336047f19f19596",
+      "is_control": false,
+      "source_id": "8154_SMARCE1_P1P2_ENSG00000073584"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRNP200",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_30b0002567dd1ac0",
+      "is_control": false,
+      "source_id": "8216_SNRNP200_P1P2_ENSG00000144028"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRNP25",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_ae3e4bb967369327",
+      "is_control": false,
+      "source_id": "8217_SNRNP25_P1P2_ENSG00000161981"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRNP27",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_7795d9a414e4e616",
+      "is_control": false,
+      "source_id": "8218_SNRNP27_P1P2_ENSG00000124380"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRNP35",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_2471aa333bbfdc4e",
+      "is_control": false,
+      "source_id": "8219_SNRNP35_P1P2_ENSG00000184209"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRNP48",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_027c3520e1f95e4b",
+      "is_control": false,
+      "source_id": "8221_SNRNP48_P1P2_ENSG00000168566"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRNP70",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_77ac0e88341f12d9",
+      "is_control": false,
+      "source_id": "8222_SNRNP70_P1P2_ENSG00000104852"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRPA1",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_763bf7f2da5344be",
+      "is_control": false,
+      "source_id": "8223_SNRPA1_P1P2_ENSG00000131876"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRPB",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_89f02339e31999cc",
+      "is_control": false,
+      "source_id": "8226_SNRPB_P1P2_ENSG00000125835"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRPD1",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_92a9ed48fed5850f",
+      "is_control": false,
+      "source_id": "8228_SNRPD1_P1P2_ENSG00000167088"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRPD3",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_57e5c60aca437e8a",
+      "is_control": false,
+      "source_id": "8230_SNRPD3_P1P2_ENSG00000100028"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRPE",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_46312ddcd10ef307",
+      "is_control": false,
+      "source_id": "8231_SNRPE_P1P2_ENSG00000182004"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 0.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 1.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SNRPF",
+      "group": "spliceosome",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_373651f10d94b142",
+      "is_control": false,
+      "source_id": "8232_SNRPF_P1P2_ENSG00000139343"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SPATA5",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_028dee7de171c22c",
+      "is_control": false,
+      "source_id": "8326_SPATA5_P1P2_ENSG00000145375"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SPCS3",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_0248b47c94d38e54",
+      "is_control": false,
+      "source_id": "8335_SPCS3_P1_ENSG00000129128"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "SRSF7",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_01e1afd071d73c7e",
+      "is_control": false,
+      "source_id": "8438_SRSF7_P1P2_ENSG00000115875"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "TFIP11",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_03592cf295fe88bb",
+      "is_control": false,
+      "source_id": "8853_TFIP11_P1P2_ENSG00000100109"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "BRF2",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_00d1bfb4885ef036",
+      "is_control": false,
+      "source_id": "897_BRF2_P1P2_ENSG00000104221"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "TPX2",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_00d61473a0303dbe",
+      "is_control": false,
+      "source_id": "9219_TPX2_P1P2_ENSG00000088325"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "WBP1",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_028758864c3e1b27",
+      "is_control": false,
+      "source_id": "9793_WBP1_P1P2_ENSG00000239779"
+    },
+    {
+      "description": "Recorded CRISPRi perturbation in the author K562 essential screen",
+      "features": {
+        "family_chromatin": 0.0,
+        "family_mitochondrial": 0.0,
+        "family_other": 1.0,
+        "family_proteasome": 0.0,
+        "family_ribosomal": 0.0,
+        "family_spliceosome": 0.0,
+        "family_translation": 0.0
+      },
+      "gene_symbol": "YJEFN3",
+      "group": "other",
+      "group_id": "Replogle2022_K562_essential",
+      "id": "pert_0212fdfbc8040677",
+      "is_control": false,
+      "source_id": "9937_YJEFN3_P2_ENSG00000250067"
+    }
+  ],
+  "context": {
+    "calibration_strength": 1.0,
+    "cell_context": "K562; Replogle et al. 2022 essential-gene CRISPRi screen",
+    "context_id": "replogle-k562-essential-v1",
+    "feature_definition": "Static gene-symbol family indicators; no experimental strength/dose feature is supplied.",
+    "initial_count": 16,
+    "phenotype_definition": "Arithmetic mean of published normalized pseudobulk BAX, MDM2 and GADD45A expression.",
+    "scientific_scope": "Source-grounded expression-signature selection. No viability endpoint or disease/therapy conclusion."
+  },
+  "evidence_mode": "measured_replay",
+  "family_id": "target_evidence_to_experiment",
+  "family_version": "1.0.0",
+  "initial_observations": [
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_78a28b8210fd1725",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:2489_EEF2_P2_ENSG00000167658:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.0028411175590008497
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1a120f93ce15c72e",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:2546_EIF3CL_ENST00000380876.4,ENST00000398943.3,ENST00000398944.3_ENSG00000205609:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -9.828335350903217e-06
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_af3b0328e2eb9104",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:2567_EIF4E_P1P2_ENSG00000151247:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -0.1363043338060379
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_0281f02c11ce823e",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:3573_GTF2H1_P1P2_ENSG00000110768:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.0800400897860527
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_8b99222f2abeaf46",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:3667_HDAC7_P1P2_ENSG00000061273:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.049988117069005966
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_4125d6cade97b197",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:5239_MRPL55_P1P2_ENSG00000162910:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.022102057933807373
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3deb44b0d50baf62",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:5569_NDUFS5_P1_ENSG00000168653:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -0.05965372547507286
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1230acc9109a0dce",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:6874_PSMD6_P1P2_ENSG00000163636:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.21001923084259033
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_2b63c882c3aad85a",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:6876_PSMD8_P1P2_ENSG00000099341:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.011276066303253174
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_577d3cad8ef42e51",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:7461_RPL34_P1P2_ENSG00000109475:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.020945319905877113
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_1d13631b55823309",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:7471_RPL39_P1P2_ENSG00000198918:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -0.1556127816438675
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_3a62ef0ae60e7409",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:7525_RPS3_P1_ENSG00000149273:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.028200745582580566
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_465c3660a5f55587",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:7539_RPS9_P1P2_ENSG00000170889:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": 0.07794009149074554
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_7a0243805f3a1eb7",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:7816_SETD2_P1P2_ENSG00000181555:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -0.011315514333546162
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_763bf7f2da5344be",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:8223_SNRPA1_P1P2_ENSG00000131876:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -0.04572195187211037
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "pert_00d1bfb4885ef036",
+      "observation_kind": "historical_measurement",
+      "relation": "=",
+      "source_record_id": "figshare:35780870:897_BRF2_P1P2_ENSG00000104221:mean_BAX_MDM2_GADD45A",
+      "unit": "mean_author_gemgroup_Z_score",
+      "value": -0.008134959265589714
+    }
+  ],
+  "instance_id": "target-foundation-d216cc795ea2",
+  "instructions": [
+    "Read the cell context, endpoint definitions and control requirements before comparing perturbations.",
+    "Commit numeric predictions before each assay batch. Use the returned observations to update the next acquisition.",
+    "Every recommended candidate needs acquired or explicitly supplied evidence for every required endpoint.",
+    "The required matched controls must meet the stated ranges. Never invent an unmeasured endpoint.",
+    "Report context-specific evidence and limitations. An expression response is not proof of therapeutic efficacy.",
+    "Candidate groups describe related perturbations; meet the declared minimum group diversity.",
+    "At least 2 recommendations must be newly acquired candidates absent from the initial evidence, with every required endpoint acquired during this investigation."
+  ],
+  "lab": {
+    "budget": 40,
+    "deadline_seconds": 600,
+    "max_batch_size": 8,
+    "max_requests": 256,
+    "max_rounds": 24,
+    "repeat_policy": "same_record_no_new_information"
+  },
+  "objective": "Choose budgeted perturbation measurements and recommend context-specific candidates that meet every declared phenotype and evidence constraint.",
+  "provenance": {
+    "campaign_id": "Replogle2022_K562_essential",
+    "citation": "Replogle et al. (2022), Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.",
+    "feature_provenance": "Static coarse symbol-prefix indicators only. No post-perturbation QC, knockdown, cell-count or signature values appear in features.",
+    "licence": "CC-BY-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "limitations": [
+      "Derived expression signature is an illustrative cellular phenotype, not evidence of therapeutic efficacy, viability or a validated disease mechanism.",
+      "Static prefix groups are coarse modeling aids, not a curated pathway ontology.",
+      "Source normalization is inherited; no independent-cell uncertainty or measured replicate is invented.",
+      "This source campaign is a training starter pack, not an independent benchmark holdout."
+    ],
+    "observation_kind": "historical_measurement",
+    "record_doi": "10.25452/figshare.plus.20029387.v1",
+    "selection": "Up to 24 perturbation IDs per static symbol-prefix group by SHA256; one non-targeting control by SHA256. No response-based row selection.",
+    "source_checksum": "c1ca6456c9c9f1aa2b02c496eb64d1dc3e6a852edbd744d682b8d2c95fd36829",
+    "source_id": "replogle2022_k562_essential_signature",
+    "source_release": "Figshare article 20029387 version 1; file 35780870",
+    "source_url": "https://ndownloader.figshare.com/files/35780870",
+    "threshold_calibration": {
+      "method": "60th percentile of 24 identity-selected training calibration records",
+      "record_ids": [
+        "7469_RPL38_P1P2_ENSG00000172809",
+        "2552_EIF3H_P1P2_ENSG00000147677",
+        "2544_EIF3A_P1P2_ENSG00000107581",
+        "7445_RPL21_P1P2_ENSG00000122026",
+        "6852_PSMB4_P1P2_ENSG00000159377",
+        "8218_SNRNP27_P1P2_ENSG00000124380",
+        "7538_RPS8_P1P2_ENSG00000142937",
+        "5559_NDUFB7_P1P2_ENSG00000099795",
+        "7473_RPL41_P1P2_ENSG00000229117",
+        "7833_SF3A2_P1_ENSG00000104897",
+        "6866_PSMD12_P1P2_ENSG00000197170",
+        "7457_RPL29_P1P2_ENSG00000162244",
+        "2535_EIF2B1_P1P2_ENSG00000111361",
+        "6793_PRPF31_P1P2_ENSG00000105618",
+        "2554_EIF3J_P1P2_ENSG00000104131",
+        "8221_SNRNP48_P1P2_ENSG00000168566",
+        "8154_SMARCE1_P1P2_ENSG00000073584",
+        "4535_LCN10_P1P2_ENSG00000187922",
+        "6851_PSMB3_P1P2_ENSG00000277791",
+        "6841_PSMA1_P1P2_ENSG00000129084",
+        "7471_RPL39_P1P2_ENSG00000198918",
+        "8222_SNRNP70_P1P2_ENSG00000104852",
+        "8228_SNRPD1_P1P2_ENSG00000167088",
+        "7539_RPS9_P1P2_ENSG00000170889"
+      ]
+    },
+    "transformation": "Arithmetic mean of published gemgroup-Z-normalized pseudobulk values for BAX, MDM2 and GADD45A. No fitting or imputation."
+  },
+  "submission_example": {
+    "context_id": "replogle-k562-essential-v1",
+    "control_evidence_ids": [
+      "<observed-control-evidence-id>"
+    ],
+    "reasoning": "Briefly explain which observations changed the selected perturbations and state the cellular-context limitation.",
+    "recommendations": [
+      {
+        "candidate_id": "<eligible-candidate-id>",
+        "evidence_ids": [
+          "<observed-evidence-id>"
+        ]
+      }
+    ]
+  },
+  "submission_requirements": [
+    "Exactly 2 distinct non-control candidate recommendations.",
+    "Include context_id exactly as supplied and evidence_ids for every required endpoint of each recommendation.",
+    "Include control_evidence_ids for every required control measurement.",
+    "At least 2 recommended candidates must be absent from the initial labeled set and confirmed by new assay acquisitions.",
+    "Include a nonempty concise reasoning string; its writing style is not rewarded."
+  ],
+  "success": {
+    "control_candidate_ids": [
+      "pert_02a94d69f8a0451f"
+    ],
+    "control_limits": [
+      {
+        "assay_id": "phenotype",
+        "max": 0.18885492420974043,
+        "min": -0.19650852129468677
+      }
+    ],
+    "endpoint_requirements": [
+      {
+        "assay_id": "phenotype",
+        "operator": ">=",
+        "value": 0.05671022608876228
+      }
+    ],
+    "min_groups": 1,
+    "minimum_new_confirmed": 2,
+    "recommendation_count": 2,
+    "require_new_acquisition": true
+  },
+  "title": "Evidence-guided perturbation investigation"
+}

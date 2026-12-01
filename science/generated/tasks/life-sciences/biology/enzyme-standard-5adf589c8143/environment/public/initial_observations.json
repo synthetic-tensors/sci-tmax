@@ -1,0 +1,38 @@
+[
+  {
+    "assay_id": "specific_activity",
+    "candidate_id": "c_7ca1e02dc318a6",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-enzyme-c_7ca1e02dc318a6-activity",
+    "unit": "U/mg",
+    "value": 87.80943
+  },
+  {
+    "assay_id": "specific_activity",
+    "candidate_id": "c_42a4e6d6ce4ccf",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-enzyme-c_42a4e6d6ce4ccf-activity",
+    "unit": "U/mg",
+    "value": 117.546161
+  },
+  {
+    "assay_id": "specific_activity",
+    "candidate_id": "c_02a74f9876520e",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-enzyme-c_02a74f9876520e-activity",
+    "unit": "U/mg",
+    "value": 62.488986
+  },
+  {
+    "assay_id": "specific_activity",
+    "candidate_id": "c_aa3d19f19f28ce",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-enzyme-c_aa3d19f19f28ce-activity",
+    "unit": "U/mg",
+    "value": 56.369515
+  }
+]

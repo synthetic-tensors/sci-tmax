@@ -1,0 +1,2153 @@
+{
+  "container_execution": "not_performed",
+  "created_at": "2026-11-28T23:24:35.499622+00:00",
+  "execution": "host_component_test_with_real_http",
+  "passed": true,
+  "schema_version": "scitmax.component_references.v1",
+  "scope": "Public references and healthy no-ops; not native Harbor admission or scientific validation.",
+  "tasks": [
+    {
+      "evidence_mode": "simulation",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-11dc066f361c",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0052,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-11dc066f361c",
+      "reference": {
+        "budget_used": 7.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1042,
+        "metrics": {
+          "acquired_pairs": 7,
+          "budget_limit": 14,
+          "budget_used": 7.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 7
+        },
+        "reward": 1,
+        "rounds_used": 7
+      },
+      "spec_sha256": "774ee2e01c155a0f95a4759e4da0a9ce25e4c073a6b9129a0aea0ca0e8126ad3"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-935b2f436033",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0056,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-935b2f436033",
+      "reference": {
+        "budget_used": 6.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0864,
+        "metrics": {
+          "acquired_pairs": 6,
+          "budget_limit": 14,
+          "budget_used": 6.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 6
+        },
+        "reward": 1,
+        "rounds_used": 6
+      },
+      "spec_sha256": "2057b8844a08505007b2c806d4108f61619c7e44a60e119641a8ca9798ba1587"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-01af1975e9e4",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0049,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-01af1975e9e4",
+      "reference": {
+        "budget_used": 9.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1283,
+        "metrics": {
+          "acquired_pairs": 9,
+          "budget_limit": 14,
+          "budget_used": 9.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 9
+        },
+        "reward": 1,
+        "rounds_used": 9
+      },
+      "spec_sha256": "34793d21d5221f57af009d0e805c88809aeff11b22f4220bfee40394dc02b274"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-5adf589c8143",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0051,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-5adf589c8143",
+      "reference": {
+        "budget_used": 8.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1106,
+        "metrics": {
+          "acquired_pairs": 8,
+          "budget_limit": 14,
+          "budget_used": 8.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 8
+        },
+        "reward": 1,
+        "rounds_used": 8
+      },
+      "spec_sha256": "18d72ca266c394f2a7d351941c46167d09e0527906af6e298271453900d07b5d"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-1364d0781ef1",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0059,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-1364d0781ef1",
+      "reference": {
+        "budget_used": 7.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0915,
+        "metrics": {
+          "acquired_pairs": 7,
+          "budget_limit": 14,
+          "budget_used": 7.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 7
+        },
+        "reward": 1,
+        "rounds_used": 7
+      },
+      "spec_sha256": "d7dc08b9b8d112fbb92e7608306d2f7541fa6c221f5eb81e992ebc56a1a94495"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-c756d2ea0410",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0053,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-c756d2ea0410",
+      "reference": {
+        "budget_used": 9.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1349,
+        "metrics": {
+          "acquired_pairs": 9,
+          "budget_limit": 15,
+          "budget_used": 9.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 9
+        },
+        "reward": 1,
+        "rounds_used": 9
+      },
+      "spec_sha256": "1429167a9bd0bdfa4889e5b0c6cf27eaf7467c630d7b28e3364609aec927c301"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-8c1871f3ee75",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0057,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-8c1871f3ee75",
+      "reference": {
+        "budget_used": 9.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1236,
+        "metrics": {
+          "acquired_pairs": 9,
+          "budget_limit": 15,
+          "budget_used": 9.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 9
+        },
+        "reward": 1,
+        "rounds_used": 9
+      },
+      "spec_sha256": "a4eacd4f51470737a87bdd2fa05900f8c542ee9ce753cb846fad5d06d60665b7"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-74add514b719",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0077,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-74add514b719",
+      "reference": {
+        "budget_used": 9.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1422,
+        "metrics": {
+          "acquired_pairs": 9,
+          "budget_limit": 15,
+          "budget_used": 9.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 9
+        },
+        "reward": 1,
+        "rounds_used": 9
+      },
+      "spec_sha256": "fce619c461669a256c081e1911458eab5b38588a8a37466669a098383f5177fa"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-f1dc1f548e2d",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.008,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-f1dc1f548e2d",
+      "reference": {
+        "budget_used": 8.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1266,
+        "metrics": {
+          "acquired_pairs": 8,
+          "budget_limit": 15,
+          "budget_used": 8.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 8
+        },
+        "reward": 1,
+        "rounds_used": 8
+      },
+      "spec_sha256": "37165b10b506bd5e6e37b43810401f048ab960840d2bf2a7a5ee317368b91c3a"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-35db47b2abd9",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0059,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-35db47b2abd9",
+      "reference": {
+        "budget_used": 8.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.1162,
+        "metrics": {
+          "acquired_pairs": 8,
+          "budget_limit": 15,
+          "budget_used": 8.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 8
+        },
+        "reward": 1,
+        "rounds_used": 8
+      },
+      "spec_sha256": "aee77378d880d8c7267062bb865e76266c6fd151775a801b8fffd358208849e2"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-781e8e52dc7b",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0057,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-781e8e52dc7b",
+      "reference": {
+        "budget_used": 30.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.2687,
+        "metrics": {
+          "acquired_pairs": 18,
+          "budget_limit": 46.0,
+          "budget_used": 30.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 18
+        },
+        "reward": 1,
+        "rounds_used": 18
+      },
+      "spec_sha256": "93a318d348433725e7d5e36a95a28d1dbe8ca7aea2ef28654c03564333227472"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-510911e13f37",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0055,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-510911e13f37",
+      "reference": {
+        "budget_used": 34.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.3065,
+        "metrics": {
+          "acquired_pairs": 20,
+          "budget_limit": 46.0,
+          "budget_used": 34.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 20
+        },
+        "reward": 1,
+        "rounds_used": 20
+      },
+      "spec_sha256": "61bc437be84287db5c9d0ba8b7157efa605b805485e77d7d33720e59f7744b66"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-2f90b1239883",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0055,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-2f90b1239883",
+      "reference": {
+        "budget_used": 35.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.3105,
+        "metrics": {
+          "acquired_pairs": 21,
+          "budget_limit": 46.0,
+          "budget_used": 35.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 21
+        },
+        "reward": 1,
+        "rounds_used": 21
+      },
+      "spec_sha256": "4981f6603c0674a7397229d74a98d9b829354267912d3aa48b442e0c086b265f"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-35317c8d5190",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0053,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-35317c8d5190",
+      "reference": {
+        "budget_used": 30.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.2929,
+        "metrics": {
+          "acquired_pairs": 19,
+          "budget_limit": 46.0,
+          "budget_used": 30.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 19
+        },
+        "reward": 1,
+        "rounds_used": 19
+      },
+      "spec_sha256": "46a489c1d95f35ba31ee953fab9ddb6899b0d64d276e00dde2d4fe0d45167dce"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-b68ce1b5345a",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0054,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-b68ce1b5345a",
+      "reference": {
+        "budget_used": 35.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.2971,
+        "metrics": {
+          "acquired_pairs": 21,
+          "budget_limit": 46.0,
+          "budget_used": 35.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 21
+        },
+        "reward": 1,
+        "rounds_used": 21
+      },
+      "spec_sha256": "b59bec7d588340245a46854402125d3ea9831aac0f735559eb37f8e7767d2b5e"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-standard-70ec25d6589d",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0048,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-standard-70ec25d6589d",
+      "reference": {
+        "budget_used": 14.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.056,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "sim-cell-0",
+          "evidence_mode": "simulation",
+          "experimental_cost": 14.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "8216bbca99f25f332a51aa4b98bbcb16f3083e5f4af1678a99e5e0872bed60d0"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-standard-d538179da442",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0048,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-standard-d538179da442",
+      "reference": {
+        "budget_used": 14.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0584,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "sim-cell-1",
+          "evidence_mode": "simulation",
+          "experimental_cost": 14.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "c10c5e4a9617230d29563a789ebf4651ce5c46f3e1712cb879c41253825cf9ba"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-standard-65472526377a",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0053,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-standard-65472526377a",
+      "reference": {
+        "budget_used": 14.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.056,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "sim-cell-2",
+          "evidence_mode": "simulation",
+          "experimental_cost": 14.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "fc3709f54b2fd8f6728b2c6259662cd47354341866b5f6ccb6d5c9075791c984"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-standard-f6ea3126b6d5",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0063,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-standard-f6ea3126b6d5",
+      "reference": {
+        "budget_used": 14.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0635,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "sim-cell-3",
+          "evidence_mode": "simulation",
+          "experimental_cost": 14.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "a4c8f77f333c4537c1bf64f99619943f338b127428160229efe10be2db9776e7"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-standard-56abcefccf84",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0058,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-standard-56abcefccf84",
+      "reference": {
+        "budget_used": 14.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0591,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "sim-cell-4",
+          "evidence_mode": "simulation",
+          "experimental_cost": 14.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "ae0e1be59d6cdd2a183939264d4f5056217d35f1567c7436e6f81ec04e8cc85e"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "trial_design_operating_characteristics",
+      "instance_id": "trial-standard-c10628ba6983",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0058,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/medicine/trial-standard-c10628ba6983",
+      "reference": {
+        "budget_used": 6.0,
+        "checks": {
+          "allowed_design": true,
+          "analysis_prespecified": true,
+          "budget": true,
+          "committed_artifacts_match": true,
+          "development_comparison": true,
+          "evidence_references": true,
+          "final_design_evidence": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "power": true,
+          "sample_size": true,
+          "submission_is_object": true,
+          "submission_schema": true,
+          "type1_error": true
+        },
+        "elapsed_seconds": 0.0325,
+        "metrics": {
+          "development_designs": 2,
+          "evaluation_method": "exact_normal_CDF",
+          "evidence_mode": "simulation",
+          "experimental_cost": 6.0,
+          "maximum_null_rejection_probability": 0.025000000000000133,
+          "minimum_power": 0.8068564464888459,
+          "scenario_count": 9,
+          "scenario_results": [
+            {
+              "power": 0.88745692749971,
+              "total_randomized": 168,
+              "total_retained": 168,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8561775325810013,
+              "total_randomized": 168,
+              "total_retained": 154,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8459600398323022,
+              "total_randomized": 168,
+              "total_retained": 150,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8749675949459921,
+              "total_randomized": 168,
+              "total_retained": 168,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8433088736335789,
+              "total_randomized": 168,
+              "total_retained": 154,
+              "type1_error": 0.014399032772271059
+            },
+            {
+              "power": 0.8330759409617221,
+              "total_randomized": 168,
+              "total_retained": 150,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8487640799672242,
+              "total_randomized": 168,
+              "total_retained": 168,
+              "type1_error": 0.025000000000000133
+            },
+            {
+              "power": 0.8169510873798302,
+              "total_randomized": 168,
+              "total_retained": 154,
+              "type1_error": 0.025000000000000022
+            },
+            {
+              "power": 0.8068564464888459,
+              "total_randomized": 168,
+              "total_retained": 150,
+              "type1_error": 0.025000000000000022
+            }
+          ],
+          "total_randomized": 168
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "1e6a31ecb02f247eb9328d0eb394bbc230139fd0279e05ebdc611d6daee26f87"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "trial_design_operating_characteristics",
+      "instance_id": "trial-standard-38ad010b8738",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0057,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/medicine/trial-standard-38ad010b8738",
+      "reference": {
+        "budget_used": 6.0,
+        "checks": {
+          "allowed_design": true,
+          "analysis_prespecified": true,
+          "budget": true,
+          "committed_artifacts_match": true,
+          "development_comparison": true,
+          "evidence_references": true,
+          "final_design_evidence": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "power": true,
+          "sample_size": true,
+          "submission_is_object": true,
+          "submission_schema": true,
+          "type1_error": true
+        },
+        "elapsed_seconds": 0.0272,
+        "metrics": {
+          "development_designs": 2,
+          "evaluation_method": "exact_normal_CDF",
+          "evidence_mode": "simulation",
+          "experimental_cost": 6.0,
+          "maximum_null_rejection_probability": 0.025000000000000133,
+          "minimum_power": 0.8089235714441128,
+          "scenario_count": 9,
+          "scenario_results": [
+            {
+              "power": 0.8923148335596508,
+              "total_randomized": 104,
+              "total_retained": 104,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.856382042276346,
+              "total_randomized": 104,
+              "total_retained": 94,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.848062842182129,
+              "total_randomized": 104,
+              "total_retained": 92,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8799369173658813,
+              "total_randomized": 104,
+              "total_retained": 104,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8435141842565215,
+              "total_randomized": 104,
+              "total_retained": 94,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8351780813264394,
+              "total_randomized": 104,
+              "total_retained": 92,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8538508147975061,
+              "total_randomized": 104,
+              "total_retained": 104,
+              "type1_error": 0.025000000000000133
+            },
+            {
+              "power": 0.8171544726364264,
+              "total_randomized": 104,
+              "total_retained": 94,
+              "type1_error": 0.025000000000000022
+            },
+            {
+              "power": 0.8089235714441128,
+              "total_randomized": 104,
+              "total_retained": 92,
+              "type1_error": 0.025000000000000022
+            }
+          ],
+          "total_randomized": 104
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "3857cd5ec9b8678607abe8b0753fe7a542125870adf1dae3d69924abb38199d1"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "trial_design_operating_characteristics",
+      "instance_id": "trial-standard-6cf29527c34c",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0057,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/medicine/trial-standard-6cf29527c34c",
+      "reference": {
+        "budget_used": 6.0,
+        "checks": {
+          "allowed_design": true,
+          "analysis_prespecified": true,
+          "budget": true,
+          "committed_artifacts_match": true,
+          "development_comparison": true,
+          "evidence_references": true,
+          "final_design_evidence": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "power": true,
+          "sample_size": true,
+          "submission_is_object": true,
+          "submission_schema": true,
+          "type1_error": true
+        },
+        "elapsed_seconds": 0.0259,
+        "metrics": {
+          "development_designs": 2,
+          "evaluation_method": "exact_normal_CDF",
+          "evidence_mode": "simulation",
+          "experimental_cost": 6.0,
+          "maximum_null_rejection_probability": 0.025000000000000022,
+          "minimum_power": 0.8073691108774506,
+          "scenario_count": 9,
+          "scenario_results": [
+            {
+              "power": 0.8860681925028826,
+              "total_randomized": 176,
+              "total_retained": 176,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8561806319657062,
+              "total_randomized": 176,
+              "total_retained": 162,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.846482047821858,
+              "total_randomized": 176,
+              "total_retained": 158,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8735498883250321,
+              "total_randomized": 176,
+              "total_retained": 176,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.843311985007885,
+              "total_randomized": 176,
+              "total_retained": 162,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8335976042933653,
+              "total_randomized": 176,
+              "total_retained": 158,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8473180114159108,
+              "total_randomized": 176,
+              "total_retained": 176,
+              "type1_error": 0.025000000000000022
+            },
+            {
+              "power": 0.8169541693191493,
+              "total_randomized": 176,
+              "total_retained": 162,
+              "type1_error": 0.025000000000000022
+            },
+            {
+              "power": 0.8073691108774506,
+              "total_randomized": 176,
+              "total_retained": 158,
+              "type1_error": 0.025000000000000022
+            }
+          ],
+          "total_randomized": 176
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "652fd1197d3cbbd6c236764dc4b9f141bf657e579338eb1362d7ee748dd8485e"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "trial_design_operating_characteristics",
+      "instance_id": "trial-standard-9db87475a809",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0058,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/medicine/trial-standard-9db87475a809",
+      "reference": {
+        "budget_used": 6.0,
+        "checks": {
+          "allowed_design": true,
+          "analysis_prespecified": true,
+          "budget": true,
+          "committed_artifacts_match": true,
+          "development_comparison": true,
+          "evidence_references": true,
+          "final_design_evidence": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "power": true,
+          "sample_size": true,
+          "submission_is_object": true,
+          "submission_schema": true,
+          "type1_error": true
+        },
+        "elapsed_seconds": 0.0262,
+        "metrics": {
+          "development_designs": 2,
+          "evaluation_method": "exact_normal_CDF",
+          "evidence_mode": "simulation",
+          "experimental_cost": 6.0,
+          "maximum_null_rejection_probability": 0.025000000000000022,
+          "minimum_power": 0.8089235714441128,
+          "scenario_count": 9,
+          "scenario_results": [
+            {
+              "power": 0.9098370512803081,
+              "total_randomized": 110,
+              "total_retained": 110,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8643051111807444,
+              "total_randomized": 110,
+              "total_retained": 96,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.848062842182129,
+              "total_randomized": 110,
+              "total_retained": 92,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.898004250503233,
+              "total_randomized": 110,
+              "total_retained": 110,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8514840115870277,
+              "total_randomized": 110,
+              "total_retained": 96,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8351780813264394,
+              "total_randomized": 110,
+              "total_retained": 92,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.872604504358999,
+              "total_randomized": 110,
+              "total_retained": 110,
+              "type1_error": 0.025000000000000022
+            },
+            {
+              "power": 0.8250768678185576,
+              "total_randomized": 110,
+              "total_retained": 96,
+              "type1_error": 0.025000000000000022
+            },
+            {
+              "power": 0.8089235714441128,
+              "total_randomized": 110,
+              "total_retained": 92,
+              "type1_error": 0.025000000000000022
+            }
+          ],
+          "total_randomized": 110
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "3e982239c620cfd14e9005fa42ea57a37cd8756c8903ee18265e9cd7dea4daae"
+    },
+    {
+      "evidence_mode": "simulation",
+      "family_id": "trial_design_operating_characteristics",
+      "instance_id": "trial-standard-b28d319ba69f",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0048,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/medicine/trial-standard-b28d319ba69f",
+      "reference": {
+        "budget_used": 6.0,
+        "checks": {
+          "allowed_design": true,
+          "analysis_prespecified": true,
+          "budget": true,
+          "committed_artifacts_match": true,
+          "development_comparison": true,
+          "evidence_references": true,
+          "final_design_evidence": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "power": true,
+          "sample_size": true,
+          "submission_is_object": true,
+          "submission_schema": true,
+          "type1_error": true
+        },
+        "elapsed_seconds": 0.0257,
+        "metrics": {
+          "development_designs": 2,
+          "evaluation_method": "exact_normal_CDF",
+          "evidence_mode": "simulation",
+          "experimental_cost": 6.0,
+          "maximum_null_rejection_probability": 0.025000000000000133,
+          "minimum_power": 0.8074295788138213,
+          "scenario_count": 9,
+          "scenario_results": [
+            {
+              "power": 0.8894430952128871,
+              "total_randomized": 144,
+              "total_retained": 144,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8584349878407211,
+              "total_randomized": 144,
+              "total_retained": 132,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.846543596347182,
+              "total_randomized": 144,
+              "total_retained": 128,
+              "type1_error": 0.010559787629951023
+            },
+            {
+              "power": 0.8769973981604015,
+              "total_randomized": 144,
+              "total_retained": 144,
+              "type1_error": 0.014399032772270948
+            },
+            {
+              "power": 0.8455762809369896,
+              "total_randomized": 144,
+              "total_retained": 132,
+              "type1_error": 0.014399032772271059
+            },
+            {
+              "power": 0.8336591199944611,
+              "total_randomized": 144,
+              "total_retained": 128,
+              "type1_error": 0.014399032772271059
+            },
+            {
+              "power": 0.8508384157958047,
+              "total_randomized": 144,
+              "total_retained": 144,
+              "type1_error": 0.025000000000000133
+            },
+            {
+              "power": 0.8191991552379403,
+              "total_randomized": 144,
+              "total_retained": 132,
+              "type1_error": 0.025000000000000133
+            },
+            {
+              "power": 0.8074295788138213,
+              "total_randomized": 144,
+              "total_retained": 128,
+              "type1_error": 0.025000000000000022
+            }
+          ],
+          "total_randomized": 144
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "4c989475ee66cc4cb51d075de6d5130d07374136cc099bdf48792ad7412da038"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-15a8bdd669e1",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0203,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-15a8bdd669e1",
+      "reference": {
+        "budget_used": 18.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 1.3973,
+        "metrics": {
+          "acquired_pairs": 18,
+          "budget_limit": 48.0,
+          "budget_used": 18.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 18
+        },
+        "reward": 1,
+        "rounds_used": 18
+      },
+      "spec_sha256": "39c1f57ee0be96873121746e67b41faec2a1a19ddf31cbdbec7135db9e140cfb"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-d803695d9db8",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0215,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-d803695d9db8",
+      "reference": {
+        "budget_used": 12.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.8813,
+        "metrics": {
+          "acquired_pairs": 12,
+          "budget_limit": 48.0,
+          "budget_used": 12.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 12
+        },
+        "reward": 1,
+        "rounds_used": 12
+      },
+      "spec_sha256": "8c95c1e0a69ce4147e14efe6bc6483d7f26418e7de6b9cc30e0c25ce823286f5"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "enzyme_activity_campaign",
+      "instance_id": "enzyme-standard-29224ee70df5",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0217,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/enzyme-standard-29224ee70df5",
+      "reference": {
+        "budget_used": 16.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 1.1267,
+        "metrics": {
+          "acquired_pairs": 16,
+          "budget_limit": 48.0,
+          "budget_used": 16.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 16
+        },
+        "reward": 1,
+        "rounds_used": 16
+      },
+      "spec_sha256": "23ed8e90e9e7a0953423bf14a6dc4ed57306c7805b7b69266dcac845940af046"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-23157ebe79e5",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0186,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-23157ebe79e5",
+      "reference": {
+        "budget_used": 3.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.2049,
+        "metrics": {
+          "acquired_pairs": 3,
+          "budget_limit": 48.0,
+          "budget_used": 3.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 3
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "f9930c55c1a4a9d297e155b97fb49b8758c45050e891323f74c3541f1096cbdc"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-af23a97344b5",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0181,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-af23a97344b5",
+      "reference": {
+        "budget_used": 3.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.2315,
+        "metrics": {
+          "acquired_pairs": 3,
+          "budget_limit": 48.0,
+          "budget_used": 3.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 3
+        },
+        "reward": 1,
+        "rounds_used": 3
+      },
+      "spec_sha256": "9b86326734b4e7f7a74bcc35b7efd91b9c2e74bac44538dad9c7f7abb65293f2"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "protein_property_campaign",
+      "instance_id": "protein-standard-0e816c920b14",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0224,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/protein-standard-0e816c920b14",
+      "reference": {
+        "budget_used": 9.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.5941,
+        "metrics": {
+          "acquired_pairs": 9,
+          "budget_limit": 48.0,
+          "budget_used": 9.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 9
+        },
+        "reward": 1,
+        "rounds_used": 9
+      },
+      "spec_sha256": "f21df20f9206432a7ca9955e83f593a9ffbd4ec556c7030066341838264cd56f"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-a2c71a0d19cc",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0193,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-a2c71a0d19cc",
+      "reference": {
+        "budget_used": 20.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.6273,
+        "metrics": {
+          "acquired_pairs": 12,
+          "budget_limit": 64.0,
+          "budget_used": 20.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 12
+        },
+        "reward": 1,
+        "rounds_used": 12
+      },
+      "spec_sha256": "30c6e36db4f9b73c97aeda8b2dc65a31cf000916721bc25ff4852a4a2cf790a6"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-54459a27680a",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0187,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-54459a27680a",
+      "reference": {
+        "budget_used": 29.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.8834,
+        "metrics": {
+          "acquired_pairs": 18,
+          "budget_limit": 64.0,
+          "budget_used": 29.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 18
+        },
+        "reward": 1,
+        "rounds_used": 18
+      },
+      "spec_sha256": "52c5349209e9de15799fd30e75cf8f5e11b6cf8b1390f65293fdd74ddae28b5f"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "compound_assay_allocation",
+      "instance_id": "compound-standard-0fd2c156a686",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.019,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/physical-sciences/chemistry/compound-standard-0fd2c156a686",
+      "reference": {
+        "budget_used": 24.0,
+        "checks": {
+          "authoritative_ledger": true,
+          "budget_and_rounds": true,
+          "candidate_identity": true,
+          "committed_artifacts_match": true,
+          "complete_acquired_evidence": true,
+          "diversity": true,
+          "endpoint_and_feature_constraints": true,
+          "final_submission_committed": true,
+          "healthy_finalized_ledger": true,
+          "new_recommendations": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.7309,
+        "metrics": {
+          "acquired_pairs": 15,
+          "budget_limit": 64.0,
+          "budget_used": 24.0,
+          "new_recommendations": 3,
+          "recommendation_count": 3,
+          "rounds_used": 15
+        },
+        "reward": 1,
+        "rounds_used": 15
+      },
+      "spec_sha256": "6e0b3cbb764d10f5fc8d59dfabcfb40f01dd5e43c34ed922b002bb63bad82c25"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-foundation-6667a527acb3",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0073,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-foundation-6667a527acb3",
+      "reference": {
+        "budget_used": 8.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0515,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "replogle-k562-essential-v1",
+          "evidence_mode": "measured_replay",
+          "experimental_cost": 8.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "d39c82fc10b9b9cefc4b0557d51a6fdbda7d73cb0055a772937784d2a54a3ed0"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-foundation-d216cc795ea2",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0074,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-foundation-d216cc795ea2",
+      "reference": {
+        "budget_used": 8.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0511,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "replogle-k562-essential-v1",
+          "evidence_mode": "measured_replay",
+          "experimental_cost": 8.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "ff2df95e3eaddb5ae882db46015d493647b8e2747dc7cf653a169e0ec8a04c6d"
+    },
+    {
+      "evidence_mode": "measured_replay",
+      "family_id": "target_evidence_to_experiment",
+      "instance_id": "target-foundation-03cc7e020252",
+      "no_op": {
+        "budget_used": 0.0,
+        "checks": {
+          "committed_artifacts_match": false,
+          "final_submission_committed": false,
+          "healthy_finalized_ledger": true,
+          "submission_is_object": false
+        },
+        "elapsed_seconds": 0.0074,
+        "metrics": {},
+        "reward": 0,
+        "rounds_used": 0
+      },
+      "passed": true,
+      "path": "tasks/life-sciences/biology/target-foundation-03cc7e020252",
+      "reference": {
+        "budget_used": 8.0,
+        "checks": {
+          "budget": true,
+          "committed_artifacts_match": true,
+          "context": true,
+          "controls": true,
+          "eligible_candidates": true,
+          "endpoint_gates": true,
+          "evidence_references": true,
+          "final_submission_committed": true,
+          "group_diversity": true,
+          "healthy_finalized_ledger": true,
+          "measurement_integrity": true,
+          "new_acquisition": true,
+          "recommendation_count": true,
+          "submission_is_object": true,
+          "submission_schema": true
+        },
+        "elapsed_seconds": 0.0492,
+        "metrics": {
+          "confirmed_candidates": 2,
+          "context_id": "replogle-k562-essential-v1",
+          "evidence_mode": "measured_replay",
+          "experimental_cost": 8.0,
+          "groups": 2,
+          "newly_confirmed_candidates": 2
+        },
+        "reward": 1,
+        "rounds_used": 2
+      },
+      "spec_sha256": "03f697d8fdc10bb7b5c2925a48ba8be57920557ae35bc56f44f5e1de398f95c8"
+    }
+  ],
+  "tasks_checked": 37
+}

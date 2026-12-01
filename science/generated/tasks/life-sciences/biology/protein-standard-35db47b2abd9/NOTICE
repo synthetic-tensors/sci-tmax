@@ -1,0 +1,11 @@
+{
+  "source_id": "scitmax-generated-protein_property_campaign",
+  "observation_kind": "simulated",
+  "licence": "CC0-1.0 (generated fixture data only)",
+  "source_url": "urn:scitmax:generated-fixture:protein_property_campaign",
+  "source_release": "1.0.0",
+  "source_checksum": "6efa0049b038c01ee2b357cc682a0073ed9f6582647eeae3b795715fca4f33eb",
+  "simulator_version": "protein_property_campaign/1.0.0",
+  "generated": true,
+  "description": "Artificial finite experimental landscape generated for software validation; no physical measurements, clinical efficacy, or real-laboratory calibration is implied."
+}

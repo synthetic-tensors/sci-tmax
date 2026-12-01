@@ -1,0 +1,7 @@
+{
+  "accepted": false,
+  "container_execution": "not_performed",
+  "reason": "Docker is not installed; native container acceptance was not executed. There is no host fallback.",
+  "schema_version": "scitmax.container_acceptance.v1",
+  "status": "blocked"
+}

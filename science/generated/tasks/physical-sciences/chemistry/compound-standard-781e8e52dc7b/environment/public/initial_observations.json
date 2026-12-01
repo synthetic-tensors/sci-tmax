@@ -1,0 +1,83 @@
+[
+  {
+    "assay_id": "aqueous_solubility",
+    "candidate_id": "c_4909fd396c72b5",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_4909fd396c72b5-aqueous_solubility",
+    "unit": "log10(mol/L)",
+    "value": -3.8945262
+  },
+  {
+    "assay_id": "biochemical_pIC50",
+    "candidate_id": "c_4909fd396c72b5",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_4909fd396c72b5-biochemical_pIC50",
+    "unit": "-log10(mol/L)",
+    "value": 7.374341
+  },
+  {
+    "assay_id": "microsomal_clearance",
+    "candidate_id": "c_4909fd396c72b5",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_4909fd396c72b5-microsomal_clearance",
+    "unit": "uL/min/mg",
+    "value": 28.7252074
+  },
+  {
+    "assay_id": "aqueous_solubility",
+    "candidate_id": "c_babb1d6b05bbe4",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_babb1d6b05bbe4-aqueous_solubility",
+    "unit": "log10(mol/L)",
+    "value": -3.8776007
+  },
+  {
+    "assay_id": "biochemical_pIC50",
+    "candidate_id": "c_babb1d6b05bbe4",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_babb1d6b05bbe4-biochemical_pIC50",
+    "unit": "-log10(mol/L)",
+    "value": 7.1258215
+  },
+  {
+    "assay_id": "microsomal_clearance",
+    "candidate_id": "c_babb1d6b05bbe4",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_babb1d6b05bbe4-microsomal_clearance",
+    "unit": "uL/min/mg",
+    "value": 28.6436666
+  },
+  {
+    "assay_id": "aqueous_solubility",
+    "candidate_id": "c_7f7330ff4aa592",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_7f7330ff4aa592-aqueous_solubility",
+    "unit": "log10(mol/L)",
+    "value": -3.2962901
+  },
+  {
+    "assay_id": "biochemical_pIC50",
+    "candidate_id": "c_7f7330ff4aa592",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_7f7330ff4aa592-biochemical_pIC50",
+    "unit": "-log10(mol/L)",
+    "value": 5.8609393
+  },
+  {
+    "assay_id": "microsomal_clearance",
+    "candidate_id": "c_7f7330ff4aa592",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-compound-c_7f7330ff4aa592-microsomal_clearance",
+    "unit": "uL/min/mg",
+    "value": 21.5912239
+  }
+]

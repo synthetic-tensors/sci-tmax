@@ -1,0 +1,28 @@
+{
+  "tag": "python:3.12.14-slim-bookworm",
+  "digest": "sha256:392307d22300de8b5986851a12d9176dfc0fc073e65bf6523ebd7dcbeb23564e",
+  "source_url": "https://hub.docker.com/v2/repositories/library/python/tags/3.12.14-slim-bookworm",
+  "architectures": [
+    "amd64",
+    "ppc64le",
+    "386",
+    "arm",
+    "arm64",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown"
+  ],
+  "terminal_agent_prerequisites": {
+    "tmux": {
+      "version": "3.3a-3",
+      "source_url": "https://packages.debian.org/bookworm/tmux"
+    },
+    "asciinema": {
+      "version": "2.2.0-1",
+      "source_url": "https://packages.debian.org/bookworm/asciinema"
+    }
+  },
+  "build_note": "Top-level Debian package versions and NumPy wheel hashes are pinned. Debian transitive dependencies resolve from signed bookworm repositories at build time; dpkg-query inventory is saved in the built agent image. Record the built image digest for a frozen deployment."
+}

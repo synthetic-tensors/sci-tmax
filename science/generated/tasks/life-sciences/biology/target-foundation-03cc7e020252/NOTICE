@@ -1,0 +1,50 @@
+{
+  "campaign_id": "Replogle2022_K562_essential",
+  "citation": "Replogle et al. (2022), Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.",
+  "feature_provenance": "Static coarse symbol-prefix indicators only. No post-perturbation QC, knockdown, cell-count or signature values appear in features.",
+  "licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "limitations": [
+    "Derived expression signature is an illustrative cellular phenotype, not evidence of therapeutic efficacy, viability or a validated disease mechanism.",
+    "Static prefix groups are coarse modeling aids, not a curated pathway ontology.",
+    "Source normalization is inherited; no independent-cell uncertainty or measured replicate is invented.",
+    "This source campaign is a training starter pack, not an independent benchmark holdout."
+  ],
+  "observation_kind": "historical_measurement",
+  "record_doi": "10.25452/figshare.plus.20029387.v1",
+  "selection": "Up to 24 perturbation IDs per static symbol-prefix group by SHA256; one non-targeting control by SHA256. No response-based row selection.",
+  "source_checksum": "c1ca6456c9c9f1aa2b02c496eb64d1dc3e6a852edbd744d682b8d2c95fd36829",
+  "source_id": "replogle2022_k562_essential_signature",
+  "source_release": "Figshare article 20029387 version 1; file 35780870",
+  "source_url": "https://ndownloader.figshare.com/files/35780870",
+  "threshold_calibration": {
+    "method": "60th percentile of 24 identity-selected training calibration records",
+    "record_ids": [
+      "7469_RPL38_P1P2_ENSG00000172809",
+      "2552_EIF3H_P1P2_ENSG00000147677",
+      "2544_EIF3A_P1P2_ENSG00000107581",
+      "7445_RPL21_P1P2_ENSG00000122026",
+      "6852_PSMB4_P1P2_ENSG00000159377",
+      "8218_SNRNP27_P1P2_ENSG00000124380",
+      "7538_RPS8_P1P2_ENSG00000142937",
+      "5559_NDUFB7_P1P2_ENSG00000099795",
+      "7473_RPL41_P1P2_ENSG00000229117",
+      "7833_SF3A2_P1_ENSG00000104897",
+      "6866_PSMD12_P1P2_ENSG00000197170",
+      "7457_RPL29_P1P2_ENSG00000162244",
+      "2535_EIF2B1_P1P2_ENSG00000111361",
+      "6793_PRPF31_P1P2_ENSG00000105618",
+      "2554_EIF3J_P1P2_ENSG00000104131",
+      "8221_SNRNP48_P1P2_ENSG00000168566",
+      "8154_SMARCE1_P1P2_ENSG00000073584",
+      "4535_LCN10_P1P2_ENSG00000187922",
+      "6851_PSMB3_P1P2_ENSG00000277791",
+      "6841_PSMA1_P1P2_ENSG00000129084",
+      "7471_RPL39_P1P2_ENSG00000198918",
+      "8222_SNRNP70_P1P2_ENSG00000104852",
+      "8228_SNRPD1_P1P2_ENSG00000167088",
+      "7539_RPS9_P1P2_ENSG00000170889"
+    ]
+  },
+  "transformation": "Arithmetic mean of published gemgroup-Z-normalized pseudobulk values for BAX, MDM2 and GADD45A. No fitting or imputation."
+}

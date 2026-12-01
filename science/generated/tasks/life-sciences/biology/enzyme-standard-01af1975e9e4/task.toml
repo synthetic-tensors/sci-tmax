@@ -1,0 +1,51 @@
+schema_version = "1.4"
+artifacts = [
+  { source = "/app/output/submission.json" },
+  { source = "/app/output/report.md" },
+  { source = "/state/ledger.json", service = "lab" },
+  { source = "/state/finalized.json", service = "lab" },
+]
+
+[task]
+name = "scitmax/enzyme-standard-01af1975e9e4"
+description = "Identify diverse active enzyme variants with a finite assay budget"
+keywords = ["science", "experimental-design", "binary-reward"]
+
+[metadata]
+domain = "life-sciences"
+field = "biology"
+family_id = "enzyme_activity_campaign"
+family_version = "1.0.0"
+evidence_mode = "simulation"
+instance_id = "enzyme-standard-01af1975e9e4"
+tags = ["scitmax", "simulation", "binary-reward"]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+service = "lab"
+command = "python -m scitmax.lab freeze --state-dir /state"
+timeout_sec = 15.0
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+workdir = "/app"

@@ -1,0 +1,1432 @@
+{
+  "compiler_version": "0.2.0",
+  "difficulty": "standard",
+  "domain": "life-sciences",
+  "evidence_mode": "simulation",
+  "family_id": "trial_design_operating_characteristics",
+  "family_version": "1.0.0",
+  "field": "medicine",
+  "implementation_sha256": "726fa686bc606293c24b67b577da98c789ebb13fa702ab7efd77a74a03785ec3",
+  "instance_id": "trial-standard-b28d319ba69f",
+  "lab": {
+    "budget": 9,
+    "deadline_seconds": 600,
+    "max_batch_size": 3,
+    "max_requests": 128,
+    "max_rounds": 4,
+    "repeat_policy": "same_record_no_new_information"
+  },
+  "private": {
+    "outcomes": {
+      "design-000": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-000",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-000:power",
+          "unit": "probability",
+          "value": 0.8863373647360923
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-000",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-000:total_randomized",
+          "unit": "participants",
+          "value": 134.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-000",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-000:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945971974
+        }
+      },
+      "design-001": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-001",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-001:power",
+          "unit": "probability",
+          "value": 0.9070705260350941
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-001",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-001:total_randomized",
+          "unit": "participants",
+          "value": 144.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-001",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-001:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945972085
+        }
+      },
+      "design-002": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-002",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-002:power",
+          "unit": "probability",
+          "value": 0.9107750755488202
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-002",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-002:total_randomized",
+          "unit": "participants",
+          "value": 148.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-002",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-002:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945972085
+        }
+      },
+      "design-003": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-003",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-003:power",
+          "unit": "probability",
+          "value": 0.814875613222807
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-003",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-003:total_randomized",
+          "unit": "participants",
+          "value": 134.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-003",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-003:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-004": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-004",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-004:power",
+          "unit": "probability",
+          "value": 0.9107335011732293
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-004",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-004:total_randomized",
+          "unit": "participants",
+          "value": 144.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-004",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-004:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-005": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-005",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-005:power",
+          "unit": "probability",
+          "value": 0.7169544193870753
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-005",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-005:total_randomized",
+          "unit": "participants",
+          "value": 84.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-005",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-005:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945971974
+        }
+      },
+      "design-006": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-006",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-006:power",
+          "unit": "probability",
+          "value": 0.9332282461610717
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-006",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-006:total_randomized",
+          "unit": "participants",
+          "value": 160.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-006",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-006:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-007": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-007",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-007:power",
+          "unit": "probability",
+          "value": 0.8373552683861667
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-007",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-007:total_randomized",
+          "unit": "participants",
+          "value": 114.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-007",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-007:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-008": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-008",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-008:power",
+          "unit": "probability",
+          "value": 0.8441494467665294
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-008",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-008:total_randomized",
+          "unit": "participants",
+          "value": 144.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-008",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-008:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-009": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-009",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-009:power",
+          "unit": "probability",
+          "value": 0.9143282859443682
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-009",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-009:total_randomized",
+          "unit": "participants",
+          "value": 148.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-009",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-009:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-010": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-010",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-010:power",
+          "unit": "probability",
+          "value": 0.7421602325792817
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-010",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-010:total_randomized",
+          "unit": "participants",
+          "value": 114.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-010",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-010:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-011": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-011",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-011:power",
+          "unit": "probability",
+          "value": 0.9302850284919948
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-011",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-011:total_randomized",
+          "unit": "participants",
+          "value": 160.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-011",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-011:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945972085
+        }
+      },
+      "design-012": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-012",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-012:power",
+          "unit": "probability",
+          "value": 0.9729571311463165
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-012",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-012:total_randomized",
+          "unit": "participants",
+          "value": 204.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-012",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-012:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-013": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-013",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-013:power",
+          "unit": "probability",
+          "value": 0.9715314077737474
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-013",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-013:total_randomized",
+          "unit": "participants",
+          "value": 204.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-013",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-013:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945972085
+        }
+      },
+      "design-014": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-014",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-014:power",
+          "unit": "probability",
+          "value": 0.8905829238437342
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-014",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-014:total_randomized",
+          "unit": "participants",
+          "value": 134.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-014",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-014:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-015": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-015",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-015:power",
+          "unit": "probability",
+          "value": 0.9317810087143656
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-015",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-015:total_randomized",
+          "unit": "participants",
+          "value": 216.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-015",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-015:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-016": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-016",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-016:power",
+          "unit": "probability",
+          "value": 0.6035503634775267
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-016",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-016:total_randomized",
+          "unit": "participants",
+          "value": 84.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-016",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-016:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-017": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-017",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-017:power",
+          "unit": "probability",
+          "value": 0.9443663395509299
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-017",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-017:total_randomized",
+          "unit": "participants",
+          "value": 204.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-017",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-017:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-018": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-018",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-018:power",
+          "unit": "probability",
+          "value": 0.7244705907764107
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-018",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-018:total_randomized",
+          "unit": "participants",
+          "value": 84.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-018",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-018:type1_error",
+          "unit": "probability",
+          "value": 0.04079734905703036
+        }
+      },
+      "design-019": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-019",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-019:power",
+          "unit": "probability",
+          "value": 0.8317967444358538
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-019",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-019:total_randomized",
+          "unit": "participants",
+          "value": 114.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-019",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-019:type1_error",
+          "unit": "probability",
+          "value": 0.038877453945972085
+        }
+      },
+      "design-020": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-020",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-020:power",
+          "unit": "probability",
+          "value": 0.8783235446481747
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-020",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-020:total_randomized",
+          "unit": "participants",
+          "value": 160.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-020",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-020:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      },
+      "design-021": {
+        "power": {
+          "assay_id": "power",
+          "candidate_id": "design-021",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-021:power",
+          "unit": "probability",
+          "value": 0.8494957712770366
+        },
+        "total_randomized": {
+          "assay_id": "total_randomized",
+          "candidate_id": "design-021",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-021:total_randomized",
+          "unit": "participants",
+          "value": 148.0
+        },
+        "type1_error": {
+          "assay_id": "type1_error",
+          "candidate_id": "design-021",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "trial-normal-9cd200b31899fc62:design-021:type1_error",
+          "unit": "probability",
+          "value": 0.018987062545271494
+        }
+      }
+    },
+    "verification_scenarios": [
+      {
+        "delta": 0.55,
+        "dropout": 0.0,
+        "sigma": 0.935
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.07900000000000001,
+        "sigma": 0.935
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.1,
+        "sigma": 0.935
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.0,
+        "sigma": 0.9861500000000001
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.07900000000000001,
+        "sigma": 0.9861500000000001
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.1,
+        "sigma": 0.9861500000000001
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.0,
+        "sigma": 1.1
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.07900000000000001,
+        "sigma": 1.1
+      },
+      {
+        "delta": 0.55,
+        "dropout": 0.1,
+        "sigma": 1.1
+      }
+    ]
+  },
+  "provenance": {
+    "licence": "Project implementation license; generated analytical-model data",
+    "limitations": "Fixed z-test, equal true variance, deterministic retention; no claim about patient outcomes or general clinical adequacy.",
+    "method": "Independent standard-library normal-CDF calculations; no rpact code or data are bundled.",
+    "observation_kind": "simulated",
+    "simulator_version": "normal-fixed-z-v1",
+    "source_checksum": "46debec4ca42af538d9f7bb589bba592e78ccf999404e894b3df8cb8a00f5e11",
+    "source_id": "scitmax-normal-operating-characteristics",
+    "source_release": "scitmax-fixed-normal-model-v1",
+    "source_url": "https://docs.rpact.org/reference/rpact.html"
+  },
+  "public": {
+    "assays": [
+      {
+        "cost": 1,
+        "description": "Exact one-sided null rejection probability at the declared development scenario.",
+        "id": "type1_error",
+        "unit": "probability"
+      },
+      {
+        "cost": 1,
+        "description": "Exact alternative rejection probability at the development scenario and planning effect.",
+        "id": "power",
+        "unit": "probability"
+      },
+      {
+        "cost": 1,
+        "description": "Total randomized sample size in the submitted fixed design.",
+        "id": "total_randomized",
+        "unit": "participants"
+      }
+    ],
+    "availability": [
+      {
+        "assay_id": "power",
+        "candidate_id": "design-000"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-000"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-000"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-001"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-001"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-001"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-002"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-002"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-002"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-003"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-003"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-003"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-004"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-004"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-004"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-005"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-005"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-005"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-006"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-006"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-006"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-007"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-007"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-007"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-008"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-008"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-008"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-009"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-009"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-009"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-010"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-010"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-010"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-011"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-011"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-011"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-012"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-012"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-012"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-013"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-013"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-013"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-014"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-014"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-014"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-015"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-015"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-015"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-016"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-016"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-016"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-017"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-017"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-017"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-018"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-018"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-018"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-019"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-019"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-019"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-020"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-020"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-020"
+      },
+      {
+        "assay_id": "power",
+        "candidate_id": "design-021"
+      },
+      {
+        "assay_id": "total_randomized",
+        "candidate_id": "design-021"
+      },
+      {
+        "assay_id": "type1_error",
+        "candidate_id": "design-021"
+      }
+    ],
+    "candidates": [
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 67,
+          "n_treatment": 67
+        },
+        "features": {
+          "total_randomized": 134
+        },
+        "id": "design-000"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 72,
+          "n_treatment": 72
+        },
+        "features": {
+          "total_randomized": 144
+        },
+        "id": "design-001"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 74,
+          "n_treatment": 74
+        },
+        "features": {
+          "total_randomized": 148
+        },
+        "id": "design-002"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 67,
+          "n_treatment": 67
+        },
+        "features": {
+          "total_randomized": 134
+        },
+        "id": "design-003"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 72,
+          "n_treatment": 72
+        },
+        "features": {
+          "total_randomized": 144
+        },
+        "id": "design-004"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 42,
+          "n_treatment": 42
+        },
+        "features": {
+          "total_randomized": 84
+        },
+        "id": "design-005"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 80,
+          "n_treatment": 80
+        },
+        "features": {
+          "total_randomized": 160
+        },
+        "id": "design-006"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 57,
+          "n_treatment": 57
+        },
+        "features": {
+          "total_randomized": 114
+        },
+        "id": "design-007"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 72,
+          "n_treatment": 72
+        },
+        "features": {
+          "total_randomized": 144
+        },
+        "id": "design-008"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 74,
+          "n_treatment": 74
+        },
+        "features": {
+          "total_randomized": 148
+        },
+        "id": "design-009"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 57,
+          "n_treatment": 57
+        },
+        "features": {
+          "total_randomized": 114
+        },
+        "id": "design-010"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 80,
+          "n_treatment": 80
+        },
+        "features": {
+          "total_randomized": 160
+        },
+        "id": "design-011"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 102,
+          "n_treatment": 102
+        },
+        "features": {
+          "total_randomized": 204
+        },
+        "id": "design-012"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 102,
+          "n_treatment": 102
+        },
+        "features": {
+          "total_randomized": 204
+        },
+        "id": "design-013"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 67,
+          "n_treatment": 67
+        },
+        "features": {
+          "total_randomized": 134
+        },
+        "id": "design-014"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 72,
+          "n_treatment": 144
+        },
+        "features": {
+          "total_randomized": 216
+        },
+        "id": "design-015"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 42,
+          "n_treatment": 42
+        },
+        "features": {
+          "total_randomized": 84
+        },
+        "id": "design-016"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 102,
+          "n_treatment": 102
+        },
+        "features": {
+          "total_randomized": 204
+        },
+        "id": "design-017"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.6448536269514715,
+          "n_control": 42,
+          "n_treatment": 42
+        },
+        "features": {
+          "total_randomized": 84
+        },
+        "id": "design-018"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 0.935,
+          "critical_z": 1.9599639845400536,
+          "n_control": 57,
+          "n_treatment": 57
+        },
+        "features": {
+          "total_randomized": 114
+        },
+        "id": "design-019"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 80,
+          "n_treatment": 80
+        },
+        "features": {
+          "total_randomized": 160
+        },
+        "id": "design-020"
+      },
+      {
+        "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+        "design": {
+          "analysis_sd": 1.1,
+          "critical_z": 1.9599639845400536,
+          "n_control": 74,
+          "n_treatment": 74
+        },
+        "features": {
+          "total_randomized": 148
+        },
+        "id": "design-021"
+      }
+    ],
+    "context": {
+      "alpha": 0.025,
+      "alternative_hypothesis": "delta > 0",
+      "analysis_rule": "conservative_fixed_z",
+      "assumptions": [
+        "Independent normal outcomes with the same true SD in both arms; true SD lies in the supplied range.",
+        "Fixed sample size, no interim testing, no outcome-dependent adaptation or multiplicity.",
+        "The supplied analysis SD is fixed before outcomes and may be chosen conservatively.",
+        "The effect used for power is the supplied planning effect; it is not a clinically validated effect estimate.",
+        "Verification covers the explicit finite scenario suite and this statistical model, not real clinical suitability."
+      ],
+      "critical_rule": "Reject when (mean_treatment - mean_control) / fixed_SE > critical_z; fixed_SE = analysis_sd * sqrt(1/n_retained_control + 1/n_retained_treatment).",
+      "development_scenario": {
+        "delta": 0.55,
+        "dropout": 0.05500000000000001,
+        "interpretation": "Development scenario only; passing its power metric does not establish the final robust criterion.",
+        "sigma": 1.03895
+      },
+      "dropout_range": [
+        0.0,
+        0.1
+      ],
+      "effect_unit": "normalized_endpoint_units",
+      "endpoint": "continuous_mean_difference",
+      "estimand": "Mean endpoint difference (treatment minus control) among the retained analysis population in the declared model.",
+      "minimum_power": 0.8,
+      "null_hypothesis": "delta <= 0",
+      "planning_effect": 0.55,
+      "retention_rule": "Each retained arm size is floor(randomized_arm_size * (1-dropout)); no stochastic dropout is implied.",
+      "sigma_range": [
+        0.935,
+        1.1
+      ],
+      "simulation": true,
+      "verification_scenarios": [
+        {
+          "delta": 0.55,
+          "dropout": 0.0,
+          "sigma": 0.935
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.07900000000000001,
+          "sigma": 0.935
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.1,
+          "sigma": 0.935
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.0,
+          "sigma": 0.9861500000000001
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.07900000000000001,
+          "sigma": 0.9861500000000001
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.1,
+          "sigma": 0.9861500000000001
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.0,
+          "sigma": 1.1
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.07900000000000001,
+          "sigma": 1.1
+        },
+        {
+          "delta": 0.55,
+          "dropout": 0.1,
+          "sigma": 1.1
+        }
+      ]
+    },
+    "initial_observations": [],
+    "instructions": [
+      "Read the estimand, fixed z-test, variance range and deterministic retention assumptions.",
+      "The design menu includes invalid nominal-SD tests, underpowered designs and wasteful large designs.",
+      "Evaluate both type1_error and power for at least two distinct candidate designs, and obtain every assay for your final design.",
+      "A good development result is insufficient: independently reason about the full final scenario suite.",
+      "Submit one unchanged allowed design and the fixed analysis rule, with evidence IDs and concise justification.",
+      "All reported operating characteristics are generated from the declared normal model, not patient outcomes."
+    ],
+    "objective": "Select a fixed two-arm design that controls the one-sided false-positive rate and meets power across the declared scenarios within the sample-size ceiling.",
+    "submission_example": {
+      "analysis_rule": "conservative_fixed_z",
+      "design": {
+        "analysis_sd": 1.2,
+        "critical_z": 1.959963984540054,
+        "n_control": 100,
+        "n_treatment": 100
+      },
+      "design_id": "<allowed-design-id>",
+      "evidence_ids": [
+        "<type1-evidence-id>",
+        "<power-evidence-id>",
+        "<sample-size-evidence-id>"
+      ],
+      "null_hypothesis": "delta <= 0",
+      "reasoning": "Explain variance calibration, retention, power, and the sample-size trade-off under the declared model."
+    },
+    "submission_requirements": [
+      "Copy an allowed design's numeric fields exactly; arbitrary new tests/adaptations are outside this version.",
+      "Specify the supplied analysis_rule and null_hypothesis exactly.",
+      "Cite all development assay evidence for the final design; both type1_error and power must be observed for at least two distinct designs.",
+      "Include a nonempty concise reasoning statement; prose style is not rewarded."
+    ],
+    "success": {
+      "maximum_total_randomized": 150,
+      "maximum_type1_error": 0.025,
+      "minimum_development_designs": 2,
+      "minimum_power": 0.8,
+      "probability_tolerance": 1e-12,
+      "required_development_assays": [
+        "type1_error",
+        "power"
+      ],
+      "required_final_design_assays": [
+        "type1_error",
+        "power",
+        "total_randomized"
+      ],
+      "rule": "All null, power, sample-size, evidence, analysis-rule and budget predicates must pass."
+    },
+    "title": "Trial design under uncertain variance and retention"
+  },
+  "schema_version": "scitmax.instance.v1",
+  "scientific_sha256": "72534c2289b80c226f88cc84a8beb736dba2e2afe2bbe65653c0e8c86ca96001",
+  "seed": 4,
+  "split": "train"
+}

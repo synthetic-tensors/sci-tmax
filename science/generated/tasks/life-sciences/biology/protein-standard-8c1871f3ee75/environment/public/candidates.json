@@ -1,0 +1,1154 @@
+[
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_ecfaf382149238",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_b2677dacbb4c3c",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_f9dcf0744358e4",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 1
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_58b3c349653770",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_d5f74ce89a3723",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_c825f5b7be0f65",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 6
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_d647ddd96aae90",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_27bfd0a0688dbb",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_dfa547afe99c79",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_ab94720acc7f8b",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_b4ad4e90083fde",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_dbc99011d843f6",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 5
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_e74eba8d1e6ebd",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 5
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_b409cbf3732280",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_8dfafa707d456d",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_4d4bbefe789ebb",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_27867a7f83e5a3",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_77c90f7c006aa3",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 5
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_287b4cddc81796",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_2f987ca31bb48d",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_990676f992b1ff",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_7ad4307ed10461",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_247e120b23ce4e",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_d5889126685ed1",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 0
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_115907e1c7077a",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_3344df0b508320",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_abd4cd41b76b2d",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_c513dc6a3224d7",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_98632677e82eef",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_c3f0bf9d0364c8",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 1
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_a8572b57f39a04",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_3fca0b1b93abdf",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_b4052642d1db93",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_d2d23175c3eb3b",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_1d06f1cdb387b6",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_b3e2efb77cc1b3",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_3ab780a3b2d502",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_87b99acabd0c2c",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_c8f514b482d6a6",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_5892368837b907",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_07127b1e4f34dd",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 1
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_3653c196e21b9a",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_2450b8e24afe77",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_3b778f637938e5",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_88e8bea9df4d99",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_f1a5f83c2c6f99",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_93fe95cbb13461",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_9fe721f0aac111",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 5
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_9f524b72a346fc",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 5
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_5de5e72491b7a1",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_1d9a3e9ea8c799",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_7d8d6d6b69af26",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 1
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_b07e0619aedcc0",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_f3c73e5a5cf45a",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_ba3a1a7d54560a",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 5
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 1
+    },
+    "id": "c_0083311819b5c6",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 0,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_a6bb4796cd2007",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 1
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_b3e008ab5a3f43",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 1,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 0,
+      "substitution_6": 0
+    },
+    "id": "c_a547304fef02c9",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 0,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_38a51ee8e396a3",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 1
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_94e81b460d9af6",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 1,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 1
+    },
+    "id": "c_264ca63d8eb336",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 4
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 0,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_21f9b65e01175a",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 2
+    }
+  },
+  {
+    "available_assays": [
+      "melting_temperature"
+    ],
+    "features": {
+      "substitution_1": 0,
+      "substitution_2": 0,
+      "substitution_3": 1,
+      "substitution_4": 1,
+      "substitution_5": 1,
+      "substitution_6": 0
+    },
+    "id": "c_5bae764705237a",
+    "metadata": {
+      "candidate_kind": "synthetic protein genotype",
+      "mutation_count": 3
+    }
+  }
+]

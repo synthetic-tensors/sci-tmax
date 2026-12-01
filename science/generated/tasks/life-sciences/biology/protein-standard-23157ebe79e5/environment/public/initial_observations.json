@@ -1,0 +1,434 @@
+[
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_13cc027c79c7dc3701",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-548",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.65446064711188
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_b521ab222a24920862",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1130",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.2322183227266
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_199c08d992dd032304",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1377",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.6305179482734
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_b58b2f976a823823a8",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-448",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.5493026465904
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_29567e3b4b868afcfb",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-934",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.06171996314045
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_50ede678fdf5f0fd95",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-830",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.96141452601309
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_93d49bc1c56c57657d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-631",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.73702617394715
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_4bf14a087caa51d4e4",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-567",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.67919354544671
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_24a4fdaf1c90e1f4d0",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-626",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.73300581887353
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_0a45acc89f138f1dc1",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-714",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.83458591419456
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_b911965c47718e6841",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1220",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.35061902413216
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_888b4debf72973923d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-787",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.90604871874835
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_cbd6b9ce09e1770b71",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-676",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.79260086318213
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_7112df8dbfea128f0d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1294",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.44920275935855
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_35070fc46da69e6b17",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-202",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.71080998446664
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_4fabf5bbcf3a0dbf9e",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-770",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.88908666808365
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_155064185ddca49fdb",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-802",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.92388460547793
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_6ac30221d2363f7e49",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-967",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.09202537005668
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_a15459524c99550d96",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-856",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.9838644312196
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_835b4009f067333e10",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-701",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.81839168600436
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_d7ef022b014c1d75ca",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-592",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.69843188837422
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_63e3f1cebf3acb9929",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-857",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.98573228413464
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_01a92cc93fafcbc000",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-579",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.69120841324265
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_da2341a03f7bf6bf54",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-963",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.08952697589205
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_5f76c8b2254e2db60d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-557",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.66475285370772
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_c2881032232c822e56",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-555",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.66137212527976
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_6d92568b9f786fe296",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1179",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.29267738422028
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_fab2dc136df7c19830",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-867",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.99344328137496
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_a2b9c04d4d9ba02ef7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1289",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.44538328970781
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_e99c2915f72e11b174",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-599",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.70720606164947
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_5790389e0498932be7",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-633",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.740925820107
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_c6fac122f160de91f9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-174",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.5021938824071
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_1b303dc64e756950fb",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1191",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.30461542818357
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_e7818e0886eab0f174",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-817",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.94471789410716
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_831721c3fbdc30500a",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-832",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.96264047533531
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_e506081cce10d6113a",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-459",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.56139769776904
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_915f568079a0d68a89",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1171",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.28201362163072
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_3fd67347e31a5d5718",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1054",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.16899958064739
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_96f9ddce467781c701",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-70",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.802408870963885
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_d2decaf22e8e1a7e84",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1037",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.15360852957724
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_74c635b6164b68c9c6",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-349",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.36048592238874
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_4118bdedbfe64561cb",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1420",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.76942186583852
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_04cc2c6331665e8111",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1157",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.26156141364744
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_eaaedb246b1a0fd7ca",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-858",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.98708313864187
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_90137ba99092eb7ce8",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-331",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.32251879220536
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_a0f8beb06f3a734bfe",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-400",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.46341796537052
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_1a32674f977eabc6ea",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-517",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.61747598295886
+  },
+  {
+    "assay_id": "hydro_stability_score",
+    "candidate_id": "c_94df6810374ec19d96",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "hydro:csv-line-1207",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.33093735719046
+  }
+]

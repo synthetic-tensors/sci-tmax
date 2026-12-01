@@ -1,0 +1,38 @@
+[
+  {
+    "assay_id": "melting_temperature",
+    "candidate_id": "c_0add3219c80bb4",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-protein-c_0add3219c80bb4-tm",
+    "unit": "degC",
+    "value": 67.349939
+  },
+  {
+    "assay_id": "melting_temperature",
+    "candidate_id": "c_e111a4927b2829",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-protein-c_e111a4927b2829-tm",
+    "unit": "degC",
+    "value": 65.711282
+  },
+  {
+    "assay_id": "melting_temperature",
+    "candidate_id": "c_5f844933073352",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-protein-c_5f844933073352-tm",
+    "unit": "degC",
+    "value": 63.358396
+  },
+  {
+    "assay_id": "melting_temperature",
+    "candidate_id": "c_b02766e139b6e9",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "sim-protein-c_b02766e139b6e9-tm",
+    "unit": "degC",
+    "value": 58.21833
+  }
+]

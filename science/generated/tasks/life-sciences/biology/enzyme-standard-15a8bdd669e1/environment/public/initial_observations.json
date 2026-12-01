@@ -1,0 +1,434 @@
+[
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_3679a860b0e390f192",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5084",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.8350057624297867
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_b68ff3b062f54e0b00",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-251",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.6053935328527085
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_991f3874beffcd3e03",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-3698",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.4044409231700603
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_db5b9a36cd833e1933",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5746",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.395286999103475
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_8b7154890e98167c1a",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5760",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.1491427634085599
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_4c788e5873baa15708",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-917",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.4878148682940893
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_d28f55048a1f6d61c9",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-4141",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.179074432976157
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_d7ac4247cb4b9ecd68",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5374",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.1672106908907987
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_cfdfa68cd26c3b0d89",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-3499",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.6783824772230471
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_ca3c1ba6cb4e2823ba",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-1626",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.2796773323509811
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_8e5a7194b85a734884",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-36",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.3966444079800318
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_cbcc371dccb5557aaf",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-1785",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.0396810848735514
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_549f67decd838a8bad",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-748",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.1698464048255236
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_a32d87610cc843a6cc",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5694",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.0255882362477795
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_03cc94bcf109d40d6c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-7086",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.2428285734283748
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_e35039d911634e943d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6599",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.1040957716208653
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_6623293e489db5fc33",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-7238",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.2081821554517922
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_737c9acf5f1aee38e6",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6981",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.280700490730894
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_540ce0d401bbd31cdb",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-8082",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.530507992343545
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_e8ae1432b6138f5211",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5455",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.6723619428892296
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_21bd53613436c1cba5",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5956",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.4956798465550114
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_db059efd3672324a4a",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-629",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.9165124554563628
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_50b63a4366137bac7d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-8058",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.8264552656279194
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_6496c622ba839b03bf",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-648",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.532771009770993
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_7181ead314b4bfadfb",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-785",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.1797440816870282
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_1be07046317f022ff8",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-4923",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.4161526812616051
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_a8944bef207e76279b",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-196",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.1058393757881472
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_b220944d3ece91a85c",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-8416",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.4751458970748511
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_140f0e2ae404c570ea",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-3306",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.4081692093939589
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_25b8fce8af69869723",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-4014",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 1.1050517145105407
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_bc3b927c2e63981ad6",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-4428",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.454917498860984
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_cb8e73db45a94e9f32",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6719",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.628275531128371
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_45fed9c482583fedd8",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5570",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.067414124264563
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_01b2e33f2fde6f2c7d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-1322",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.0383460205938462
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_8fbbbe92580f9cfa54",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-481",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.6209340752192837
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_f89d7eefcd41f08b40",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5945",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.0988660668270587
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_267f576c42052eb111",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-730",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.4036619119496143
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_0a32770f7c31265595",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-5000",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 0.2874716757345215
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_6ef64634c9ea7cd6c5",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-2405",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.4970309914451727
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_1d9e1fb8cbeee2c43a",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6049",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.4160822882999853
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_65f1d8b61535b99815",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-4681",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": 1.1617644799366371
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_39b28f9b8cf406ab79",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-8566",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.169347172294749
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_dcb803adb932d37f14",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-2231",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -2.0380507699939554
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_761a48849f4de6285d",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-3622",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.4732989919504056
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_889f6ae5cd858502cd",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6642",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -3.5626778096907423
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_0aab4d2b835d58f4c3",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-2689",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.2155197376498651
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_e4b3a8d08a755679fa",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6378",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -0.1831018272488729
+  },
+  {
+    "assay_id": "ired_screen_score",
+    "candidate_id": "c_3abcadf30f868f2450",
+    "cost": 0.0,
+    "observation_kind": "historical_measurement",
+    "source_record_id": "ired:csv-line-6944",
+    "unit": "FLIP2 source-normalized target score (dimensionless)",
+    "value": -1.3664869538877829
+  }
+]

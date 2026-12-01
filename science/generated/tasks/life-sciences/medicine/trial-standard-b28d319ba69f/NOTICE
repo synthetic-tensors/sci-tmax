@@ -1,0 +1,11 @@
+{
+  "source_id": "scitmax-normal-operating-characteristics",
+  "source_url": "https://docs.rpact.org/reference/rpact.html",
+  "source_release": "scitmax-fixed-normal-model-v1",
+  "source_checksum": "46debec4ca42af538d9f7bb589bba592e78ccf999404e894b3df8cb8a00f5e11",
+  "licence": "Project implementation license; generated analytical-model data",
+  "observation_kind": "simulated",
+  "simulator_version": "normal-fixed-z-v1",
+  "method": "Independent standard-library normal-CDF calculations; no rpact code or data are bundled.",
+  "limitations": "Fixed z-test, equal true variance, deterministic retention; no claim about patient outcomes or general clinical adequacy."
+}

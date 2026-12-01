@@ -1,0 +1,14 @@
+{
+  "schema_version": "scitmax.unit_verification.v1",
+  "command": "python -m unittest discover -s tests/science -v",
+  "python": "3.12.14",
+  "harbor": "0.27.0",
+  "numpy": "2.5.5",
+  "tests_run": 88,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "elapsed_seconds": 5.91,
+  "container_execution": "not_performed"
+}

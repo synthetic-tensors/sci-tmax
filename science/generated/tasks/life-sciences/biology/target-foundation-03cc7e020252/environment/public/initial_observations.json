@@ -1,0 +1,146 @@
+[
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_94555951d7c64fba",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:2527_EIF1AX_P1P2_ENSG00000173674:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.017058895900845528
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_648c5d46f844ff73",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:2544_EIF3A_P1P2_ENSG00000107581:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.0690644159913063
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_5e9ad72209fe9c22",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:2556_EIF3L_P1P2_ENSG00000100129:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.01605008728802204
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_a2184e4bc7ea442a",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:2558_EIF4A1_P1P2_ENSG00000161960:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.04909522458910942
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_8d2259fa46ee852b",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:4331_KDM8_P1P2_ENSG00000155666:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.09905194491147995
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_1a662e17d4d1376b",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:5205_MRPL21_P1P2_ENSG00000197345:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.062062736600637436
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_0ec44fcb471879fc",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:5248_MRPS18A_P1P2_ENSG00000096080:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.04710332676768303
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_3853bbfe7a308a14",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:5560_NDUFB8_P1P2_ENSG00000166136:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.006431393325328827
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_36fe88364ebdf4fc",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:6843_PSMA3_P1P2_ENSG00000100567:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.18316198885440826
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_7b3e7861a605fc3f",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:6866_PSMD12_P1P2_ENSG00000197170:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.07948964089155197
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_26cb10938cd791c2",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:6871_PSMD3_P1P2_ENSG00000108344:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.018248120322823524
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_834ad1d58c41f18f",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:6877_PSMD9_P1P2_ENSG00000110801:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.021727941930294037
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_577d3cad8ef42e51",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:7461_RPL34_P1P2_ENSG00000109475:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.020945319905877113
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_b96ecc6c41e4cdf8",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:7834_SF3A3_P1P2_ENSG00000183431:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.04156583547592163
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_57e5c60aca437e8a",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:8230_SNRPD3_P1P2_ENSG00000100028:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": 0.04971276596188545
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "pert_00d1bfb4885ef036",
+    "observation_kind": "historical_measurement",
+    "relation": "=",
+    "source_record_id": "figshare:35780870:897_BRF2_P1P2_ENSG00000104221:mean_BAX_MDM2_GADD45A",
+    "unit": "mean_author_gemgroup_Z_score",
+    "value": -0.008134959265589714
+  }
+]

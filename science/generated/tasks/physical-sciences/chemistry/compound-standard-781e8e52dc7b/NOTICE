@@ -1,0 +1,11 @@
+{
+  "source_id": "scitmax-generated-compound_assay_allocation",
+  "observation_kind": "simulated",
+  "licence": "CC0-1.0 (generated fixture data only)",
+  "source_url": "urn:scitmax:generated-fixture:compound_assay_allocation",
+  "source_release": "1.0.0",
+  "source_checksum": "4cb541a2fb3f47b3002bcdddb60383c94a3fa825b2400853096d5d619c9e5186",
+  "simulator_version": "compound_assay_allocation/1.0.0",
+  "generated": true,
+  "description": "Artificial finite experimental landscape generated for software validation; no physical measurements, clinical efficacy, or real-laboratory calibration is implied."
+}

@@ -1,9 +1,9 @@
 [project]
-name = "tmax"
-version = "0.1.0"
+name = "tmax-science"
+version = "0.2.0"
 requires-python = ">=3.12"
 dependencies = [
-    "harbor",
+    "harbor @ git+https://github.com/harbor-framework/harbor.git@cf4bd0043f4e3a91847edf1b799343caf74cf182",
     "litellm",
     "matplotlib>=3.10.8",
 ]
@@ -13,12 +13,17 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["Vanillux2Agent", "rl_data", "rl_data.generator", "rl_data.verify"]
+packages = ["Vanillux2Agent", "rl_data", "rl_data.generator", "rl_data.verify", "scitmax", "scitmax.families"]
 
 [tool.setuptools.package-data]
 "rl_data.generator" = ["*.yaml"]
+"scitmax" = ["resources/*.txt"]
+
+[project.scripts]
+scitmax = "scitmax.cli:main"
 
 [project.optional-dependencies]
+science-data = ["numpy==2.5.5", "rdkit==2026.9.2", "h5py==3.16.0"]
 verify = ["litellm", "pandas", "pyarrow", "huggingface-hub", "requests"]
 rl_data = [
     "litellm",

@@ -1,0 +1,20 @@
+[
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "perturbation-019",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "target-sim-9e07a25723b02e9f:perturbation-019:phenotype",
+    "unit": "normalized_signature_units",
+    "value": 0.39058514263898264
+  },
+  {
+    "assay_id": "phenotype",
+    "candidate_id": "perturbation-004",
+    "cost": 0.0,
+    "observation_kind": "simulated",
+    "source_record_id": "target-sim-9e07a25723b02e9f:perturbation-004:phenotype",
+    "unit": "normalized_signature_units",
+    "value": 0.436937321745849
+  }
+]

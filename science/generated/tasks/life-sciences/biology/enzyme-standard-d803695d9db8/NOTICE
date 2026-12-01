@@ -1,0 +1,14 @@
+{
+  "attribution": [
+    "FLIP2: Kieran Didi et al., Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications; https://flip.protein.properties/",
+    "Original IRED data: Maximilian Gantz et al. (2024), Microdroplet screening rapidly profiles a biocatalyst to enable its AI-assisted engineering; https://doi.org/10.1101/2024.04.08.588565 ; author-uploaded dataset https://zenodo.org/records/14544486 ."
+  ],
+  "licence": "CC-BY-4.0 (FLIP2 redistribution; attribution retained)",
+  "observation_kind": "historical_measurement",
+  "pack_builder_version": "scitmax-public-molecular-starters/1.0.0",
+  "source_checksum": "aa45a2f85fb1af87b6b0e86397b3f8f292a061dc574be2536673b5bd490b0e74",
+  "source_id": "flip2-ired-two-to-many-train",
+  "source_release": "byte-pinned snapshot fetched 2026-11-28",
+  "source_rows_are_replicates": false,
+  "source_url": "https://flip.protein.properties/assets/splits/ired/two_to_many.csv.gz"
+}

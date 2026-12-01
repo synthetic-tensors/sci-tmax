@@ -1,0 +1,730 @@
+{
+  "assays": [
+    {
+      "cost": 1,
+      "description": "Predefined normalized cellular expression-signature response; larger is the requested direction.",
+      "id": "phenotype",
+      "unit": "normalized_signature_units"
+    },
+    {
+      "cost": 1,
+      "description": "Viable-cell fraction relative to the matched control.",
+      "id": "viability",
+      "unit": "fraction_of_matched_control"
+    }
+  ],
+  "availability": [
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "control-vehicle"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "control-vehicle"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-000"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-000"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-001"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-001"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-002"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-002"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-003"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-003"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-004"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-004"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-005"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-005"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-006"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-006"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-007"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-007"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-008"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-008"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-009"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-009"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-010"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-010"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-011"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-011"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-012"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-012"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-013"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-013"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-014"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-014"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-015"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-015"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-016"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-016"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-017"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-017"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-018"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-018"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-019"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-019"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-020"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-020"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-021"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-021"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-022"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-022"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-023"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-023"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-024"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-024"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-025"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-025"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-026"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-026"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-027"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-027"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-028"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-028"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-029"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-029"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-030"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-030"
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-031"
+    },
+    {
+      "assay_id": "viability",
+      "candidate_id": "perturbation-031"
+    }
+  ],
+  "candidates": [
+    {
+      "description": "Matched non-targeting perturbation control",
+      "features": {
+        "strength": 0.0
+      },
+      "group": "control",
+      "id": "control-vehicle",
+      "is_control": true
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.215,
+        "strength": 0.85
+      },
+      "group": "P2",
+      "id": "perturbation-000",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.7,
+        "strength": 0.65
+      },
+      "group": "P2",
+      "id": "perturbation-001",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.73,
+        "strength": 0.35
+      },
+      "group": "P3",
+      "id": "perturbation-002",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.643,
+        "strength": 0.35
+      },
+      "group": "P1",
+      "id": "perturbation-003",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.305,
+        "strength": 1.05
+      },
+      "group": "P3",
+      "id": "perturbation-004",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.53,
+        "strength": 0.75
+      },
+      "group": "P3",
+      "id": "perturbation-005",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.763,
+        "strength": 0.95
+      },
+      "group": "P2",
+      "id": "perturbation-006",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.361,
+        "strength": 1.05
+      },
+      "group": "P1",
+      "id": "perturbation-007",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.383,
+        "strength": 0.55
+      },
+      "group": "P3",
+      "id": "perturbation-008",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.71,
+        "strength": 0.85
+      },
+      "group": "P3",
+      "id": "perturbation-009",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.214,
+        "strength": 0.75
+      },
+      "group": "P2",
+      "id": "perturbation-010",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.319,
+        "strength": 0.95
+      },
+      "group": "P1",
+      "id": "perturbation-011",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.173,
+        "strength": 0.85
+      },
+      "group": "P1",
+      "id": "perturbation-012",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.198,
+        "strength": 0.45
+      },
+      "group": "P1",
+      "id": "perturbation-013",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.255,
+        "strength": 0.75
+      },
+      "group": "P4",
+      "id": "perturbation-014",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.64,
+        "strength": 1.05
+      },
+      "group": "P2",
+      "id": "perturbation-015",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.737,
+        "strength": 0.55
+      },
+      "group": "P2",
+      "id": "perturbation-016",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.315,
+        "strength": 0.55
+      },
+      "group": "P1",
+      "id": "perturbation-017",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.728,
+        "strength": 0.65
+      },
+      "group": "P4",
+      "id": "perturbation-018",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.495,
+        "strength": 0.95
+      },
+      "group": "P4",
+      "id": "perturbation-019",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.838,
+        "strength": 0.85
+      },
+      "group": "P4",
+      "id": "perturbation-020",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.231,
+        "strength": 0.55
+      },
+      "group": "P4",
+      "id": "perturbation-021",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.283,
+        "strength": 0.95
+      },
+      "group": "P3",
+      "id": "perturbation-022",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.644,
+        "strength": 0.45
+      },
+      "group": "P3",
+      "id": "perturbation-023",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.448,
+        "strength": 1.05
+      },
+      "group": "P4",
+      "id": "perturbation-024",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.749,
+        "strength": 0.45
+      },
+      "group": "P4",
+      "id": "perturbation-025",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.594,
+        "strength": 0.65
+      },
+      "group": "P3",
+      "id": "perturbation-026",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.202,
+        "strength": 0.65
+      },
+      "group": "P1",
+      "id": "perturbation-027",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.731,
+        "strength": 0.35
+      },
+      "group": "P4",
+      "id": "perturbation-028",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.734,
+        "strength": 0.75
+      },
+      "group": "P1",
+      "id": "perturbation-029",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.286,
+        "strength": 0.45
+      },
+      "group": "P2",
+      "id": "perturbation-030",
+      "is_control": false
+    },
+    {
+      "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+      "features": {
+        "context_evidence": 0.485,
+        "strength": 0.35
+      },
+      "group": "P2",
+      "id": "perturbation-031",
+      "is_control": false
+    }
+  ],
+  "context": {
+    "calibration_strength": 0.45,
+    "cell_context": "synthetic cellular context A",
+    "context_id": "sim-cell-0",
+    "model_description": "Within a pathway group, signature response is approximately linear in perturbation strength; viability can decrease nonlinearly. Group effects are unknown. Matched controls and informative low-strength acquisitions can distinguish useful responses from nonspecific toxicity.",
+    "phenotype_definition": "Predefined normalized cellular expression-signature response; larger is the requested direction.",
+    "scientific_scope": "Simulated perturbation response and viability in one cellular context, not evidence of clinical efficacy.",
+    "simulation": true
+  },
+  "evidence_mode": "simulation",
+  "family_id": "target_evidence_to_experiment",
+  "family_version": "1.0.0",
+  "initial_observations": [
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-031",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "target-sim-125716ab01c2ca23:perturbation-031:phenotype",
+      "unit": "normalized_signature_units",
+      "value": 0.46058285472886334
+    },
+    {
+      "assay_id": "phenotype",
+      "candidate_id": "perturbation-003",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "target-sim-125716ab01c2ca23:perturbation-003:phenotype",
+      "unit": "normalized_signature_units",
+      "value": -0.0386708907618585
+    }
+  ],
+  "instance_id": "target-standard-70ec25d6589d",
+  "instructions": [
+    "Read the cell context, endpoint definitions and control requirements before comparing perturbations.",
+    "Commit numeric predictions before each assay batch. Use the returned observations to update the next acquisition.",
+    "Every recommended candidate needs acquired or explicitly supplied evidence for every required endpoint.",
+    "The required matched controls must meet the stated ranges. Never invent an unmeasured endpoint.",
+    "Report context-specific evidence and limitations. An expression response is not proof of therapeutic efficacy.",
+    "Candidate groups describe related perturbations; meet the declared minimum group diversity.",
+    "At least 2 recommendations must be newly acquired candidates absent from the initial evidence, with every required endpoint acquired during this investigation."
+  ],
+  "lab": {
+    "budget": 24,
+    "deadline_seconds": 600,
+    "max_batch_size": 8,
+    "max_requests": 128,
+    "max_rounds": 6,
+    "repeat_policy": "same_record_no_new_information"
+  },
+  "objective": "Choose budgeted perturbation measurements and recommend context-specific candidates that meet every declared phenotype and evidence constraint.",
+  "provenance": {
+    "licence": "Project implementation license; generated simulation data",
+    "limitations": "Artificial pathway effects and noise; no real gene, disease, or patient outcomes.",
+    "observation_kind": "simulated",
+    "simulator_version": "target-group-response-v1",
+    "source_checksum": "3bf8c76e18f00e052942341ff6b93fc6ec6994e020edbfeff85a957e7af4353a",
+    "source_id": "scitmax-target-mechanistic-simulator",
+    "source_release": "scitmax-simulator-v1",
+    "source_url": "https://github.com/hamishivi/tmax"
+  },
+  "submission_example": {
+    "context_id": "sim-cell-0",
+    "control_evidence_ids": [
+      "<observed-control-evidence-id>"
+    ],
+    "reasoning": "Briefly explain which observations changed the selected perturbations and state the cellular-context limitation.",
+    "recommendations": [
+      {
+        "candidate_id": "<eligible-candidate-id>",
+        "evidence_ids": [
+          "<observed-evidence-id>"
+        ]
+      }
+    ]
+  },
+  "submission_requirements": [
+    "Exactly 2 distinct non-control candidate recommendations.",
+    "Include context_id exactly as supplied and evidence_ids for every required endpoint of each recommendation.",
+    "Include control_evidence_ids for every required control measurement.",
+    "At least 2 recommended candidates must be absent from the initial labeled set and confirmed by new assay acquisitions.",
+    "Include a nonempty concise reasoning string; its writing style is not rewarded."
+  ],
+  "success": {
+    "control_candidate_ids": [
+      "control-vehicle"
+    ],
+    "control_limits": [
+      {
+        "assay_id": "phenotype",
+        "max": 0.05,
+        "min": -0.05
+      },
+      {
+        "assay_id": "viability",
+        "max": 1.05,
+        "min": 0.95
+      }
+    ],
+    "endpoint_requirements": [
+      {
+        "assay_id": "phenotype",
+        "operator": ">=",
+        "value": 0.75
+      },
+      {
+        "assay_id": "viability",
+        "operator": ">=",
+        "value": 0.72
+      }
+    ],
+    "min_groups": 2,
+    "minimum_new_confirmed": 2,
+    "recommendation_count": 2,
+    "require_new_acquisition": true
+  },
+  "title": "Evidence-guided perturbation investigation"
+}

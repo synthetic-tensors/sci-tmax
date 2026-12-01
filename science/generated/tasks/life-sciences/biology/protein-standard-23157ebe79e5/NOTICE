@@ -1,0 +1,14 @@
+{
+  "attribution": [
+    "FLIP2: Kieran Didi et al., Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications; https://flip.protein.properties/",
+    "Original Hydro data: Albert Escobedo, Gesa Voigt, Andre J. Faure and Ben Lehner (2024), Genetics, energetics and allostery during a billion years of hydrophobic protein core evolution; https://doi.org/10.1101/2024.05.11.593672 ."
+  ],
+  "licence": "CC-BY-4.0 (FLIP2 redistribution; attribution retained)",
+  "observation_kind": "historical_measurement",
+  "pack_builder_version": "scitmax-public-molecular-starters/1.0.0",
+  "source_checksum": "10708234ac646b7b7db38c37baecfb1901b71b2d9e26816e892ea2dcc7b3930d",
+  "source_id": "flip2-hydro-three-to-many-train-length65",
+  "source_release": "byte-pinned snapshot fetched 2026-11-28",
+  "source_rows_are_replicates": false,
+  "source_url": "https://flip.protein.properties/assets/splits/hydro/three_to_many.csv.gz"
+}

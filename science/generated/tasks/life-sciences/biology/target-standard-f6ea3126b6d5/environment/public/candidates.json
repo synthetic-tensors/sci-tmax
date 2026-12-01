@@ -1,0 +1,331 @@
+[
+  {
+    "description": "Matched non-targeting perturbation control",
+    "features": {
+      "strength": 0.0
+    },
+    "group": "control",
+    "id": "control-vehicle",
+    "is_control": true
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.218,
+      "strength": 0.75
+    },
+    "group": "P4",
+    "id": "perturbation-000",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.826,
+      "strength": 0.65
+    },
+    "group": "P4",
+    "id": "perturbation-001",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.361,
+      "strength": 0.85
+    },
+    "group": "P2",
+    "id": "perturbation-002",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.396,
+      "strength": 0.55
+    },
+    "group": "P2",
+    "id": "perturbation-003",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.783,
+      "strength": 0.65
+    },
+    "group": "P2",
+    "id": "perturbation-004",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.749,
+      "strength": 0.95
+    },
+    "group": "P3",
+    "id": "perturbation-005",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.264,
+      "strength": 0.65
+    },
+    "group": "P1",
+    "id": "perturbation-006",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.783,
+      "strength": 0.35
+    },
+    "group": "P2",
+    "id": "perturbation-007",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.298,
+      "strength": 0.95
+    },
+    "group": "P1",
+    "id": "perturbation-008",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.349,
+      "strength": 0.45
+    },
+    "group": "P2",
+    "id": "perturbation-009",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.843,
+      "strength": 1.05
+    },
+    "group": "P3",
+    "id": "perturbation-010",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.437,
+      "strength": 0.95
+    },
+    "group": "P2",
+    "id": "perturbation-011",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.688,
+      "strength": 0.55
+    },
+    "group": "P3",
+    "id": "perturbation-012",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.58,
+      "strength": 0.65
+    },
+    "group": "P3",
+    "id": "perturbation-013",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.382,
+      "strength": 0.85
+    },
+    "group": "P3",
+    "id": "perturbation-014",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.504,
+      "strength": 0.45
+    },
+    "group": "P1",
+    "id": "perturbation-015",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.204,
+      "strength": 0.85
+    },
+    "group": "P1",
+    "id": "perturbation-016",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.288,
+      "strength": 0.55
+    },
+    "group": "P1",
+    "id": "perturbation-017",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.259,
+      "strength": 0.35
+    },
+    "group": "P1",
+    "id": "perturbation-018",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.37,
+      "strength": 0.85
+    },
+    "group": "P4",
+    "id": "perturbation-019",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.414,
+      "strength": 0.35
+    },
+    "group": "P3",
+    "id": "perturbation-020",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.601,
+      "strength": 0.35
+    },
+    "group": "P4",
+    "id": "perturbation-021",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.584,
+      "strength": 0.45
+    },
+    "group": "P4",
+    "id": "perturbation-022",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.452,
+      "strength": 1.05
+    },
+    "group": "P1",
+    "id": "perturbation-023",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.361,
+      "strength": 0.75
+    },
+    "group": "P1",
+    "id": "perturbation-024",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.534,
+      "strength": 0.75
+    },
+    "group": "P3",
+    "id": "perturbation-025",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.556,
+      "strength": 0.75
+    },
+    "group": "P2",
+    "id": "perturbation-026",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.593,
+      "strength": 1.05
+    },
+    "group": "P2",
+    "id": "perturbation-027",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.476,
+      "strength": 1.05
+    },
+    "group": "P4",
+    "id": "perturbation-028",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.645,
+      "strength": 0.55
+    },
+    "group": "P4",
+    "id": "perturbation-029",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.192,
+      "strength": 0.45
+    },
+    "group": "P3",
+    "id": "perturbation-030",
+    "is_control": false
+  },
+  {
+    "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+    "features": {
+      "context_evidence": 0.326,
+      "strength": 0.95
+    },
+    "group": "P4",
+    "id": "perturbation-031",
+    "is_control": false
+  }
+]

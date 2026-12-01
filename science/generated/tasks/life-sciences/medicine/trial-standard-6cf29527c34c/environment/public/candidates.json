@@ -1,0 +1,288 @@
+[
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 73,
+      "n_treatment": 73
+    },
+    "features": {
+      "total_randomized": 146
+    },
+    "id": "design-000"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 118,
+      "n_treatment": 118
+    },
+    "features": {
+      "total_randomized": 236
+    },
+    "id": "design-001"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 96,
+      "n_treatment": 96
+    },
+    "features": {
+      "total_randomized": 192
+    },
+    "id": "design-002"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 90,
+      "n_treatment": 90
+    },
+    "features": {
+      "total_randomized": 180
+    },
+    "id": "design-003"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 58,
+      "n_treatment": 58
+    },
+    "features": {
+      "total_randomized": 116
+    },
+    "id": "design-004"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 58,
+      "n_treatment": 58
+    },
+    "features": {
+      "total_randomized": 116
+    },
+    "id": "design-005"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 73,
+      "n_treatment": 73
+    },
+    "features": {
+      "total_randomized": 146
+    },
+    "id": "design-006"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 83,
+      "n_treatment": 83
+    },
+    "features": {
+      "total_randomized": 166
+    },
+    "id": "design-007"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 90,
+      "n_treatment": 90
+    },
+    "features": {
+      "total_randomized": 180
+    },
+    "id": "design-008"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 96,
+      "n_treatment": 96
+    },
+    "features": {
+      "total_randomized": 192
+    },
+    "id": "design-009"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 118,
+      "n_treatment": 118
+    },
+    "features": {
+      "total_randomized": 236
+    },
+    "id": "design-010"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 88,
+      "n_treatment": 176
+    },
+    "features": {
+      "total_randomized": 264
+    },
+    "id": "design-011"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 90,
+      "n_treatment": 90
+    },
+    "features": {
+      "total_randomized": 180
+    },
+    "id": "design-012"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 88,
+      "n_treatment": 88
+    },
+    "features": {
+      "total_randomized": 176
+    },
+    "id": "design-013"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 96,
+      "n_treatment": 96
+    },
+    "features": {
+      "total_randomized": 192
+    },
+    "id": "design-014"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 118,
+      "n_treatment": 118
+    },
+    "features": {
+      "total_randomized": 236
+    },
+    "id": "design-015"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 0.85,
+      "critical_z": 1.9599639845400536,
+      "n_control": 58,
+      "n_treatment": 58
+    },
+    "features": {
+      "total_randomized": 116
+    },
+    "id": "design-016"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 83,
+      "n_treatment": 83
+    },
+    "features": {
+      "total_randomized": 166
+    },
+    "id": "design-017"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 83,
+      "n_treatment": 83
+    },
+    "features": {
+      "total_randomized": 166
+    },
+    "id": "design-018"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.9599639845400536,
+      "n_control": 88,
+      "n_treatment": 88
+    },
+    "features": {
+      "total_randomized": 176
+    },
+    "id": "design-019"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 73,
+      "n_treatment": 73
+    },
+    "features": {
+      "total_randomized": 146
+    },
+    "id": "design-020"
+  },
+  {
+    "description": "Permitted fixed design; evaluate validity, robustness, and randomized-sample cost.",
+    "design": {
+      "analysis_sd": 1.0,
+      "critical_z": 1.6448536269514715,
+      "n_control": 88,
+      "n_treatment": 88
+    },
+    "features": {
+      "total_randomized": 176
+    },
+    "id": "design-021"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "builder_version": "scitmax-public-molecular-starters/1.0.0",
+  "pack_files": {
+    "biogen_adme.json": "672954aa2c1c185c4e29e02e2dd65193696eefb574705e8b6a655c0ce4db57fd",
+    "hydro.json": "71dcb764099c71d990331754568cb6252b07e76dd575437da5299c84101c33d2",
+    "ired.json": "aa4999a618c8a855ab27350dcfd3c32805807653ca3b43d9520f7cc9f7c99eb8"
+  },
+  "sources": {
+    "biogen-LICENSE": {
+      "sha256": "06557ca6eeee99c162df4e5e819167c6103f35faffb51f7b0a4833905280a740",
+      "url": "https://raw.githubusercontent.com/molecularinformatics/Computational-ADME/main/LICENSE"
+    },
+    "biogen.csv": {
+      "sha256": "2cfabc2667740c224487876c33b23124159ef43294e0f9e4d926cb6276c95a3b",
+      "url": "https://raw.githubusercontent.com/molecularinformatics/Computational-ADME/main/ADME_public_set_3521.csv"
+    },
+    "hydro.csv.gz": {
+      "sha256": "10708234ac646b7b7db38c37baecfb1901b71b2d9e26816e892ea2dcc7b3930d",
+      "url": "https://flip.protein.properties/assets/splits/hydro/three_to_many.csv.gz"
+    },
+    "ired.csv.gz": {
+      "sha256": "aa45a2f85fb1af87b6b0e86397b3f8f292a061dc574be2536673b5bd490b0e74",
+      "url": "https://flip.protein.properties/assets/splits/ired/two_to_many.csv.gz"
+    }
+  }
+}

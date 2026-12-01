@@ -1,0 +1,10 @@
+{
+  "source_id": "scitmax-target-mechanistic-simulator",
+  "source_url": "https://github.com/hamishivi/tmax",
+  "source_release": "scitmax-simulator-v1",
+  "source_checksum": "3bf8c76e18f00e052942341ff6b93fc6ec6994e020edbfeff85a957e7af4353a",
+  "licence": "Project implementation license; generated simulation data",
+  "observation_kind": "simulated",
+  "simulator_version": "target-group-response-v1",
+  "limitations": "Artificial pathway effects and noise; no real gene, disease, or patient outcomes."
+}

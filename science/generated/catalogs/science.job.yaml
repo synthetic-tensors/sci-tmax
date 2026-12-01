@@ -1,0 +1,128 @@
+{
+  "agents": [
+    {
+      "name": "oracle"
+    }
+  ],
+  "environment": {
+    "type": "docker"
+  },
+  "job_name": "science",
+  "jobs_dir": "jobs",
+  "n_attempts": 1,
+  "n_concurrent_trials": 4,
+  "schema_version": 1,
+  "tasks": [
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-11dc066f361c"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-935b2f436033"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-01af1975e9e4"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-5adf589c8143"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-1364d0781ef1"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-c756d2ea0410"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-8c1871f3ee75"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-74add514b719"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-f1dc1f548e2d"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-35db47b2abd9"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-781e8e52dc7b"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-510911e13f37"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-2f90b1239883"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-35317c8d5190"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-b68ce1b5345a"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-standard-70ec25d6589d"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-standard-d538179da442"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-standard-65472526377a"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-standard-f6ea3126b6d5"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-standard-56abcefccf84"
+    },
+    {
+      "path": "tasks/life-sciences/medicine/trial-standard-c10628ba6983"
+    },
+    {
+      "path": "tasks/life-sciences/medicine/trial-standard-38ad010b8738"
+    },
+    {
+      "path": "tasks/life-sciences/medicine/trial-standard-6cf29527c34c"
+    },
+    {
+      "path": "tasks/life-sciences/medicine/trial-standard-9db87475a809"
+    },
+    {
+      "path": "tasks/life-sciences/medicine/trial-standard-b28d319ba69f"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-15a8bdd669e1"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-d803695d9db8"
+    },
+    {
+      "path": "tasks/life-sciences/biology/enzyme-standard-29224ee70df5"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-23157ebe79e5"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-af23a97344b5"
+    },
+    {
+      "path": "tasks/life-sciences/biology/protein-standard-0e816c920b14"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-a2c71a0d19cc"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-54459a27680a"
+    },
+    {
+      "path": "tasks/physical-sciences/chemistry/compound-standard-0fd2c156a686"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-foundation-6667a527acb3"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-foundation-d216cc795ea2"
+    },
+    {
+      "path": "tasks/life-sciences/biology/target-foundation-03cc7e020252"
+    }
+  ]
+}

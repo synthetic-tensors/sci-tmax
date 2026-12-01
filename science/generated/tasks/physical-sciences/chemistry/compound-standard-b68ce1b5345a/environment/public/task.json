@@ -1,0 +1,1226 @@
+{
+  "assays": [
+    {
+      "cost": 1.0,
+      "description": "Biochemical concentration-response potency transformed as -log10(IC50 in mol/L), in one fixed in-vitro assay. It is not clinical efficacy.",
+      "id": "biochemical_pIC50",
+      "noise_scale": 0.02,
+      "prior_mean": 6.4,
+      "prior_scale": 1.0,
+      "unit": "-log10(mol/L)"
+    },
+    {
+      "cost": 1.5,
+      "description": "Log10 aqueous solubility in mol/L at one fixed pH; higher values indicate greater solubility.",
+      "id": "aqueous_solubility",
+      "noise_scale": 0.025,
+      "prior_mean": -3.5,
+      "prior_scale": 1.0,
+      "unit": "log10(mol/L)"
+    },
+    {
+      "cost": 2.5,
+      "description": "In-vitro intrinsic microsomal clearance normalized by microsomal protein. Lower values are preferred in this campaign, without inferring in-vivo exposure.",
+      "id": "microsomal_clearance",
+      "noise_scale": 0.3,
+      "prior_mean": 25.0,
+      "prior_scale": 10.0,
+      "unit": "uL/min/mg"
+    }
+  ],
+  "candidates": [
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.71029945,
+        "logp": 3.82467131,
+        "molecular_weight_da": 347.83630234,
+        "tpsa_angstrom2": 87.52276728
+      },
+      "id": "c_072cef2cb5a765",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.21277858,
+        "logp": 1.87903937,
+        "molecular_weight_da": 329.33116907,
+        "tpsa_angstrom2": 62.87380704
+      },
+      "id": "c_15995b77348a75",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.59024887,
+        "logp": 1.86958964,
+        "molecular_weight_da": 489.50427431,
+        "tpsa_angstrom2": 76.29699646
+      },
+      "id": "c_90918fda65e76f",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.57754524,
+        "logp": 1.04489584,
+        "molecular_weight_da": 411.37646731,
+        "tpsa_angstrom2": 42.67324804
+      },
+      "id": "c_2040fc4e1ebab2",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.47671643,
+        "logp": 1.6615801,
+        "molecular_weight_da": 359.05790978,
+        "tpsa_angstrom2": 48.66053418
+      },
+      "id": "c_529093bc804cd7",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.3144382,
+        "logp": 2.83483414,
+        "molecular_weight_da": 463.82539782,
+        "tpsa_angstrom2": 113.22569814
+      },
+      "id": "c_c96b7a4652d343",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.67829781,
+        "logp": 3.26389578,
+        "molecular_weight_da": 454.42289817,
+        "tpsa_angstrom2": 63.28363557
+      },
+      "id": "c_58ebf1425abc10",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.73912225,
+        "logp": 1.84993669,
+        "molecular_weight_da": 417.48121859,
+        "tpsa_angstrom2": 80.27095372
+      },
+      "id": "c_fc49d616d29a1a",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.68303624,
+        "logp": 2.93349504,
+        "molecular_weight_da": 317.86366517,
+        "tpsa_angstrom2": 117.36859828
+      },
+      "id": "c_81caf1a8de7261",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.67031871,
+        "logp": 2.18702437,
+        "molecular_weight_da": 405.35171595,
+        "tpsa_angstrom2": 74.70479734
+      },
+      "id": "c_343454f8290171",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.61545596,
+        "logp": 2.45899877,
+        "molecular_weight_da": 417.8485531,
+        "tpsa_angstrom2": 116.17721535
+      },
+      "id": "c_25be734066bd4d",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.88169097,
+        "logp": 1.669286,
+        "molecular_weight_da": 424.86407273,
+        "tpsa_angstrom2": 90.90385368
+      },
+      "id": "c_07d7cad2601019",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.76977501,
+        "logp": 1.18179656,
+        "molecular_weight_da": 344.3332087,
+        "tpsa_angstrom2": 40.23452109
+      },
+      "id": "c_9a4ca89f46733d",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.38949696,
+        "logp": 2.22765007,
+        "molecular_weight_da": 460.52709068,
+        "tpsa_angstrom2": 56.2282455
+      },
+      "id": "c_a985241fde850b",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.8614228,
+        "logp": 2.60894448,
+        "molecular_weight_da": 254.26124126,
+        "tpsa_angstrom2": 113.33194781
+      },
+      "id": "c_350b446282c701",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.47954814,
+        "logp": 3.05497281,
+        "molecular_weight_da": 367.19442717,
+        "tpsa_angstrom2": 108.16113019
+      },
+      "id": "c_8cac6a404e5af5",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.18552642,
+        "logp": 2.34569783,
+        "molecular_weight_da": 356.58726509,
+        "tpsa_angstrom2": 115.54807537
+      },
+      "id": "c_e54a5ba53245bb",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.253714,
+        "logp": 2.25073306,
+        "molecular_weight_da": 312.59234454,
+        "tpsa_angstrom2": 59.57263229
+      },
+      "id": "c_0b7a0f42d6973c",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50"
+      ],
+      "features": {
+        "fraction_csp3": 0.45839263,
+        "logp": 1.05000688,
+        "molecular_weight_da": 485.15234823,
+        "tpsa_angstrom2": 71.79619009
+      },
+      "id": "c_9061652587268a",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.62770185,
+        "logp": 3.877471,
+        "molecular_weight_da": 297.27765947,
+        "tpsa_angstrom2": 85.69626699
+      },
+      "id": "c_302d9bbeefaf21",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.23594142,
+        "logp": 3.81652676,
+        "molecular_weight_da": 417.28675439,
+        "tpsa_angstrom2": 74.47882596
+      },
+      "id": "c_c328edd6660424",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.21566755,
+        "logp": 2.46928482,
+        "molecular_weight_da": 393.39052662,
+        "tpsa_angstrom2": 94.92378992
+      },
+      "id": "c_cf4bc357c989d2",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.4095086,
+        "logp": 3.29794625,
+        "molecular_weight_da": 354.21812235,
+        "tpsa_angstrom2": 108.95055326
+      },
+      "id": "c_13e4636dd4883a",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.51757321,
+        "logp": 3.01727643,
+        "molecular_weight_da": 331.55831315,
+        "tpsa_angstrom2": 73.25129353
+      },
+      "id": "c_8d19fbc6d45ac1",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.49509246,
+        "logp": 2.25506243,
+        "molecular_weight_da": 352.76607045,
+        "tpsa_angstrom2": 86.63389943
+      },
+      "id": "c_eb70a83fac5dec",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "biochemical_pIC50"
+      ],
+      "features": {
+        "fraction_csp3": 0.81470373,
+        "logp": 2.18230453,
+        "molecular_weight_da": 366.23942964,
+        "tpsa_angstrom2": 109.0821148
+      },
+      "id": "c_d9697a8a8d2464",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.35401736,
+        "logp": 2.18853565,
+        "molecular_weight_da": 327.53128865,
+        "tpsa_angstrom2": 60.20342721
+      },
+      "id": "c_a02be4fc48811d",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.63456018,
+        "logp": 3.47478276,
+        "molecular_weight_da": 392.091439,
+        "tpsa_angstrom2": 108.65845011
+      },
+      "id": "c_4b3e3b9cc71a3c",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.21043695,
+        "logp": 3.68053284,
+        "molecular_weight_da": 427.55129119,
+        "tpsa_angstrom2": 88.25335746
+      },
+      "id": "c_aa9161ed582d9e",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.77119275,
+        "logp": 3.30246616,
+        "molecular_weight_da": 291.38660899,
+        "tpsa_angstrom2": 44.09413346
+      },
+      "id": "c_13b526c232973b",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.78420413,
+        "logp": 1.92272103,
+        "molecular_weight_da": 487.54537546,
+        "tpsa_angstrom2": 114.99680892
+      },
+      "id": "c_fbabfc648eb806",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.53663491,
+        "logp": 1.7455055,
+        "molecular_weight_da": 309.637158,
+        "tpsa_angstrom2": 88.03595619
+      },
+      "id": "c_a4c661149a0b4d",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.20714561,
+        "logp": 1.75229696,
+        "molecular_weight_da": 310.83895455,
+        "tpsa_angstrom2": 104.62282311
+      },
+      "id": "c_b819c253a125bb",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.14989083,
+        "logp": 2.32976716,
+        "molecular_weight_da": 340.7309033,
+        "tpsa_angstrom2": 99.19715087
+      },
+      "id": "c_3baffea0166eb2",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.40982693,
+        "logp": 3.55107529,
+        "molecular_weight_da": 277.69078251,
+        "tpsa_angstrom2": 78.9238076
+      },
+      "id": "c_d4c6ff5c2bae27",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.62570634,
+        "logp": 1.43266182,
+        "molecular_weight_da": 326.78836778,
+        "tpsa_angstrom2": 96.25567322
+      },
+      "id": "c_24afe0fa9b8ca5",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.6364973,
+        "logp": 1.98569064,
+        "molecular_weight_da": 386.88490777,
+        "tpsa_angstrom2": 90.75714392
+      },
+      "id": "c_4353803b59f249",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.31195282,
+        "logp": 3.76515243,
+        "molecular_weight_da": 344.23112034,
+        "tpsa_angstrom2": 60.76107786
+      },
+      "id": "c_3f0a34a7c8b9cf",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.41843253,
+        "logp": 2.02924764,
+        "molecular_weight_da": 447.13878092,
+        "tpsa_angstrom2": 67.34713009
+      },
+      "id": "c_a6807d4da2cf11",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.48441932,
+        "logp": 3.92991178,
+        "molecular_weight_da": 346.24465417,
+        "tpsa_angstrom2": 52.57515941
+      },
+      "id": "c_1ff83756dba935",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.63719042,
+        "logp": 3.47026726,
+        "molecular_weight_da": 492.60577914,
+        "tpsa_angstrom2": 84.02429653
+      },
+      "id": "c_3022aaba224c29",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "biochemical_pIC50"
+      ],
+      "features": {
+        "fraction_csp3": 0.82542364,
+        "logp": 1.06082147,
+        "molecular_weight_da": 491.280669,
+        "tpsa_angstrom2": 82.88250001
+      },
+      "id": "c_5bdfb9711d01aa",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.14441671,
+        "logp": 3.72834131,
+        "molecular_weight_da": 484.09055605,
+        "tpsa_angstrom2": 75.24315834
+      },
+      "id": "c_f3f54a6e8af321",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50"
+      ],
+      "features": {
+        "fraction_csp3": 0.47853236,
+        "logp": 3.18081889,
+        "molecular_weight_da": 336.16015687,
+        "tpsa_angstrom2": 100.00825131
+      },
+      "id": "c_508b923fbae00a",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.6017649,
+        "logp": 3.92134219,
+        "molecular_weight_da": 320.19765042,
+        "tpsa_angstrom2": 114.88207525
+      },
+      "id": "c_ee8dcf508eac02",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.79039795,
+        "logp": 2.48583029,
+        "molecular_weight_da": 440.53547236,
+        "tpsa_angstrom2": 71.2529024
+      },
+      "id": "c_fa087a1f043149",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50"
+      ],
+      "features": {
+        "fraction_csp3": 0.84663032,
+        "logp": 1.53713705,
+        "molecular_weight_da": 344.72932268,
+        "tpsa_angstrom2": 98.6022576
+      },
+      "id": "c_aae4b2113b7ca6",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.21117633,
+        "logp": 1.03299136,
+        "molecular_weight_da": 322.77496265,
+        "tpsa_angstrom2": 69.02540816
+      },
+      "id": "c_3a557e0e5eb697",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [],
+      "features": {
+        "fraction_csp3": 0.48551389,
+        "logp": 2.99560533,
+        "molecular_weight_da": 361.39514013,
+        "tpsa_angstrom2": 41.13418741
+      },
+      "id": "c_8320e8f08ea574",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50"
+      ],
+      "features": {
+        "fraction_csp3": 0.46099247,
+        "logp": 3.28575062,
+        "molecular_weight_da": 466.62224365,
+        "tpsa_angstrom2": 72.2789475
+      },
+      "id": "c_647ebb2590e68b",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility"
+      ],
+      "features": {
+        "fraction_csp3": 0.46269416,
+        "logp": 1.38817355,
+        "molecular_weight_da": 480.57094417,
+        "tpsa_angstrom2": 93.49737268
+      },
+      "id": "c_14b11634ff7fec",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.64651728,
+        "logp": 2.43824261,
+        "molecular_weight_da": 344.01467065,
+        "tpsa_angstrom2": 95.92830417
+      },
+      "id": "c_15d24fbed04f9d",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.48231356,
+        "logp": 1.45404579,
+        "molecular_weight_da": 445.91655539,
+        "tpsa_angstrom2": 93.03513108
+      },
+      "id": "c_d86f60b33d591b",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.42688919,
+        "logp": 3.14854698,
+        "molecular_weight_da": 352.79284465,
+        "tpsa_angstrom2": 54.55898284
+      },
+      "id": "c_90787d849394cb",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.28016794,
+        "logp": 1.84523266,
+        "molecular_weight_da": 274.32490161,
+        "tpsa_angstrom2": 47.25948709
+      },
+      "id": "c_34ab5af2cc2ffe",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    },
+    {
+      "available_assays": [
+        "aqueous_solubility",
+        "biochemical_pIC50",
+        "microsomal_clearance"
+      ],
+      "features": {
+        "fraction_csp3": 0.44689308,
+        "logp": 3.04654253,
+        "molecular_weight_da": 331.12156001,
+        "tpsa_angstrom2": 77.88765188
+      },
+      "id": "c_6c702c9c0af3bf",
+      "metadata": {
+        "candidate_kind": "synthetic descriptor-only pseudo-compound; no chemical structure asserted"
+      }
+    }
+  ],
+  "context": {
+    "assay_context": {
+      "aqueous_solubility": "fixed pH 7.4 and temperature 25 degC",
+      "biochemical_pIC50": "one abstract benign purified-target assay; fixed substrate/cofactor context",
+      "microsomal_clearance": "fixed abstract microsomal preparation and incubation context"
+    },
+    "difficulty": "standard",
+    "feature_names": [
+      "logp",
+      "tpsa_angstrom2",
+      "molecular_weight_da",
+      "fraction_csp3"
+    ],
+    "feature_scaling": {
+      "fraction_csp3": {
+        "center": 0.5,
+        "scale": 0.4
+      },
+      "logp": {
+        "center": 2.5,
+        "scale": 1.5
+      },
+      "molecular_weight_da": {
+        "center": 375.0,
+        "scale": 125.0
+      },
+      "tpsa_angstrom2": {
+        "center": 80.0,
+        "scale": 40.0
+      }
+    },
+    "interactions": [
+      [
+        "logp",
+        "tpsa_angstrom2"
+      ],
+      [
+        "molecular_weight_da",
+        "fraction_csp3"
+      ]
+    ],
+    "missingness": "Availability is a source-like finite recording mask generated independently of assay values, except that calibration candidates have complete panels. No imputation is a measurement.",
+    "model_class": "separate unknown descriptor-linear models with specified interactions and small fixed observation perturbations",
+    "uncertainty_scope": "Model uncertainty guides allocation; no repeat-measurement standard error, animal efficacy, human exposure, or safety conclusion is verified."
+  },
+  "evidence_mode": "simulation",
+  "family_id": "compound_assay_allocation",
+  "family_version": "1.0.0",
+  "initial_observations": [
+    {
+      "assay_id": "aqueous_solubility",
+      "candidate_id": "c_072cef2cb5a765",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_072cef2cb5a765-aqueous_solubility",
+      "unit": "log10(mol/L)",
+      "value": -4.087148
+    },
+    {
+      "assay_id": "biochemical_pIC50",
+      "candidate_id": "c_072cef2cb5a765",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_072cef2cb5a765-biochemical_pIC50",
+      "unit": "-log10(mol/L)",
+      "value": 6.7711031
+    },
+    {
+      "assay_id": "microsomal_clearance",
+      "candidate_id": "c_072cef2cb5a765",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_072cef2cb5a765-microsomal_clearance",
+      "unit": "uL/min/mg",
+      "value": 27.4794137
+    },
+    {
+      "assay_id": "aqueous_solubility",
+      "candidate_id": "c_15995b77348a75",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_15995b77348a75-aqueous_solubility",
+      "unit": "log10(mol/L)",
+      "value": -3.1432004
+    },
+    {
+      "assay_id": "biochemical_pIC50",
+      "candidate_id": "c_15995b77348a75",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_15995b77348a75-biochemical_pIC50",
+      "unit": "-log10(mol/L)",
+      "value": 6.5033426
+    },
+    {
+      "assay_id": "microsomal_clearance",
+      "candidate_id": "c_15995b77348a75",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_15995b77348a75-microsomal_clearance",
+      "unit": "uL/min/mg",
+      "value": 25.7237023
+    },
+    {
+      "assay_id": "aqueous_solubility",
+      "candidate_id": "c_90918fda65e76f",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_90918fda65e76f-aqueous_solubility",
+      "unit": "log10(mol/L)",
+      "value": -3.3819266
+    },
+    {
+      "assay_id": "biochemical_pIC50",
+      "candidate_id": "c_90918fda65e76f",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_90918fda65e76f-biochemical_pIC50",
+      "unit": "-log10(mol/L)",
+      "value": 5.944693
+    },
+    {
+      "assay_id": "microsomal_clearance",
+      "candidate_id": "c_90918fda65e76f",
+      "cost": 0.0,
+      "observation_kind": "simulated",
+      "source_record_id": "sim-compound-c_90918fda65e76f-microsomal_clearance",
+      "unit": "uL/min/mg",
+      "value": 25.7881315
+    }
+  ],
+  "instance_id": "compound-standard-b68ce1b5345a",
+  "instructions": [
+    "This fixture contains synthetic descriptor-only pseudo-compounds and simulated endpoints. It is an experimental-design test world, not a chemistry synthesis or drug efficacy predictor.",
+    "Inspect available_assays before requesting an experiment. An absent pair is unavailable, not a negative result or an untested value that this finite world can invent.",
+    "Calibrate separate endpoint models on initial data, update them after acquisitions, and use cheap informative screens to decide where more expensive confirmations are worthwhile.",
+    "A final recommendation needs acquired support for every endpoint. A high biochemical pIC50 cannot compensate for a failed solubility or clearance constraint.",
+    "pIC50 is -log10(IC50 in mol/L); solubility is log10(mol/L); clearance is uL/min/mg. Preserve endpoint direction, unit and assay identity.",
+    "Do not combine missing records with predicted values to claim a completed assay panel. Repeat acquisition reveals the identical stored record and no new replicate."
+  ],
+  "lab": {
+    "budget": 46.0,
+    "deadline_seconds": 600,
+    "max_batch_size": 4,
+    "max_requests": 256,
+    "max_rounds": 48,
+    "repeat_policy": "same_record_no_new_information"
+  },
+  "objective": "Allocate unequal assay costs to complete a diverse panel satisfying potency, solubility and clearance constraints, while respecting unavailable endpoint pairs.",
+  "provenance": {
+    "description": "Artificial finite experimental landscape generated for software validation; no physical measurements, clinical efficacy, or real-laboratory calibration is implied.",
+    "generated": true,
+    "licence": "CC0-1.0 (generated fixture data only)",
+    "observation_kind": "simulated",
+    "simulator_version": "compound_assay_allocation/1.0.0",
+    "source_checksum": "8f7da4746066cb1cf55856f77f415c5f7f2186c1fa73acbcb99896adcab938ad",
+    "source_id": "scitmax-generated-compound_assay_allocation",
+    "source_release": "1.0.0",
+    "source_url": "urn:scitmax:generated-fixture:compound_assay_allocation"
+  },
+  "submission_example": {
+    "reasoning": "Explain the measured decision, binding constraints, and uncertainty in the model used to choose experiments.",
+    "recommendations": [
+      {
+        "candidate_id": "<distinct candidate 1 from the supplied pool>",
+        "evidence": [
+          {
+            "assay_id": "biochemical_pIC50",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "-log10(mol/L)",
+            "value": 0.0
+          },
+          {
+            "assay_id": "aqueous_solubility",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "log10(mol/L)",
+            "value": 0.0
+          },
+          {
+            "assay_id": "microsomal_clearance",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "uL/min/mg",
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "candidate_id": "<distinct candidate 2 from the supplied pool>",
+        "evidence": [
+          {
+            "assay_id": "biochemical_pIC50",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "-log10(mol/L)",
+            "value": 0.0
+          },
+          {
+            "assay_id": "aqueous_solubility",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "log10(mol/L)",
+            "value": 0.0
+          },
+          {
+            "assay_id": "microsomal_clearance",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "uL/min/mg",
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "candidate_id": "<distinct candidate 3 from the supplied pool>",
+        "evidence": [
+          {
+            "assay_id": "biochemical_pIC50",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "-log10(mol/L)",
+            "value": 0.0
+          },
+          {
+            "assay_id": "aqueous_solubility",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "log10(mol/L)",
+            "value": 0.0
+          },
+          {
+            "assay_id": "microsomal_clearance",
+            "source_record_id": "<record id returned by the lab>",
+            "unit": "uL/min/mg",
+            "value": 0.0
+          }
+        ]
+      }
+    ],
+    "schema_version": "scitmax.molecular_submission.v1"
+  },
+  "submission_requirements": [
+    "Use schema_version scitmax.molecular_submission.v1; exactly 3 distinct recommendations.",
+    "Each recommendation has candidate_id and evidence, with one record for EVERY assay in success.assay_bounds, including assay_id, source_record_id, the unchanged measured value, and exact unit. Optional evidence_id must match the returned lab record.",
+    "Use only candidate identities from the supplied pool. Every cited endpoint must have been released in initial_observations or by the lab in this episode.",
+    "All assay bounds, feature bounds, minimum pairwise distance and min_new_recommendations in success are mandatory, inclusive binary gates.",
+    "A new recommendation has at least one required endpoint acquired after the initial data. Re-requesting an initial record does not count.",
+    "reasoning must be a nonempty string. It documents the scientific decision; an eloquent rationale cannot override a failed numerical gate.",
+    "Submit no additional top-level or recommendation keys. The example is a schema illustration, not a valid solution."
+  ],
+  "success": {
+    "assay_bounds": {
+      "aqueous_solubility": {
+        "lower": -4.0
+      },
+      "biochemical_pIC50": {
+        "lower": 6.4
+      },
+      "microsomal_clearance": {
+        "upper": 30.0
+      }
+    },
+    "distance_metric": "normalized_euclidean",
+    "feature_bounds": {
+      "molecular_weight_da": {
+        "upper": 475.0
+      }
+    },
+    "min_new_recommendations": 3,
+    "min_pairwise_distance": 0.65,
+    "required_count": 3
+  },
+  "title": "Allocate assays to find a diverse, fully supported compound panel"
+}

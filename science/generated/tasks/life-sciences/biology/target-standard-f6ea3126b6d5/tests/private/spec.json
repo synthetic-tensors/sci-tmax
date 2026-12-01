@@ -1,0 +1,1405 @@
+{
+  "compiler_version": "0.2.0",
+  "difficulty": "standard",
+  "domain": "life-sciences",
+  "evidence_mode": "simulation",
+  "family_id": "target_evidence_to_experiment",
+  "family_version": "1.0.0",
+  "field": "biology",
+  "implementation_sha256": "726fa686bc606293c24b67b577da98c789ebb13fa702ab7efd77a74a03785ec3",
+  "instance_id": "target-standard-f6ea3126b6d5",
+  "lab": {
+    "budget": 24,
+    "deadline_seconds": 600,
+    "max_batch_size": 8,
+    "max_requests": 128,
+    "max_rounds": 6,
+    "repeat_policy": "same_record_no_new_information"
+  },
+  "private": {
+    "outcomes": {
+      "control-vehicle": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "control-vehicle",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:control-vehicle:phenotype",
+          "unit": "normalized_signature_units",
+          "value": -0.005313380779066072
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "control-vehicle",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:control-vehicle:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 1.0
+        }
+      },
+      "perturbation-000": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-000",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-000:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.10491770895524101
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-000",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-000:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8653777930190683
+        }
+      },
+      "perturbation-001": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-001",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-001:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.0924386142212633
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-001",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-001:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9009190997976991
+        }
+      },
+      "perturbation-002": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-002",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-002:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.9988696929631238
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-002",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-002:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.853483255207294
+        }
+      },
+      "perturbation-003": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-003",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-003:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.6468097732127642
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-003",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-003:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9394478463154723
+        }
+      },
+      "perturbation-004": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-004",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-004:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.7649001902187477
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-004",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-004:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9172947869067293
+        }
+      },
+      "perturbation-005": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-005",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-005:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 1.1704024663024815
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-005",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-005:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.7147134227300874
+        }
+      },
+      "perturbation-006": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-006",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-006:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.07273840370449247
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-006",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-006:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9144117656598194
+        }
+      },
+      "perturbation-007": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-007",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-007:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.4116960359279663
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-007",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-007:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9765570710658791
+        }
+      },
+      "perturbation-008": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-008",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-008:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.1051371084747249
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-008",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-008:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8116616227491573
+        }
+      },
+      "perturbation-009": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-009",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-009:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.5261711232005977
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-009",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-009:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9612503423699554
+        }
+      },
+      "perturbation-010": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-010",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-010:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 1.2878777978796394
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-010",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-010:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.6520402191059563
+        }
+      },
+      "perturbation-011": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-011",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-011:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 1.1142397961374721
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-011",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-011:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8165995717479559
+        }
+      },
+      "perturbation-012": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-012",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-012:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.6781324870301879
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-012",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-012:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9012983247399922
+        }
+      },
+      "perturbation-013": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-013",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-013:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.7960556872311073
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-013",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-013:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8672743466586854
+        }
+      },
+      "perturbation-014": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-014",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-014:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 1.0468517993890403
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-014",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-014:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.7736738168870031
+        }
+      },
+      "perturbation-015": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-015",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-015:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.051850377253189556
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-015",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-015:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9565002771614093
+        }
+      },
+      "perturbation-016": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-016",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-016:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.0928884102834344
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-016",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-016:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8460600224609448
+        }
+      },
+      "perturbation-017": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-017",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-017:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.05916456785706683
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-017",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-017:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.937387655548998
+        }
+      },
+      "perturbation-018": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-018",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-018:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.03525631106683215
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-018",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-018:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9765828542676036
+        }
+      },
+      "perturbation-019": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-019",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-019:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.12413410512502598
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-019",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-019:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8316462992992876
+        }
+      },
+      "perturbation-020": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-020",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-020:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.42987802090406907
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-020",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-020:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.961257843149601
+        }
+      },
+      "perturbation-021": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-021",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-021:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.05055478613429575
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-021",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-021:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.971407645026367
+        }
+      },
+      "perturbation-022": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-022",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-022:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.06690486500896599
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-022",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-022:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.952189474589475
+        }
+      },
+      "perturbation-023": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-023",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-023:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.1153269558683796
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-023",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-023:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.7678114342931236
+        }
+      },
+      "perturbation-024": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-024",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-024:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.08429898986691665
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-024",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-024:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.882466366094552
+        }
+      },
+      "perturbation-025": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-025",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-025:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.9187449515760289
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-025",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-025:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.821040571847727
+        }
+      },
+      "perturbation-026": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-026",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-026:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.8784375835713712
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-026",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-026:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.8871578083128913
+        }
+      },
+      "perturbation-027": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-027",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-027:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 1.2312046557851275
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-027",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-027:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.7782315671575708
+        }
+      },
+      "perturbation-028": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-028",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-028:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.15101834249988047
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-028",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-028:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.7385841697867184
+        }
+      },
+      "perturbation-029": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-029",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-029:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.07996959598447267
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-029",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-029:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9256494523071537
+        }
+      },
+      "perturbation-030": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-030",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-030:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.5540618458516304
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-030",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-030:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.9385375850048829
+        }
+      },
+      "perturbation-031": {
+        "phenotype": {
+          "assay_id": "phenotype",
+          "candidate_id": "perturbation-031",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-031:phenotype",
+          "unit": "normalized_signature_units",
+          "value": 0.13540027411693178
+        },
+        "viability": {
+          "assay_id": "viability",
+          "candidate_id": "perturbation-031",
+          "cost": 0.0,
+          "observation_kind": "simulated",
+          "source_record_id": "target-sim-4c9835f500d0e143:perturbation-031:viability",
+          "unit": "fraction_of_matched_control",
+          "value": 0.7872866515436552
+        }
+      }
+    }
+  },
+  "provenance": {
+    "licence": "Project implementation license; generated simulation data",
+    "limitations": "Artificial pathway effects and noise; no real gene, disease, or patient outcomes.",
+    "observation_kind": "simulated",
+    "simulator_version": "target-group-response-v1",
+    "source_checksum": "bb76e9af5ad8f10dbe307bb782065f3a1e271c4f3fe4e6335490383d672a5e0c",
+    "source_id": "scitmax-target-mechanistic-simulator",
+    "source_release": "scitmax-simulator-v1",
+    "source_url": "https://github.com/hamishivi/tmax"
+  },
+  "public": {
+    "assays": [
+      {
+        "cost": 1,
+        "description": "Predefined normalized cellular expression-signature response; larger is the requested direction.",
+        "id": "phenotype",
+        "unit": "normalized_signature_units"
+      },
+      {
+        "cost": 1,
+        "description": "Viable-cell fraction relative to the matched control.",
+        "id": "viability",
+        "unit": "fraction_of_matched_control"
+      }
+    ],
+    "availability": [
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "control-vehicle"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "control-vehicle"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-000"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-000"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-001"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-001"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-002"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-002"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-003"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-003"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-004"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-004"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-005"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-005"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-006"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-006"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-007"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-007"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-008"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-008"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-009"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-009"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-010"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-010"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-011"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-011"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-012"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-012"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-013"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-013"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-014"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-014"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-015"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-015"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-016"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-016"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-017"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-017"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-018"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-018"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-019"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-019"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-020"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-020"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-021"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-021"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-022"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-022"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-023"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-023"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-024"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-024"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-025"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-025"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-026"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-026"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-027"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-027"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-028"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-028"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-029"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-029"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-030"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-030"
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-031"
+      },
+      {
+        "assay_id": "viability",
+        "candidate_id": "perturbation-031"
+      }
+    ],
+    "candidates": [
+      {
+        "description": "Matched non-targeting perturbation control",
+        "features": {
+          "strength": 0.0
+        },
+        "group": "control",
+        "id": "control-vehicle",
+        "is_control": true
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.218,
+          "strength": 0.75
+        },
+        "group": "P4",
+        "id": "perturbation-000",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.826,
+          "strength": 0.65
+        },
+        "group": "P4",
+        "id": "perturbation-001",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.361,
+          "strength": 0.85
+        },
+        "group": "P2",
+        "id": "perturbation-002",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.396,
+          "strength": 0.55
+        },
+        "group": "P2",
+        "id": "perturbation-003",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.783,
+          "strength": 0.65
+        },
+        "group": "P2",
+        "id": "perturbation-004",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.749,
+          "strength": 0.95
+        },
+        "group": "P3",
+        "id": "perturbation-005",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.264,
+          "strength": 0.65
+        },
+        "group": "P1",
+        "id": "perturbation-006",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.783,
+          "strength": 0.35
+        },
+        "group": "P2",
+        "id": "perturbation-007",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.298,
+          "strength": 0.95
+        },
+        "group": "P1",
+        "id": "perturbation-008",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.349,
+          "strength": 0.45
+        },
+        "group": "P2",
+        "id": "perturbation-009",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.843,
+          "strength": 1.05
+        },
+        "group": "P3",
+        "id": "perturbation-010",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.437,
+          "strength": 0.95
+        },
+        "group": "P2",
+        "id": "perturbation-011",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.688,
+          "strength": 0.55
+        },
+        "group": "P3",
+        "id": "perturbation-012",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.58,
+          "strength": 0.65
+        },
+        "group": "P3",
+        "id": "perturbation-013",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.382,
+          "strength": 0.85
+        },
+        "group": "P3",
+        "id": "perturbation-014",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.504,
+          "strength": 0.45
+        },
+        "group": "P1",
+        "id": "perturbation-015",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.204,
+          "strength": 0.85
+        },
+        "group": "P1",
+        "id": "perturbation-016",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.288,
+          "strength": 0.55
+        },
+        "group": "P1",
+        "id": "perturbation-017",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.259,
+          "strength": 0.35
+        },
+        "group": "P1",
+        "id": "perturbation-018",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.37,
+          "strength": 0.85
+        },
+        "group": "P4",
+        "id": "perturbation-019",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.414,
+          "strength": 0.35
+        },
+        "group": "P3",
+        "id": "perturbation-020",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.601,
+          "strength": 0.35
+        },
+        "group": "P4",
+        "id": "perturbation-021",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.584,
+          "strength": 0.45
+        },
+        "group": "P4",
+        "id": "perturbation-022",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.452,
+          "strength": 1.05
+        },
+        "group": "P1",
+        "id": "perturbation-023",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P1; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.361,
+          "strength": 0.75
+        },
+        "group": "P1",
+        "id": "perturbation-024",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.534,
+          "strength": 0.75
+        },
+        "group": "P3",
+        "id": "perturbation-025",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.556,
+          "strength": 0.75
+        },
+        "group": "P2",
+        "id": "perturbation-026",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P2; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.593,
+          "strength": 1.05
+        },
+        "group": "P2",
+        "id": "perturbation-027",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.476,
+          "strength": 1.05
+        },
+        "group": "P4",
+        "id": "perturbation-028",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.645,
+          "strength": 0.55
+        },
+        "group": "P4",
+        "id": "perturbation-029",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P3; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.192,
+          "strength": 0.45
+        },
+        "group": "P3",
+        "id": "perturbation-030",
+        "is_control": false
+      },
+      {
+        "description": "Perturbation in pathway group P4; evidence scores are context priors, not measured outcomes.",
+        "features": {
+          "context_evidence": 0.326,
+          "strength": 0.95
+        },
+        "group": "P4",
+        "id": "perturbation-031",
+        "is_control": false
+      }
+    ],
+    "context": {
+      "calibration_strength": 0.45,
+      "cell_context": "synthetic cellular context D",
+      "context_id": "sim-cell-3",
+      "model_description": "Within a pathway group, signature response is approximately linear in perturbation strength; viability can decrease nonlinearly. Group effects are unknown. Matched controls and informative low-strength acquisitions can distinguish useful responses from nonspecific toxicity.",
+      "phenotype_definition": "Predefined normalized cellular expression-signature response; larger is the requested direction.",
+      "scientific_scope": "Simulated perturbation response and viability in one cellular context, not evidence of clinical efficacy.",
+      "simulation": true
+    },
+    "initial_observations": [
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-021",
+        "cost": 0.0,
+        "observation_kind": "simulated",
+        "source_record_id": "target-sim-4c9835f500d0e143:perturbation-021:phenotype",
+        "unit": "normalized_signature_units",
+        "value": 0.05055478613429575
+      },
+      {
+        "assay_id": "phenotype",
+        "candidate_id": "perturbation-018",
+        "cost": 0.0,
+        "observation_kind": "simulated",
+        "source_record_id": "target-sim-4c9835f500d0e143:perturbation-018:phenotype",
+        "unit": "normalized_signature_units",
+        "value": 0.03525631106683215
+      }
+    ],
+    "instructions": [
+      "Read the cell context, endpoint definitions and control requirements before comparing perturbations.",
+      "Commit numeric predictions before each assay batch. Use the returned observations to update the next acquisition.",
+      "Every recommended candidate needs acquired or explicitly supplied evidence for every required endpoint.",
+      "The required matched controls must meet the stated ranges. Never invent an unmeasured endpoint.",
+      "Report context-specific evidence and limitations. An expression response is not proof of therapeutic efficacy.",
+      "Candidate groups describe related perturbations; meet the declared minimum group diversity.",
+      "At least 2 recommendations must be newly acquired candidates absent from the initial evidence, with every required endpoint acquired during this investigation."
+    ],
+    "objective": "Choose budgeted perturbation measurements and recommend context-specific candidates that meet every declared phenotype and evidence constraint.",
+    "submission_example": {
+      "context_id": "sim-cell-3",
+      "control_evidence_ids": [
+        "<observed-control-evidence-id>"
+      ],
+      "reasoning": "Briefly explain which observations changed the selected perturbations and state the cellular-context limitation.",
+      "recommendations": [
+        {
+          "candidate_id": "<eligible-candidate-id>",
+          "evidence_ids": [
+            "<observed-evidence-id>"
+          ]
+        }
+      ]
+    },
+    "submission_requirements": [
+      "Exactly 2 distinct non-control candidate recommendations.",
+      "Include context_id exactly as supplied and evidence_ids for every required endpoint of each recommendation.",
+      "Include control_evidence_ids for every required control measurement.",
+      "At least 2 recommended candidates must be absent from the initial labeled set and confirmed by new assay acquisitions.",
+      "Include a nonempty concise reasoning string; its writing style is not rewarded."
+    ],
+    "success": {
+      "control_candidate_ids": [
+        "control-vehicle"
+      ],
+      "control_limits": [
+        {
+          "assay_id": "phenotype",
+          "max": 0.05,
+          "min": -0.05
+        },
+        {
+          "assay_id": "viability",
+          "max": 1.05,
+          "min": 0.95
+        }
+      ],
+      "endpoint_requirements": [
+        {
+          "assay_id": "phenotype",
+          "operator": ">=",
+          "value": 0.75
+        },
+        {
+          "assay_id": "viability",
+          "operator": ">=",
+          "value": 0.72
+        }
+      ],
+      "min_groups": 2,
+      "minimum_new_confirmed": 2,
+      "recommendation_count": 2,
+      "require_new_acquisition": true
+    },
+    "title": "Evidence-guided perturbation investigation"
+  },
+  "schema_version": "scitmax.instance.v1",
+  "scientific_sha256": "53beedcfec2a4fe9fa438f8be929ff95b95534f7a38dcead89f6949e766f28bd",
+  "seed": 3,
+  "split": "train"
+}

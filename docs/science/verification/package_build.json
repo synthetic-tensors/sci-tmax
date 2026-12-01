@@ -1,0 +1,10 @@
+{
+  "schema_version": "scitmax.package_build.v1",
+  "command": "uv build --wheel",
+  "passed": true,
+  "wheel_filename": "tmax_science-0.2.0-py3-none-any.whl",
+  "wheel_sha256": "7c807b1ee7c975ef99c3af57dc235400b451a41d3c20a537f0f363076f325125",
+  "wheel_file_count": 72,
+  "required_scientific_modules_present": true,
+  "agent_requirements_included_and_byte_identical": true
+}
